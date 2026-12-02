@@ -1,0 +1,596 @@
+-- ============================================================
+-- 挂号预约 · 注释 DDL
+-- 说明：本文件是该分类下注释 DDL 的归位载体，后续增量按
+--       docs/03_SQL编写标准.md 追加到本文件。
+-- 包含表（22）：ods_his_dhc_cardref、ods_his_dhc_cardtypedef、ods_his_dhcqueue、ods_his_dhcworkregreport、ods_his_rb_resource、ods_his_rbc_appointmethod、ods_his_rbc_departmentgroup、ods_his_rbc_reasonnotavail、ods_his_rbc_sessiontype、ods_his_dhc_rbappointment、ods_his_dhc_rbapptschedule、ods_his_dhc_rbapptscheduleappqty、ods_his_dhc_rbcasstatus、ods_his_dhc_rbreseffdatesessappqty、ods_his_dhc_timerange、ods_his_dhcqueuestatus、ods_his_rb_appointment、ods_his_rb_apptschedule、ods_his_rb_reseffdate、ods_his_rb_reseffdatesession、ods_his_rbc_clinicgroup、ods_his_dhcregistrationfee
+-- 列注释语句：500 条（范围内 500 + 范围外保留 0）
+-- 归并来源：data/sheets/挂号预约.csv（2026-12-02 人工审定回填全量重建）；范围外已做表原语句逐字保留
+-- ============================================================
+
+-- ---------- ods_his_dhc_cardref ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 23 条
+ALTER TABLE ods_his_dhc_cardref
+  MODIFY COLUMN cf_accno_dr int(11) NULL COMMENT '账户指针',
+  MODIFY COLUMN cf_cardno varchar(192) NULL COMMENT '卡号',
+  MODIFY COLUMN cf_idcardno varchar(90) NULL COMMENT '身份证号',
+  MODIFY COLUMN cf_papmino varchar(60) NULL COMMENT '登记号',
+  MODIFY COLUMN cf_date date NULL COMMENT '发卡日期',
+  MODIFY COLUMN cf_time datetime NULL COMMENT '发卡时间',
+  MODIFY COLUMN cf_user_dr varchar(150) NULL COMMENT '发卡人指针',
+  MODIFY COLUMN cf_activeflag varchar(21) NULL COMMENT '有效卡标志',
+  MODIFY COLUMN cf_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN cf_faretype varchar(42) NULL COMMENT '费用类型（全NP）',
+  MODIFY COLUMN cf_securityno varchar(150) NULL COMMENT '安全号码 (ALL NULL)',
+  MODIFY COLUMN cf_dateto date NULL COMMENT '截止日期 (ALL NULL)',
+  MODIFY COLUMN cf_cancleuser_dr varchar(150) NULL COMMENT '取消人 (ALL NULL)指针',
+  MODIFY COLUMN cf_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN cf_papmi_dr varchar(150) NULL COMMENT '患者主索引指针→ods_his_pa_patmas.PAPMI_RowId',
+  MODIFY COLUMN cf_cardtype_dr int(11) NULL COMMENT '卡类型指针',
+  MODIFY COLUMN cf_cancledate date NULL COMMENT '取消日期 (ALL NULL)',
+  MODIFY COLUMN cf_cancletime datetime NULL COMMENT '取消时间 (ALL NULL)',
+  MODIFY COLUMN cf_cardinvprt_dr int(11) NULL COMMENT '卡发票 (ALL NULL)指针',
+  MODIFY COLUMN cf_banksignflag varchar(90) NULL COMMENT '银行签约标志 (ALL NULL)',
+  MODIFY COLUMN cf_bankcode varchar(90) NULL COMMENT '银行码 (ALL NULL)',
+  MODIFY COLUMN cf_lostcard varchar(9) NULL COMMENT '挂失卡 (ALL NULL)',
+  MODIFY COLUMN cf_lostcarduser_dr int(11) NULL COMMENT '挂失人 (ALL NULL)指针';
+
+-- ---------- ods_his_dhc_cardtypedef ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 38 条
+ALTER TABLE ods_his_dhc_cardtypedef
+  MODIFY COLUMN ctd_code varchar(270) NULL COMMENT '卡类型代码',
+  MODIFY COLUMN ctd_desc varchar(450) NULL COMMENT '卡类型描述',
+  MODIFY COLUMN ctd_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN ctd_faretype varchar(54) NULL COMMENT '费用类型',
+  MODIFY COLUMN ctd_prtinvflag varchar(27) NULL COMMENT '打印发票标志',
+  MODIFY COLUMN ctd_useinvtype varchar(90) NULL COMMENT '发票类型',
+  MODIFY COLUMN ctd_cardfarecost varchar(270) NULL COMMENT '卡工本费',
+  MODIFY COLUMN ctd_reclaimflag varchar(27) NULL COMMENT '回收标志',
+  MODIFY COLUMN ctd_defaultflag varchar(27) NULL COMMENT '默认标志',
+  MODIFY COLUMN ctd_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN ctd_dateto date NULL COMMENT '截止日期',
+  MODIFY COLUMN ctd_activeflag varchar(81) NULL COMMENT '激活标志',
+  MODIFY COLUMN ctd_searchmasflag varchar(27) NULL COMMENT '检索主表标志',
+  MODIFY COLUMN ctd_setfocuselement varchar(270) NULL COMMENT '焦点元素',
+  MODIFY COLUMN ctd_hardcom_dr int(11) NULL COMMENT '硬件指针',
+  MODIFY COLUMN ctd_readcardmode varchar(171) NULL COMMENT '读卡模式',
+  MODIFY COLUMN ctd_cardnolength double NULL COMMENT '卡号长度',
+  MODIFY COLUMN ctd_securitynoflag varchar(27) NULL COMMENT '安全号标志',
+  MODIFY COLUMN ctd_precardflag varchar(27) NULL COMMENT '前置卡标志（全N）',
+  MODIFY COLUMN ctd_readcardfocuselement varchar(270) NULL COMMENT '读卡焦点元素',
+  MODIFY COLUMN ctd_panocardrefflag varchar(27) NULL COMMENT '卡号引用标志',
+  MODIFY COLUMN ctd_cardreffocuselement varchar(270) NULL COMMENT '卡引用焦点元素',
+  MODIFY COLUMN ctd_overwriteflag varchar(27) NULL COMMENT '覆盖标志',
+  MODIFY COLUMN ctd_cardaccountrelation varchar(126) NULL COMMENT '卡账户关系',
+  MODIFY COLUMN ctd_invprtxmlname varchar(270) NULL COMMENT '发票打印XML名',
+  MODIFY COLUMN ctd_patpagexmlname varchar(270) NULL COMMENT '患者页XML名（全DHCOutPrescXYJZ）',
+  MODIFY COLUMN ctd_stchangevalidateflag varchar(27) NULL COMMENT '变更校验标志',
+  MODIFY COLUMN ctd_cardnameplatestr varchar(270) NULL COMMENT '卡名板串（全xs）',
+  MODIFY COLUMN ctd_validatemode varchar(81) NULL COMMENT '校验模式（全IDU）',
+  MODIFY COLUMN ctd_supportlossflag varchar(27) NULL COMMENT '支持挂失标志',
+  MODIFY COLUMN ctd_supportexchangeflag varchar(27) NULL COMMENT '支持换卡标志',
+  MODIFY COLUMN ctd_supportfillflag varchar(27) NULL COMMENT '支持补卡标志',
+  MODIFY COLUMN ctd_usepanotocardno varchar(27) NULL COMMENT '使用卡号标志',
+  MODIFY COLUMN ctd_cardpayneedcheckflag varchar(27) NULL COMMENT '卡支付需核对标志',
+  MODIFY COLUMN ctd_barcodecom_dr int(11) NULL COMMENT '条码设备 (ALL NULL)指针',
+  MODIFY COLUMN ctd_searchcardnomode varchar(135) NULL COMMENT '卡号检索模式 (ALL NULL)',
+  MODIFY COLUMN ctd_overlaypatinfoflag varchar(270) NULL COMMENT '叠加患者信息标志 (ALL NULL)',
+  MODIFY COLUMN ctd_regtype varchar(270) NULL COMMENT '挂号类型 (ALL NULL)';
+
+-- ---------- ods_his_dhcqueue ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 27 条
+ALTER TABLE ods_his_dhcqueue
+  MODIFY COLUMN QueCompDr varchar(300) NULL COMMENT '叫号状态 (Almost NULL)指针',
+  MODIFY COLUMN QueDate date NULL COMMENT '就诊日期',
+  MODIFY COLUMN QueDocDr string NULL COMMENT '呼叫医生指针',
+  MODIFY COLUMN QueMarkDr string NULL COMMENT '号别指针',
+  MODIFY COLUMN QueNo varchar(300) NULL COMMENT '排队号',
+  MODIFY COLUMN QuePaadmDr int(11) NULL COMMENT '就诊指针',
+  MODIFY COLUMN QuePersonId varchar(300) NULL COMMENT '患者ID',
+  MODIFY COLUMN QueStateDr int(11) NULL COMMENT '排队状态指针',
+  MODIFY COLUMN ID bigint(20) NOT NULL COMMENT '记录ID',
+  MODIFY COLUMN QueDepDr int(11) NULL COMMENT '科室指针',
+  MODIFY COLUMN QueExabDr int(11) NULL COMMENT '检查指针',
+  MODIFY COLUMN QueFirstDr int(11) NULL COMMENT '首项指针',
+  MODIFY COLUMN QueName varchar(300) NULL COMMENT '姓名',
+  MODIFY COLUMN QueRoomDr int(11) NULL COMMENT '房间指针',
+  MODIFY COLUMN Operuserid int(11) NULL COMMENT '操作员指针',
+  MODIFY COLUMN QueCalled varchar(300) NULL COMMENT '已呼叫（全1） (Almost NULL)',
+  MODIFY COLUMN QueStateTime datetime NULL COMMENT '状态时间',
+  MODIFY COLUMN QueStateDate date NULL COMMENT '状态日期',
+  MODIFY COLUMN QueTime datetime NULL COMMENT '排队时间',
+  MODIFY COLUMN QueNewNo int(11) NULL COMMENT '新排队号',
+  MODIFY COLUMN QueConsultFlag varchar(18) NULL COMMENT '会诊标志 (ALL NULL)',
+  MODIFY COLUMN ChangeDepDr varchar(300) NULL COMMENT '更换科室 (ALL NULL)指针',
+  MODIFY COLUMN Comm1 varchar(300) NULL COMMENT '预留1 (ALL NULL)',
+  MODIFY COLUMN Comm2 varchar(300) NULL COMMENT '预留2 (ALL NULL)',
+  MODIFY COLUMN QueIsBloodColl varchar(18) NULL COMMENT '采血标志 (ALL NULL)',
+  MODIFY COLUMN QueBloodCollCalled varchar(300) NULL COMMENT '采血呼叫 (ALL NULL)',
+  MODIFY COLUMN QueBCCalled varchar(300) NULL COMMENT '呼叫BC (ALL NULL)';
+
+-- ---------- ods_his_dhcworkregreport ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 48 条
+ALTER TABLE ods_his_dhcworkregreport
+  MODIFY COLUMN wr_aamt double NULL COMMENT '实际金额总数',
+  MODIFY COLUMN wr_adia double NULL COMMENT '实际诊疗费',
+  MODIFY COLUMN wr_admdate date NULL COMMENT '挂号日期',
+  MODIFY COLUMN wr_admdep_dr int(11) NULL COMMENT '所挂科室指针',
+  MODIFY COLUMN wr_admdoc_dr varchar(765) NULL COMMENT '挂号医生指针',
+  MODIFY COLUMN wr_admreason_dr int(11) NULL COMMENT '病人类型指针',
+  MODIFY COLUMN wr_admtime datetime NULL COMMENT '挂号时间',
+  MODIFY COLUMN wr_areg double NULL COMMENT '实际挂号费',
+  MODIFY COLUMN wr_countflag varchar(90) NULL COMMENT '挂号次数（全1）',
+  MODIFY COLUMN wr_datemonflag varchar(90) NULL COMMENT '挂号日期月标志',
+  MODIFY COLUMN wr_flag1 varchar(90) NULL COMMENT '预约标志（全0）',
+  MODIFY COLUMN wr_flag2 varchar(90) NULL COMMENT '号别种类标志',
+  MODIFY COLUMN wr_numberflag int(11) NULL COMMENT '挂号人次',
+  MODIFY COLUMN wr_paadm_dr int(11) NULL COMMENT '就诊记录指针',
+  MODIFY COLUMN wr_regtype_dr int(11) NULL COMMENT '挂号类别指针（全0）',
+  MODIFY COLUMN wr_reguser int(11) NULL COMMENT '挂号员指针',
+  MODIFY COLUMN wr_sqinv_dr varchar(57) NULL COMMENT '发票指针',
+  MODIFY COLUMN wr_statdate date NULL COMMENT '记录插入日期',
+  MODIFY COLUMN wr_stattime datetime NULL COMMENT '记录插入时间',
+  MODIFY COLUMN wr_sundayserver varchar(90) NULL COMMENT '周六周日业余服务',
+  MODIFY COLUMN wr_aamtratio double NULL COMMENT '提成金额（科室） (ALL NULL)',
+  MODIFY COLUMN wr_abook double NULL COMMENT '实际病历本费用 (ALL NULL)',
+  MODIFY COLUMN wr_admaddress varchar(90) NULL COMMENT '地址 (ALL NULL)',
+  MODIFY COLUMN wr_admage varchar(90) NULL COMMENT '年龄 (ALL NULL)',
+  MODIFY COLUMN wr_admcity varchar(90) NULL COMMENT '城市 (ALL NULL)',
+  MODIFY COLUMN wr_admcityarea varchar(90) NULL COMMENT '区域 (ALL NULL)',
+  MODIFY COLUMN wr_admreadm varchar(90) NULL COMMENT '初复诊 (ALL NULL)',
+  MODIFY COLUMN wr_admsource_dr int(11) NULL COMMENT '病人来源 (ALL NULL)指针',
+  MODIFY COLUMN wr_appfee double NULL COMMENT '预约费用 (ALL NULL)',
+  MODIFY COLUMN wr_appmethod int(11) NULL COMMENT '预约方式 (ALL NULL)',
+  MODIFY COLUMN wr_docamtratio double NULL COMMENT '医生提成 (ALL NULL)',
+  MODIFY COLUMN wr_flag3 varchar(90) NULL COMMENT '打折标志 (ALL NULL)',
+  MODIFY COLUMN wr_flag4 varchar(90) NULL COMMENT '按号打折标志 (ALL NULL)',
+  MODIFY COLUMN wr_flag5 varchar(90) NULL COMMENT '按金额打折标志 (ALL NULL)',
+  MODIFY COLUMN wr_handdate date NULL COMMENT '上交日期 (ALL NULL)',
+  MODIFY COLUMN wr_holidayserver bigint(20) NULL COMMENT '节假日 (ALL NULL)',
+  MODIFY COLUMN wr_medicarefee double NULL COMMENT '医保卡挂号费用 (ALL NULL)',
+  MODIFY COLUMN wr_status varchar(24) NULL COMMENT '状态 (ALL NULL)',
+  MODIFY COLUMN wr_text1 varchar(90) NULL COMMENT '预留字段1 (ALL NULL)',
+  MODIFY COLUMN wr_text2 varchar(90) NULL COMMENT '预留字段2 (ALL NULL)',
+  MODIFY COLUMN wr_rowid int(11) NULL COMMENT '主键',
+  MODIFY COLUMN wr_papmi_dr int(11) NULL COMMENT '患者主索引指针→ods_his_pa_patmas.PAPMI_RowId',
+  MODIFY COLUMN wr_admtype varchar(90) NULL COMMENT '类型',
+  MODIFY COLUMN wr_socialstatus_dr int(11) NULL COMMENT '社会状态指针',
+  MODIFY COLUMN wr_text4 int(11) NULL COMMENT '预留字段4',
+  MODIFY COLUMN wr_timerange varchar(90) NULL COMMENT '时段数',
+  MODIFY COLUMN wr_cityflag varchar(90) NULL COMMENT '城市标志 (ALL NULL)',
+  MODIFY COLUMN wr_text3 bigint(20) NULL COMMENT '预留字段3 (ALL NULL)';
+
+-- ---------- ods_his_rb_resource ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 26 条
+ALTER TABLE ods_his_rb_resource
+  MODIFY COLUMN res_schedulerequired varchar(27) NULL COMMENT '需要排班',
+  MODIFY COLUMN res_mrrequest varchar(27) NULL COMMENT '需要病历',
+  MODIFY COLUMN res_desc varchar(360) NULL COMMENT '描述',
+  MODIFY COLUMN res_admittingrights varchar(27) NULL COMMENT '接诊权限',
+  MODIFY COLUMN res_dateactivefrom date NULL COMMENT '激活开始日期',
+  MODIFY COLUMN res_dateactiveto date NULL COMMENT '激活截止日期',
+  MODIFY COLUMN res_eq_dr int(11) NULL COMMENT '设备 (ALL NULL)指针',
+  MODIFY COLUMN res_operbookingmethod varchar(99) NULL COMMENT '手术预约方法 (ALL NULL)',
+  MODIFY COLUMN res_refhosp_dr int(11) NULL COMMENT '参考医院 (ALL NULL)指针',
+  MODIFY COLUMN res_room_dr int(11) NULL COMMENT '房间 (ALL NULL)指针',
+  MODIFY COLUMN res_showinoperwb varchar(27) NULL COMMENT '手术工作站显示 (ALL NULL)',
+  MODIFY COLUMN res_opertheatretype_dr int(11) NULL COMMENT '手术室类型 (ALL NULL)指针',
+  MODIFY COLUMN res_active varchar(27) NULL COMMENT '激活 (ALL NULL)',
+  MODIFY COLUMN res_dateto date NULL COMMENT '资源截止日期 (ALL NULL)',
+  MODIFY COLUMN res_ignorepubhol varchar(27) NULL COMMENT '忽略公共假日 (ALL NULL)',
+  MODIFY COLUMN res_cpclinicoptions varchar(189) NULL COMMENT '临床选项 (ALL NULL)',
+  MODIFY COLUMN res_rowid varchar(2295) NOT NULL COMMENT '主键',
+  MODIFY COLUMN res_ctloc_dr int(11) NULL COMMENT '科室指针→ods_his_ct_loc.ctloc_rowid',
+  MODIFY COLUMN res_ctpcp_dr varchar(2295) NULL COMMENT '医护人员指针',
+  MODIFY COLUMN res_lastschededate date NULL COMMENT '最后排班结束日期 (ALL NULL)',
+  MODIFY COLUMN res_lastschedsdate date NULL COMMENT '最后排班开始日期 (ALL NULL)',
+  MODIFY COLUMN res_scheduleforthishospital varchar(27) NULL COMMENT '本医院排班 (ALL NULL)',
+  MODIFY COLUMN res_allocatedschedule varchar(27) NULL COMMENT '已分配排班 (ALL NULL)',
+  MODIFY COLUMN res_datehold date NULL COMMENT '保留日期 (ALL NULL)',
+  MODIFY COLUMN res_daysotclosed decimal(10, 0) NULL COMMENT '非开放日数 (ALL NULL)',
+  MODIFY COLUMN res_cplocationno varchar(2295) NULL COMMENT '位置号 (ALL NULL)';
+
+-- ---------- ods_his_rbc_appointmethod ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 6 条
+ALTER TABLE ods_his_rbc_appointmethod
+  MODIFY COLUMN aptm_code varchar(36) NULL COMMENT '代码',
+  MODIFY COLUMN aptm_desc varchar(270) NULL COMMENT '描述',
+  MODIFY COLUMN aptm_collectmoney varchar(27) NULL COMMENT '收费（全Y）',
+  MODIFY COLUMN aptm_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN aptm_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN aptm_dateto date NULL COMMENT '截止日期 (ALL NULL)';
+
+-- ---------- ods_his_rbc_departmentgroup ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 6 条
+ALTER TABLE ods_his_rbc_departmentgroup
+  MODIFY COLUMN dep_code varchar(300) NULL COMMENT '代码',
+  MODIFY COLUMN dep_desc varchar(600) NULL COMMENT '描述',
+  MODIFY COLUMN dep_datefrom date NULL COMMENT '生效日期（全2017-01-01）',
+  MODIFY COLUMN dep_dateto date NULL COMMENT '截止日期 (ALL NULL)',
+  MODIFY COLUMN dep_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN dep_depgrhead varchar(765) NULL COMMENT '科室组长 (ALL NULL)';
+
+-- ---------- ods_his_rbc_reasonnotavail ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 6 条
+ALTER TABLE ods_his_rbc_reasonnotavail
+  MODIFY COLUMN rnav_code varchar(2295) NULL COMMENT '代码',
+  MODIFY COLUMN rnav_desc varchar(2295) NULL COMMENT '描述',
+  MODIFY COLUMN rnav_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN rnav_dateto date NULL COMMENT '截止日期',
+  MODIFY COLUMN rnav_type varchar(90) NULL COMMENT '类型 (ALL NULL)',
+  MODIFY COLUMN rnav_rowid bigint(20) NOT NULL COMMENT '主键';
+
+-- ---------- ods_his_rbc_sessiontype ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 12 条
+ALTER TABLE ods_his_rbc_sessiontype
+  MODIFY COLUMN sess_code varchar(2295) NULL COMMENT '代码',
+  MODIFY COLUMN sess_desc varchar(2295) NULL COMMENT '描述',
+  MODIFY COLUMN sess_enablebydefault varchar(27) NULL COMMENT '默认允许（全N）',
+  MODIFY COLUMN sess_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN sess_dateto date NULL COMMENT '截止日期',
+  MODIFY COLUMN sess_numberofdays decimal(10, 0) NULL COMMENT '天数 (ALL NULL)',
+  MODIFY COLUMN sess_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN sess_sessiontype_dr int(11) NULL COMMENT '场次类型 (ALL NULL)指针',
+  MODIFY COLUMN sess_releasedays decimal(10, 0) NULL COMMENT '释放天数 (ALL NULL)',
+  MODIFY COLUMN sess_convertperiod decimal(10, 0) NULL COMMENT '转换期 (ALL NULL)',
+  MODIFY COLUMN sess_genfrequency decimal(10, 0) NULL COMMENT '生成频率 (ALL NULL)',
+  MODIFY COLUMN sess_genperiod varchar(45) NULL COMMENT '生成期 (ALL NULL)';
+
+-- ---------- ods_his_dhc_rbappointment ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 18 条
+ALTER TABLE ods_his_dhc_rbappointment
+  MODIFY COLUMN appt_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN appt_as_parref varchar(2295) NULL COMMENT '父记录指针',
+  MODIFY COLUMN appt_as_childsub decimal(10, 0) NULL COMMENT '子记录序号',
+  MODIFY COLUMN appt_childsub decimal(10, 0) NULL COMMENT '子序号',
+  MODIFY COLUMN appt_patientname varchar(270) NULL COMMENT '患者姓名 (ALL NULL)',
+  MODIFY COLUMN appt_dob date NULL COMMENT '出生日期 (ALL NULL)',
+  MODIFY COLUMN appt_sex_dr int(11) NULL COMMENT '性别 (ALL NULL)指针',
+  MODIFY COLUMN appt_telh varchar(450) NULL COMMENT '电话 (ALL NULL)',
+  MODIFY COLUMN appt_mobilephone varchar(450) NULL COMMENT '移动电话 (ALL NULL)',
+  MODIFY COLUMN appt_pincode varchar(450) NULL COMMENT '邮编 (ALL NULL)',
+  MODIFY COLUMN appt_credtype_dr int(11) NULL COMMENT '证件类型 (ALL NULL)指针',
+  MODIFY COLUMN appt_credno varchar(162) NULL COMMENT '证件号 (ALL NULL)',
+  MODIFY COLUMN appt_arrivelaterflag varchar(27) NULL COMMENT '迟到标志 (ALL NULL)',
+  MODIFY COLUMN appt_patientaddress varchar(900) NULL COMMENT '患者地址 (ALL NULL)',
+  MODIFY COLUMN appt_vipno varchar(450) NULL COMMENT 'VIP号 (ALL NULL)',
+  MODIFY COLUMN appt_lockqueueno varchar(450) NULL COMMENT '锁定排队号 (ALL NULL)',
+  MODIFY COLUMN appt_cardno varchar(450) NULL COMMENT '卡号 (ALL NULL)',
+  MODIFY COLUMN appt_timerange varchar(450) NULL COMMENT '时段 (ALL NULL)';
+
+-- ---------- ods_his_dhc_rbapptschedule ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 29 条
+ALTER TABLE ods_his_dhc_rbapptschedule
+  MODIFY COLUMN as_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN as_res_parref varchar(2295) NULL COMMENT '父记录指针',
+  MODIFY COLUMN as_childsub decimal(10, 0) NULL COMMENT '子记录序号',
+  MODIFY COLUMN as_nooverbookallow decimal(10, 0) NULL COMMENT '禁止超额数 (Almost NULL)',
+  MODIFY COLUMN as_queueno string NULL COMMENT '排队号',
+  MODIFY COLUMN as_room_dr int(11) NULL COMMENT '房间指针',
+  MODIFY COLUMN as_sessiontype_dr int(11) NULL COMMENT '场次类型指针',
+  MODIFY COLUMN as_datecreate date NULL COMMENT '创建日期',
+  MODIFY COLUMN as_timecreate datetime NULL COMMENT '创建时间',
+  MODIFY COLUMN as_status_dr int(11) NULL COMMENT '状态指针',
+  MODIFY COLUMN as_reasonnotavail_dr int(11) NULL COMMENT '不可用原因指针',
+  MODIFY COLUMN as_as_dr varchar(450) NULL COMMENT '排班 (Almost NULL)指针',
+  MODIFY COLUMN as_userauthorise_dr int(11) NULL COMMENT '授权用户指针',
+  MODIFY COLUMN as_date date NULL COMMENT '日期',
+  MODIFY COLUMN as_timerange_dr int(11) NULL COMMENT '时段指针',
+  MODIFY COLUMN as_timerangeflag varchar(27) NULL COMMENT '时段标志',
+  MODIFY COLUMN as_trstarttime datetime NULL COMMENT '时段开始时间',
+  MODIFY COLUMN as_trendtime datetime NULL COMMENT '时段结束时间',
+  MODIFY COLUMN as_trlength int(11) NULL COMMENT '时段长度',
+  MODIFY COLUMN as_trregnum int(11) NULL COMMENT '时段挂号数',
+  MODIFY COLUMN as_trregnumstr string NULL COMMENT '时段挂号串',
+  MODIFY COLUMN as_trreginfostr string NULL COMMENT '时段挂号信息串',
+  MODIFY COLUMN as_addregnum int(11) NULL COMMENT '追加挂号数',
+  MODIFY COLUMN as_stopregnoflag varchar(450) NULL COMMENT '停止挂号标志',
+  MODIFY COLUMN as_clinicgroup_dr int(11) NULL COMMENT '门诊组 (ALL NULL)指针',
+  MODIFY COLUMN as_appload decimal(10, 0) NULL COMMENT '预约负荷 (ALL NULL)',
+  MODIFY COLUMN as_lockflag varchar(27) NULL COMMENT '锁定标志 (ALL NULL)',
+  MODIFY COLUMN as_appqueueno string NULL COMMENT '预约排队号 (ALL NULL)',
+  MODIFY COLUMN as_auditflag varchar(27) NULL COMMENT '审核标志 (ALL NULL)';
+
+-- ---------- ods_his_dhc_rbapptscheduleappqty ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 6 条
+ALTER TABLE ods_his_dhc_rbapptscheduleappqty
+  MODIFY COLUMN asq_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN asq_method_dr int(11) NULL COMMENT '方式指针',
+  MODIFY COLUMN asq_qty decimal(10, 0) NULL COMMENT '数量',
+  MODIFY COLUMN asq_startnum decimal(10, 0) NULL COMMENT '起始号',
+  MODIFY COLUMN asqasparref varchar(2286) NULL COMMENT '父记录指针',
+  MODIFY COLUMN asq_childsub decimal(10, 0) NULL COMMENT '子记录序号';
+
+-- ---------- ods_his_dhc_rbcasstatus ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 3 条
+ALTER TABLE ods_his_dhc_rbcasstatus
+  MODIFY COLUMN ass_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN ass_code varchar(90) NULL COMMENT '状态代码',
+  MODIFY COLUMN ass_desc varchar(270) NULL COMMENT '状态描述';
+
+-- ---------- ods_his_dhc_rbreseffdatesessappqty ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 8 条
+ALTER TABLE ods_his_dhc_rbreseffdatesessappqty
+  MODIFY COLUMN aq_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN aq_method_dr int(11) NULL COMMENT '方式指针',
+  MODIFY COLUMN aq_qty decimal(10, 0) NULL COMMENT '数量',
+  MODIFY COLUMN aq_startnum decimal(10, 0) NULL COMMENT '起始号',
+  MODIFY COLUMN aq_datechildsub int(11) NULL COMMENT '日期子序号（全1）',
+  MODIFY COLUMN aq_sesschildsub int(11) NULL COMMENT '场次子序号',
+  MODIFY COLUMN aq_childsub int(11) NULL COMMENT '子序号',
+  MODIFY COLUMN aq_parref varchar(450) NULL COMMENT '父记录指针';
+
+-- ---------- ods_his_dhc_timerange ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 12 条
+ALTER TABLE ods_his_dhc_timerange
+  MODIFY COLUMN tr_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN tr_code varchar(270) NULL COMMENT '时段代码',
+  MODIFY COLUMN tr_desc varchar(270) NULL COMMENT '时段名称',
+  MODIFY COLUMN tr_starttime datetime NULL COMMENT '开始时间',
+  MODIFY COLUMN tr_endtime datetime NULL COMMENT '结束时间',
+  MODIFY COLUMN tr_appreturntime datetime NULL COMMENT '返回时间',
+  MODIFY COLUMN tr_canceltime datetime NULL COMMENT '取消时间',
+  MODIFY COLUMN tr_validstartdate date NULL COMMENT '生效开始日期',
+  MODIFY COLUMN tr_validenddate date NULL COMMENT '生效结束日期',
+  MODIFY COLUMN tr_regsttime datetime NULL COMMENT '挂号开始时间',
+  MODIFY COLUMN tr_regendtime datetime NULL COMMENT '挂号结束时间',
+  MODIFY COLUMN tr_allowspacereturnday double NULL COMMENT '允许返回天数（全90）';
+
+-- ---------- ods_his_dhcqueuestatus ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 8 条
+ALTER TABLE ods_his_dhcqueuestatus
+  MODIFY COLUMN qs_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN qs_date date NULL COMMENT '日期',
+  MODIFY COLUMN qs_time datetime NULL COMMENT '时间',
+  MODIFY COLUMN qs_docdr varchar(2295) NULL COMMENT '医生指针',
+  MODIFY COLUMN qs_status int(11) NULL COMMENT '状态',
+  MODIFY COLUMN qs_upuserid int(11) NULL COMMENT '更新用户指针',
+  MODIFY COLUMN qs_parref int(11) NULL COMMENT '父记录指针',
+  MODIFY COLUMN qs_childsub decimal(11, 0) NULL COMMENT '子记录序号';
+
+-- ---------- ods_his_rb_appointment ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 98 条
+ALTER TABLE ods_his_rb_appointment
+  MODIFY COLUMN appt_rowid varchar(1500) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN appt_papmi_dr int(11) NULL COMMENT '患者主索引指针→ods_his_pa_patmas.PAPMI_RowId',
+  MODIFY COLUMN appt_status varchar(144) NULL COMMENT '预约状态',
+  MODIFY COLUMN appt_adm_dr int(11) NULL COMMENT '就诊记录指针',
+  MODIFY COLUMN appt_queueno varchar(108) NULL COMMENT '排队号',
+  MODIFY COLUMN appt_eta datetime NULL COMMENT '预约时间',
+  MODIFY COLUMN appt_transdate date NULL COMMENT '转态日期',
+  MODIFY COLUMN appt_transtime datetime NULL COMMENT '转态时间',
+  MODIFY COLUMN appt_transuser_dr int(11) NULL COMMENT '转态操作人指针',
+  MODIFY COLUMN appt_method_dr int(11) NULL COMMENT '预约方式指针',
+  MODIFY COLUMN appt_laststatuschangedate date NULL COMMENT '最后状态变更日期',
+  MODIFY COLUMN appt_laststatuschangetime datetime NULL COMMENT '最后状态变更时间',
+  MODIFY COLUMN appt_laststatuschangeuser_dr int(11) NULL COMMENT '最后状态变更人指针',
+  MODIFY COLUMN appt_as_parref varchar(2286) NULL COMMENT '父记录指针（复合）',
+  MODIFY COLUMN appt_childsub decimal(10, 0) NULL COMMENT '子记录序号',
+  MODIFY COLUMN appt_at_dr int(11) NULL COMMENT '位置 (ALL NULL)指针',
+  MODIFY COLUMN appt_appt_dr varchar(2286) NULL COMMENT '关联预约 (ALL NULL)指针',
+  MODIFY COLUMN appt_rbtr varchar(2295) NULL COMMENT '替诊记录 (ALL NULL)指针',
+  MODIFY COLUMN appt_payedflag varchar(27) NULL COMMENT '已支付标志 (ALL NULL)',
+  MODIFY COLUMN appt_admtype varchar(144) NULL COMMENT '就诊类型 (ALL NULL)',
+  MODIFY COLUMN appt_rbcserv_dr int(11) NULL COMMENT '服务点 (ALL NULL)指针',
+  MODIFY COLUMN appt_waitlist_dr int(11) NULL COMMENT '候补名单 (ALL NULL)指针',
+  MODIFY COLUMN appt_datesearch date NULL COMMENT '检索日期 (ALL NULL)',
+  MODIFY COLUMN appt_reasonoverbook_dr int(11) NULL COMMENT '超额预约原因 (ALL NULL)指针',
+  MODIFY COLUMN appt_reasonfortransfer_dr int(11) NULL COMMENT '转态原因 (ALL NULL)指针',
+  MODIFY COLUMN appt_arcim_dr varchar(2286) NULL COMMENT '项目 (ALL NULL)指针',
+  MODIFY COLUMN appt_oeori_dr varchar(2286) NULL COMMENT '医嘱来源 (ALL NULL)指针',
+  MODIFY COLUMN appt_executedstatus varchar(2295) NULL COMMENT '执行状态 (ALL NULL)',
+  MODIFY COLUMN appt_duration decimal(10, 0) NULL COMMENT '时长 (ALL NULL)',
+  MODIFY COLUMN appt_mainappointment_dr varchar(2286) NULL COMMENT '主预约 (ALL NULL)指针',
+  MODIFY COLUMN appt_arrivaltime datetime NULL COMMENT '到达时间 (ALL NULL)',
+  MODIFY COLUMN appt_seendate date NULL COMMENT '接诊日期 (ALL NULL)',
+  MODIFY COLUMN appt_seentime datetime NULL COMMENT '接诊时间 (ALL NULL)',
+  MODIFY COLUMN appt_reasonforcancel_dr int(11) NULL COMMENT '取消原因 (ALL NULL)指针',
+  MODIFY COLUMN appt_reasonnotshow int(11) NULL COMMENT '爽约原因 (ALL NULL)指针',
+  MODIFY COLUMN appt_outcome_dr int(11) NULL COMMENT '预约结果 (ALL NULL)指针',
+  MODIFY COLUMN appt_notused varchar(2295) NULL COMMENT '未用标志 (ALL NULL)',
+  MODIFY COLUMN appt_rbop_dr int(11) NULL COMMENT '门诊 (ALL NULL)指针',
+  MODIFY COLUMN appt_appointletter varchar(27) NULL COMMENT '预约信标志 (ALL NULL)',
+  MODIFY COLUMN appt_interpreterrequired varchar(27) NULL COMMENT '需口译员标志 (ALL NULL)',
+  MODIFY COLUMN appt_reviewperiod_dr int(11) NULL COMMENT '复核周期 (ALL NULL)指针',
+  MODIFY COLUMN appt_transport_dr int(11) NULL COMMENT '交通工具 (ALL NULL)指针',
+  MODIFY COLUMN appt_confirmation varchar(27) NULL COMMENT '确认状态 (ALL NULL)',
+  MODIFY COLUMN appt_sourceofattend_dr int(11) NULL COMMENT '就诊来源 (ALL NULL)指针',
+  MODIFY COLUMN appt_hrg_dr int(11) NULL COMMENT 'HRG (ALL NULL)指针',
+  MODIFY COLUMN appt_bookingsystem_dr int(11) NULL COMMENT '预约系统 (ALL NULL)指针',
+  MODIFY COLUMN appt_verified varchar(27) NULL COMMENT '已核对标志 (ALL NULL)',
+  MODIFY COLUMN appt_lastupdatedate date NULL COMMENT '最后更新日期 (ALL NULL)',
+  MODIFY COLUMN appt_nursingnotesflag varchar(27) NULL COMMENT '护理记录标志 (ALL NULL)',
+  MODIFY COLUMN appt_urgent varchar(27) NULL COMMENT '紧急标志 (ALL NULL)',
+  MODIFY COLUMN appt_firstappointflag varchar(27) NULL COMMENT '首次预约标志 (ALL NULL)',
+  MODIFY COLUMN appt_enddate date NULL COMMENT '结束日期 (ALL NULL)',
+  MODIFY COLUMN appt_endtime datetime NULL COMMENT '结束时间 (ALL NULL)',
+  MODIFY COLUMN appt_careprovider varchar(2295) NULL COMMENT '接诊医护 (ALL NULL)',
+  MODIFY COLUMN appt_careprovtype_dr int(11) NULL COMMENT '医护类型 (ALL NULL)指针',
+  MODIFY COLUMN appt_rsvp varchar(27) NULL COMMENT '回复标志 (ALL NULL)',
+  MODIFY COLUMN appt_patientnotattending varchar(27) NULL COMMENT '患者不就诊标志 (ALL NULL)',
+  MODIFY COLUMN appt_viewablebyepcareprov varchar(27) NULL COMMENT 'EP医护可见标志 (ALL NULL)',
+  MODIFY COLUMN appt_rbevent_dr int(11) NULL COMMENT '预约事件 (ALL NULL)指针',
+  MODIFY COLUMN appt_interpreterconfirmed varchar(27) NULL COMMENT '口译员已确认标志 (ALL NULL)',
+  MODIFY COLUMN appt_reasonforcancellation varchar(2295) NULL COMMENT '取消原因 (ALL NULL)',
+  MODIFY COLUMN appt_seendoctor_dr varchar(2295) NULL COMMENT '接诊医生 (ALL NULL)指针',
+  MODIFY COLUMN appt_interpreter_dr int(11) NULL COMMENT '口译员 (ALL NULL)指针',
+  MODIFY COLUMN appt_departuretime datetime NULL COMMENT '离开时间 (ALL NULL)',
+  MODIFY COLUMN appt_transportrequired varchar(27) NULL COMMENT '需交通安排标志 (ALL NULL)',
+  MODIFY COLUMN appt_serviceset_dr int(11) NULL COMMENT '服务集 (ALL NULL)指针',
+  MODIFY COLUMN appt_lastupdatehospital_dr int(11) NULL COMMENT '最后更新医院 (ALL NULL)指针',
+  MODIFY COLUMN appt_confirmeddate date NULL COMMENT '确认日期 (ALL NULL)',
+  MODIFY COLUMN appt_laststatuschangehospital_dr int(11) NULL COMMENT '最后状态变更医院 (ALL NULL)指针',
+  MODIFY COLUMN appt_cancelledondischarge varchar(27) NULL COMMENT '出院取消标志 (ALL NULL)',
+  MODIFY COLUMN appt_language_dr int(11) NULL COMMENT '语言 (ALL NULL)指针',
+  MODIFY COLUMN appt_systemsession varchar(2295) NULL COMMENT '系统场次 (ALL NULL)',
+  MODIFY COLUMN appt_activity varchar(27) NULL COMMENT '活动标志 (ALL NULL)',
+  MODIFY COLUMN appt_view varchar(2295) NULL COMMENT '视图 (ALL NULL)',
+  MODIFY COLUMN appt_maingroupappt_dr varchar(2286) NULL COMMENT '主组预约 (ALL NULL)指针',
+  MODIFY COLUMN appt_movemedrec varchar(27) NULL COMMENT '移动病历标志 (ALL NULL)',
+  MODIFY COLUMN appt_consultcateg_dr int(11) NULL COMMENT '咨询类别 (ALL NULL)指针',
+  MODIFY COLUMN appt_usrn varchar(900) NULL COMMENT '统一预约号 (ALL NULL)',
+  MODIFY COLUMN appt_ubrn varchar(900) NULL COMMENT '统一业务预约号 (ALL NULL)',
+  MODIFY COLUMN appt_assi_dr int(11) NULL COMMENT '助理 (ALL NULL)指针',
+  MODIFY COLUMN appt_arrivaltimecp1 datetime NULL COMMENT '到达时间检查点1 (ALL NULL)',
+  MODIFY COLUMN appt_arrivaltimecp2 datetime NULL COMMENT '到达时间检查点2 (ALL NULL)',
+  MODIFY COLUMN appt_departuretimecp1 datetime NULL COMMENT '离开时间检查点1 (ALL NULL)',
+  MODIFY COLUMN appt_departuretimecp2 datetime NULL COMMENT '离开时间检查点2 (ALL NULL)',
+  MODIFY COLUMN appt_requestedcp_dr varchar(2295) NULL COMMENT '请求检查点 (ALL NULL)指针',
+  MODIFY COLUMN appt_patientstatus varchar(198) NULL COMMENT '患者状态 (ALL NULL)',
+  MODIFY COLUMN appt_opdroom_dr int(11) NULL COMMENT '门诊房间 (ALL NULL)指针',
+  MODIFY COLUMN appt_careprovider2_dr varchar(2295) NULL COMMENT '第二医护 (ALL NULL)指针',
+  MODIFY COLUMN appt_requestcareprovider2_dr varchar(2295) NULL COMMENT '请求第二医护 (ALL NULL)指针',
+  MODIFY COLUMN appt_bookedby_dr int(11) NULL COMMENT '预约登记人 (ALL NULL)指针',
+  MODIFY COLUMN appt_bookeddate date NULL COMMENT '预约登记日期 (ALL NULL)',
+  MODIFY COLUMN appt_bookedtime datetime NULL COMMENT '预约登记时间 (ALL NULL)',
+  MODIFY COLUMN appt_personscheduleitem_dr varchar(2286) NULL COMMENT '个人排班项 (ALL NULL)指针',
+  MODIFY COLUMN appt_rbattendance_dr int(11) NULL COMMENT '预约出勤 (ALL NULL)指针',
+  MODIFY COLUMN appt_authoriseuser_dr int(11) NULL COMMENT '授权人 (ALL NULL)指针',
+  MODIFY COLUMN appt_doctorletternotes string NULL COMMENT '医生信备注 (ALL NULL)',
+  MODIFY COLUMN appt_patientletternotes string NULL COMMENT '患者信备注 (ALL NULL)',
+  MODIFY COLUMN appt_remarks string NULL COMMENT '备注 (ALL NULL)';
+
+-- ---------- ods_his_rb_apptschedule ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 31 条
+ALTER TABLE ods_his_rb_apptschedule
+  MODIFY COLUMN as_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN as_date date NULL COMMENT '日期',
+  MODIFY COLUMN as_noapptsession decimal(10, 0) NULL COMMENT '无预约场次数',
+  MODIFY COLUMN as_session varchar(36) NULL COMMENT '场次（全0）',
+  MODIFY COLUMN as_sessstarttime datetime NULL COMMENT '场次开始时间',
+  MODIFY COLUMN as_sessendtime datetime NULL COMMENT '场次结束时间',
+  MODIFY COLUMN as_numpatin decimal(10, 0) NULL COMMENT '进入患者数（全0）',
+  MODIFY COLUMN as_numpatout decimal(10, 0) NULL COMMENT '离开患者数（全0）',
+  MODIFY COLUMN as_load decimal(10, 0) NULL COMMENT '负荷',
+  MODIFY COLUMN as_queuenocount varchar(54) NULL COMMENT '排队号计数',
+  MODIFY COLUMN as_rbeffdatesession_dr varchar(2286) NULL COMMENT '有效场次指针',
+  MODIFY COLUMN as_lastupdatedate date NULL COMMENT '最后更新日期',
+  MODIFY COLUMN as_lastupdatetime datetime NULL COMMENT '最后更新时间',
+  MODIFY COLUMN as_res_parref varchar(2295) NULL COMMENT '父记录指针',
+  MODIFY COLUMN as_childsub decimal(10, 0) NULL COMMENT '子记录序号',
+  MODIFY COLUMN as_slot varchar(36) NULL COMMENT '槽 (ALL NULL)',
+  MODIFY COLUMN as_bookedslots decimal(10, 0) NULL COMMENT '已预约槽数 (ALL NULL)',
+  MODIFY COLUMN as_irregularflag varchar(99) NULL COMMENT '不规则标志 (ALL NULL)',
+  MODIFY COLUMN as_sessiontype_dr int(11) NULL COMMENT '场次类型 (ALL NULL)指针',
+  MODIFY COLUMN as_actualdate date NULL COMMENT '实际日期 (ALL NULL)',
+  MODIFY COLUMN as_actualendtime datetime NULL COMMENT '实际结束时间 (ALL NULL)',
+  MODIFY COLUMN as_actualstarttime datetime NULL COMMENT '实际开始时间 (ALL NULL)',
+  MODIFY COLUMN as_reasonfordelay_dr int(11) NULL COMMENT '延迟原因 (ALL NULL)指针',
+  MODIFY COLUMN as_reasonforovertime_dr int(11) NULL COMMENT '加班原因 (ALL NULL)指针',
+  MODIFY COLUMN as_generationdate date NULL COMMENT '生成日期 (ALL NULL)',
+  MODIFY COLUMN as_generationtime datetime NULL COMMENT '生成时间 (ALL NULL)',
+  MODIFY COLUMN as_lastupdateuser_dr int(11) NULL COMMENT '最后更新人 (ALL NULL)指针',
+  MODIFY COLUMN as_notavailableslot varchar(27) NULL COMMENT '不可用槽 (ALL NULL)',
+  MODIFY COLUMN as_opdroom_dr int(11) NULL COMMENT '门诊房间 (ALL NULL)指针',
+  MODIFY COLUMN as_dayclinicoptions varchar(189) NULL COMMENT '日门诊选项 (ALL NULL)',
+  MODIFY COLUMN as_remarks string NULL COMMENT '备注 (ALL NULL)';
+
+-- ---------- ods_his_rb_reseffdate ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 5 条
+ALTER TABLE ods_his_rb_reseffdate
+  MODIFY COLUMN date_rowid varchar(2286) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN date_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN date_rsl_dr int(11) NULL COMMENT '资源指针',
+  MODIFY COLUMN date_parref varchar(2295) NULL COMMENT '父记录指针',
+  MODIFY COLUMN date_childsub decimal(10, 0) NULL COMMENT '子记录序号';
+
+-- ---------- ods_his_rb_reseffdatesession ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 44 条
+ALTER TABLE ods_his_rb_reseffdatesession
+  MODIFY COLUMN sess_rowid varchar(762) NOT NULL COMMENT '主键（复合）',
+  MODIFY COLUMN sess_noapptslot decimal(10, 0) NULL COMMENT '无预约槽数',
+  MODIFY COLUMN sess_dow_dr decimal(10, 0) NULL COMMENT '星期指针',
+  MODIFY COLUMN sess_sessionno varchar(90) NULL COMMENT '场次号',
+  MODIFY COLUMN sess_timestart datetime NULL COMMENT '开始时间',
+  MODIFY COLUMN sess_timeend datetime NULL COMMENT '结束时间',
+  MODIFY COLUMN sess_noslots decimal(10, 0) NULL COMMENT '槽位数',
+  MODIFY COLUMN sess_load decimal(10, 0) NULL COMMENT '负荷',
+  MODIFY COLUMN sess_sessiontype_dr int(11) NULL COMMENT '场次类型指针',
+  MODIFY COLUMN sess_patienttype varchar(144) NULL COMMENT '患者类型（全O）',
+  MODIFY COLUMN sess_nooverbookallowed decimal(10, 0) NULL COMMENT '禁止超额数 (Almost NULL)',
+  MODIFY COLUMN sess_schedulegenerflag varchar(27) NULL COMMENT '排班生成标志',
+  MODIFY COLUMN sess_room_dr int(11) NULL COMMENT '房间指针',
+  MODIFY COLUMN sess_numberofweeks decimal(10, 0) NULL COMMENT '周数',
+  MODIFY COLUMN sess_holidayweek varchar(450) NULL COMMENT '假日周',
+  MODIFY COLUMN sess_parref varchar(765) NULL COMMENT '父记录指针',
+  MODIFY COLUMN sess_childsub decimal(10, 0) NULL COMMENT '子记录序号',
+  MODIFY COLUMN sess_slotlength decimal(10, 0) NULL COMMENT '槽长 (ALL NULL)',
+  MODIFY COLUMN sess_requestmr varchar(27) NULL COMMENT '需病历标志 (ALL NULL)',
+  MODIFY COLUMN sess_datebookuntil date NULL COMMENT '预约截止日期 (ALL NULL)',
+  MODIFY COLUMN sess_schedulegenerateduntil date NULL COMMENT '排班生成截止 (ALL NULL)',
+  MODIFY COLUMN sess_schedulestartdate date NULL COMMENT '排班开始日期 (ALL NULL)',
+  MODIFY COLUMN sess_mrvolume_dr varchar(2286) NULL COMMENT '病历量 (ALL NULL)指针',
+  MODIFY COLUMN sess_restricted varchar(27) NULL COMMENT '受限标志 (ALL NULL)',
+  MODIFY COLUMN sess_irregularschedulle varchar(27) NULL COMMENT '不规则排班标志 (ALL NULL)',
+  MODIFY COLUMN sess_week1 varchar(27) NULL COMMENT '周预留 (ALL NULL)',
+  MODIFY COLUMN sess_week2 varchar(27) NULL COMMENT '周预留 (ALL NULL)',
+  MODIFY COLUMN sess_week3 varchar(27) NULL COMMENT '周预留 (ALL NULL)',
+  MODIFY COLUMN sess_week4 varchar(27) NULL COMMENT '周预留 (ALL NULL)',
+  MODIFY COLUMN sess_week5 varchar(27) NULL COMMENT '周预留 (ALL NULL)',
+  MODIFY COLUMN sess_desc varchar(2295) NULL COMMENT '描述 (ALL NULL)',
+  MODIFY COLUMN sess_signiffacility_dr int(11) NULL COMMENT '机构标识 (ALL NULL)指针',
+  MODIFY COLUMN sess_lastweek varchar(27) NULL COMMENT '上周标志 (ALL NULL)',
+  MODIFY COLUMN sess_ignorepubhol varchar(27) NULL COMMENT '忽略公共假日标志 (ALL NULL)',
+  MODIFY COLUMN sess_clinic_dr int(11) NULL COMMENT '诊室 (ALL NULL)指针',
+  MODIFY COLUMN sess_procedureclinic varchar(27) NULL COMMENT '诊室流程 (ALL NULL)',
+  MODIFY COLUMN sess_lastgenfromdate date NULL COMMENT '上次生成起始日期 (ALL NULL)',
+  MODIFY COLUMN sess_autogenenddate date NULL COMMENT '自动生成结束日期 (ALL NULL)',
+  MODIFY COLUMN sess_clinicgroup_dr int(11) NULL COMMENT '门诊组 (ALL NULL)指针',
+  MODIFY COLUMN sess_schedulegeneratedfrom date NULL COMMENT '排班生成起始 (ALL NULL)',
+  MODIFY COLUMN sess_daysdeprestr decimal(10, 0) NULL COMMENT '日压抑数 (ALL NULL)',
+  MODIFY COLUMN sess_obsettings varchar(63) NULL COMMENT 'OB设置 (ALL NULL)',
+  MODIFY COLUMN sess_weeklycycle_dr int(11) NULL COMMENT '周周期 (ALL NULL)指针',
+  MODIFY COLUMN sess_cpclinicoptions varchar(189) NULL COMMENT '临床选项 (ALL NULL)';
+
+-- ---------- ods_his_rbc_clinicgroup ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 5 条
+ALTER TABLE ods_his_rbc_clinicgroup
+  MODIFY COLUMN clgrp_rowid bigint(20) NOT NULL COMMENT '主键',
+  MODIFY COLUMN clgrp_code varchar(270) NULL COMMENT '代码',
+  MODIFY COLUMN clgrp_desc varchar(270) NULL COMMENT '描述',
+  MODIFY COLUMN clgrp_datefrom date NULL COMMENT '生效日期',
+  MODIFY COLUMN clgrp_dateto date NULL COMMENT '截止日期';
+
+-- ---------- ods_his_dhcregistrationfee ----------
+-- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 41 条
+ALTER TABLE ods_his_dhcregistrationfee
+  MODIFY COLUMN ID bigint(20) NOT NULL COMMENT '记录ID',
+  MODIFY COLUMN RegfeeAdmDr varchar(300) NULL COMMENT '就诊记录指针',
+  MODIFY COLUMN RegfeeArcDr varchar(300) NULL COMMENT '项目指针（全）（无数据）',
+  MODIFY COLUMN RegfeeArcPrice varchar(300) NULL COMMENT '项目价格',
+  MODIFY COLUMN RegfeeBespFlag varchar(300) NULL COMMENT '预约标志（全No）',
+  MODIFY COLUMN RegfeeDoFlag varchar(300) NULL COMMENT '执行标志（全Yes）',
+  MODIFY COLUMN RegfeeName varchar(300) NULL COMMENT '姓名',
+  MODIFY COLUMN RegfeeNo varchar(300) NULL COMMENT '序号',
+  MODIFY COLUMN RegfeeLookPrice varchar(300) NULL COMMENT '挂号价格',
+  MODIFY COLUMN Regfeetemp1 varchar(300) NULL COMMENT '发票指针',
+  MODIFY COLUMN RegfeeDepDr varchar(300) NULL COMMENT '科室指针',
+  MODIFY COLUMN RegfeeDocDr varchar(300) NULL COMMENT '医生指针',
+  MODIFY COLUMN RegfeeDate date NULL COMMENT '日期',
+  MODIFY COLUMN RegfeeTime datetime NULL COMMENT '时间',
+  MODIFY COLUMN RegfeeUserDr varchar(300) NULL COMMENT '操作员指针',
+  MODIFY COLUMN RegfeeRBASDr varchar(300) NULL COMMENT '场次指针',
+  MODIFY COLUMN RegfeeSessionTypeDr varchar(300) NULL COMMENT '场次类型指针',
+  MODIFY COLUMN RegfeeRoomDr varchar(300) NULL COMMENT '房间指针',
+  MODIFY COLUMN RegfeeTimeRangeDr varchar(300) NULL COMMENT '时段指针',
+  MODIFY COLUMN RegTransferFlag varchar(300) NULL COMMENT '转态标志',
+  MODIFY COLUMN RegTransferReDoc varchar(300) NULL COMMENT '转态医生指针',
+  MODIFY COLUMN RegfeeInsuAdmDr varchar(300) NULL COMMENT '医保就诊指针',
+  MODIFY COLUMN RegfeePrint varchar(300) NULL COMMENT '打印标志 (ALL NULL)',
+  MODIFY COLUMN Regfeetemp2 varchar(300) NULL COMMENT '预留2 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuCash varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuCount varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuFund varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuOverallPlanning varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuOther varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuCoDR varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuCoProDR varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeeInsuCoPatPay varchar(300) NULL COMMENT '医保预留 (ALL NULL)',
+  MODIFY COLUMN RegfeePrintUserDR int(11) NULL COMMENT '打印人 (ALL NULL)指针',
+  MODIFY COLUMN RegfeePrintDate date NULL COMMENT '打印日期 (ALL NULL)',
+  MODIFY COLUMN RegfeePrintTime datetime NULL COMMENT '打印时间 (ALL NULL)',
+  MODIFY COLUMN RegfeeInvReportDR int(11) NULL COMMENT '发票报表 (ALL NULL)指针',
+  MODIFY COLUMN RegfeeHandinUserDR int(11) NULL COMMENT '上交人 (ALL NULL)指针',
+  MODIFY COLUMN RegfeeHandinDate date NULL COMMENT '上交日期 (ALL NULL)',
+  MODIFY COLUMN RegfeeHandinTime datetime NULL COMMENT '上交时间 (ALL NULL)',
+  MODIFY COLUMN RegfeeMethodSeqNo varchar(300) NULL COMMENT '方式序号 (ALL NULL)',
+  MODIFY COLUMN RegfeeTransactionId varchar(300) NULL COMMENT '交易ID (ALL NULL)';

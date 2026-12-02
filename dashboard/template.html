@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ods_his 表分类与注释治理看板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230f766e'/%3E%3Cpath d='M6 7h12M6 12h12M6 17h7' stroke='white' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f4f6f8; --panel:#ffffff; --ink:#1f2937; --ink2:#5b6675; --ink3:#8b96a5;
+  --line:#e3e8ef; --line2:#eef1f5;
+  --accent:#0f766e; --accent-soft:#e6f4f2; --accent-ink:#0b5c55;
+  --green:#15803d; --green-soft:#e7f5ec; --red:#dc2626; --red-soft:#fdeaea;
+  --amber:#b45309; --amber-soft:#fdf3e2; --blue:#1d4ed8; --blue-soft:#e9effd;
+  --mono:"Cascadia Code","JetBrains Mono",Consolas,"Courier New",monospace;
+  --sans:system-ui,-apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55}
+button{font-family:inherit}
+/* ===== 顶栏 ===== */
+header.top{background:var(--panel);border-bottom:1px solid var(--line);padding:16px 24px 14px;position:sticky;top:0;z-index:30}
+.top-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{font-size:18px;margin:0;font-weight:700;letter-spacing:.5px}
+h1 .sub{font-size:12px;color:var(--ink3);font-weight:400;margin-left:10px}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:118px}
+.kpi .v{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:12px;color:var(--ink2)}
+.kpi.accent{background:var(--accent-soft);border-color:#bfe3de}
+.kpi.alert{background:var(--red-soft);border-color:#f3c7c7}
+.kpi.progress{min-width:190px}
+.kpi .bar{height:6px;background:#e2e8f0;border-radius:4px;overflow:hidden;margin-top:6px}
+.kpi .bar i{display:block;height:100%;background:var(--accent);border-radius:4px}
+/* ===== 布局 ===== */
+.layout{display:flex;align-items:flex-start}
+aside{width:264px;flex:0 0 264px;background:var(--panel);border-right:1px solid var(--line);
+  padding:14px 12px 30px;position:sticky;top:118px;max-height:calc(100vh - 118px);overflow:auto}
+main{flex:1;min-width:0;padding:18px 22px 60px}
+.search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font-size:13px;outline:none}
+.search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(15,118,110,.12)}
+.filters{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.filters label{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ink2);cursor:pointer}
+.filters select{margin-top:4px;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;font-size:12.5px;background:#fff;color:var(--ink)}
+.nav-title{margin:16px 4px 7px;font-size:12px;color:var(--ink3);letter-spacing:1px}
+.nav-item{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:7px;cursor:pointer;font-size:13px;color:var(--ink)}
+.nav-item:hover{background:var(--line2)}
+.nav-item.active{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.nav-item .name{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav-item .cnt{font-size:11.5px;color:var(--ink3);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1px 8px;font-variant-numeric:tabular-nums}
+.nav-item.active .cnt{background:#fff;color:var(--accent-ink);border-color:#bfe3de}
+.nav-item .mini{width:34px;height:5px;background:#e2e8f0;border-radius:3px;overflow:hidden}
+.nav-item .mini i{display:block;height:100%;background:var(--accent)}
+/* ===== 分类区块 ===== */
+.cat-head{display:flex;align-items:baseline;gap:10px;margin:22px 0 4px;padding-bottom:7px;border-bottom:2px solid var(--line)}
+.cat-head h2{font-size:15.5px;margin:0}
+.cat-head .desc{font-size:12.5px;color:var(--ink2)}
+.cat-head .stat{margin-left:auto;font-size:12px;color:var(--ink3);font-variant-numeric:tabular-nums}
+/* ===== 表卡片 ===== */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+@media(max-width:1100px){.cards{grid-template-columns:1fr}aside{width:220px;flex-basis:220px}}
+@media(max-width:760px){
+  .layout{flex-direction:column}
+  aside{width:100%;flex:none;position:static;max-height:none;border-right:none;border-bottom:1px solid var(--line);padding:14px 14px 18px}
+  main{padding:14px 12px 50px}
+  .cards{grid-template-columns:1fr}
+  .card .r1{flex-wrap:wrap;gap:5px 8px}
+  .card .tname{flex:1 1 100%;min-width:0}
+  .card .tcmmt{flex:1 1 55%;min-width:0;text-align:left;white-space:normal}
+  .card .r2{flex-wrap:wrap;gap:5px 10px}
+  .card .cov{flex:1 1 100%;order:5}
+  .cat-head{flex-wrap:wrap}
+  .cat-head .stat{margin-left:0;flex:1 1 100%}
+  .kpi{min-width:calc(50% - 5px)}
+  .coltable td,.coltable th{padding:5px 5px}
+}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:11px 13px;cursor:pointer;transition:border-color .12s,box-shadow .12s;min-width:0}
+.card:hover{border-color:#9fc8c3;box-shadow:0 1px 6px rgba(15,118,110,.08)}
+.card .r1{display:flex;align-items:center;gap:9px}
+.card .tname{font-family:var(--mono);font-size:12.5px;color:var(--accent-ink);font-weight:600;word-break:break-all;min-width:0}
+.card .tcmmt{flex:1;text-align:right;font-size:12.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .tcmmt.miss{color:var(--red);font-style:italic}
+.badge{font-size:11px;padding:1px 7px;border-radius:10px;white-space:nowrap;border:1px solid transparent}
+.badge.no-tbl{background:var(--red-soft);color:var(--red);border-color:#f3c7c7}
+.badge.ok{background:var(--green-soft);color:var(--green);border-color:#c4e3cd}
+.badge.part{background:var(--amber-soft);color:var(--amber);border-color:#f0d9b4}
+.badge.none{background:var(--line2);color:var(--ink3)}
+.card .r2{display:flex;align-items:center;gap:12px;margin-top:8px;font-size:11.5px;color:var(--ink3)}
+.card .r2 .rows{font-variant-numeric:tabular-nums}
+.cov{flex:1;display:flex;align-items:center;gap:7px;min-width:0}
+.cov .track{flex:1;height:5px;background:#e8ecf1;border-radius:3px;overflow:hidden;min-width:50px}
+.cov .track i{display:block;height:100%;border-radius:3px}
+.cov .pct{font-variant-numeric:tabular-nums;width:74px;text-align:right}
+.worksel{font-size:11px;padding:2px 4px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink2)}
+.card.work-done{border-color:#c4e3cd;background:#fbfefc}
+.card.work-doing{border-color:#f0d9b4}
+/* ===== 展开列 ===== */
+.detail{grid-column:1/-1;display:none;cursor:default;border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.card.open .detail{display:block}
+.detail .tools{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.btn{font-size:12px;padding:5px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.coltable{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed}
+.coltable th{background:var(--bg);text-align:left;padding:6px 8px;color:var(--ink2);font-weight:600;border-bottom:1px solid var(--line)}
+.coltable td{padding:5px 8px;border-bottom:1px solid var(--line2);vertical-align:top;word-break:break-word}
+.coltable tr.miss{background:#fff8f8}
+.coltable .cn{font-family:var(--mono);font-size:11.5px;color:#334155}
+.coltable .cm{color:var(--ink2)}
+.coltable .cm.miss{color:var(--red);font-style:italic}
+.coltable .ty{font-family:var(--mono);font-size:11px;color:var(--ink2)}
+.ddl{width:100%;margin-top:10px;font-family:var(--mono);font-size:11.5px;border:1px solid var(--line);border-radius:7px;
+  background:#0f2e2c;color:#d7e7e4;padding:12px;white-space:pre-wrap;word-break:break-all;display:none;max-height:340px;overflow:auto}
+.ddl b{color:#f3c98b;font-weight:400}
+.empty{color:var(--ink3);padding:40px;text-align:center;font-size:13px}
+.legend{font-size:11.5px;color:var(--ink3);margin-top:10px;line-height:1.9}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.hint{font-size:11.5px;color:var(--ink3);margin-top:6px}
+mark{background:#fde68a;border-radius:2px;padding:0 1px}
+/* ===== 总体概况板块 ===== */
+.overview{background:var(--panel);border-bottom:1px solid var(--line);padding:14px 24px 16px}
+.ov-title{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:10px}
+.ov-title .tag{font-size:10.5px;font-weight:600;color:#fff;background:var(--accent);border-radius:10px;padding:1px 8px;letter-spacing:1px}
+.ov-body{display:flex;align-items:stretch;gap:18px}
+.ov-desc{flex:1 1 46%;min-width:0;font-size:12.5px;color:var(--ink2);display:flex;flex-direction:column;gap:8px;justify-content:center}
+.ov-desc .sentence{color:var(--ink);font-size:13px;line-height:1.65}
+.ov-desc .sentence b{color:var(--accent-ink)}
+.ov-desc .sentence .danger{color:var(--red);font-weight:700}
+.ov-charts{flex:1 1 54%;min-width:0;display:flex;gap:8px}
+.ov-chart{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 4px 2px}
+.ov-chart .cap{text-align:center;font-size:11.5px;color:var(--ink2);padding-bottom:2px}
+.donut{width:100%;height:168px}
+.ov-fallback{flex:1;display:flex;align-items:center;justify-content:center;color:var(--ink3);font-size:12px;
+  background:var(--bg);border:1px dashed var(--line);border-radius:8px;min-height:150px;text-align:center;padding:12px}
+@media(max-width:1100px){
+  .ov-body{flex-direction:column}
+  .ov-desc{flex:none}
+}
+@media(max-width:760px){
+  .overview{padding:12px 14px 14px}
+  .ov-charts{flex-direction:column}
+  .donut{height:150px}
+}
+</style>
+</head>
+<body>
+<!-- ===== 顶栏 ===== -->
+<header class="top">
+  <div class="top-row">
+    <h1>ods_his 表分类与注释治理看板<span class="sub">Doris datacenter · 东华 HIS 贴源层（ODS）· 口径：已写 SQL</span></h1>
+    <div class="hint" id="genAt"></div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<!-- ===== 总体概况板块 ===== -->
+<section class="overview">
+  <div class="ov-title"><span class="tag">总体概况</span><span id="ovTitle">ODS 层 ods_his 表注释治理总览</span></div>
+  <div class="ov-body">
+    <div class="ov-desc" id="ovDesc"></div>
+    <div class="ov-charts">
+      <div class="ov-chart"><div class="cap">表 SQL 覆盖</div><div class="donut" id="donutTbl"></div></div>
+      <div class="ov-chart"><div class="cap">列 SQL 覆盖</div><div class="donut" id="donutCol"></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="layout">
+  <!-- ===== 侧栏 ===== -->
+  <aside>
+    <input class="search" id="search" type="search" placeholder="搜索表名 / 表注释 / 列名 / SQL 注释…">
+    <div class="filters">
+      <label><input type="checkbox" id="fNoTbl"> 只看未写 SQL 的表</label>
+      <label><input type="checkbox" id="fNoCol"> 只看 SQL 有缺列的表</label>
+      <label><input type="checkbox" id="fZero"> 只看空表(0行)</label>
+      <select id="fWork">
+        <option value="">全部人工标记</option>
+        <option value="todo">待处理</option>
+        <option value="doing">进行中</option>
+        <option value="done">已完成</option>
+      </select>
+      <select id="sort">
+        <option value="cat">排序：按分类</option>
+        <option value="rows">排序：行数↓</option>
+        <option value="cols">排序：列数↓</option>
+        <option value="miss">排序：SQL 缺列数↓</option>
+        <option value="name">排序：表名</option>
+      </select>
+    </div>
+    <div class="nav-title">业务分类</div>
+    <div id="nav"></div>
+    <div class="legend">
+      <span class="dot" style="background:var(--green)"></span>SQL 已写全表　
+      <span class="dot" style="background:var(--amber)"></span>SQL 部分覆盖　
+      <span class="dot" style="background:var(--ink3)"></span>未写 SQL
+    </div>
+  </aside>
+
+  <!-- ===== 主区 ===== -->
+  <main id="main"></main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+/* ===== 数据与状态 ===== */
+const DATA = JSON.parse(document.getElementById('payload').textContent);
+const tables = DATA.tables;
+const cats = DATA.categories;
+const CAT_ORDER = cats.map(c=>c.name);
+const workStatus = JSON.parse(localStorage.getItem('ods_his_work_status')||'{}');
+function saveStatus(){localStorage.setItem('ods_his_work_status',JSON.stringify(workStatus));}
+function missOf(t){return t.cols.filter(c=>!c[6]).length;}
+function defaultStatus(t){return (t.cols.length>0&&missOf(t)===0)?'done':'todo';}  // 字段 100% 覆盖默认已完成
+function effStatus(t){return workStatus[t.n]||defaultStatus(t);}
+const state = {cat:'全部', q:'', noTbl:false, noCol:false, zero:false, work:'', sort:'cat'};
+
+const esc = s => (s==null?'':String(s)).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const fmtNum = n => Number(n||0).toLocaleString('zh-CN');
+function covColor(p){return p>=1?'var(--green)':(p>0?'var(--amber)':'#cbd3dd');}
+
+/* ===== KPI ===== */
+function renderKpis(){
+  const nt = tables.length;
+  const totCols = tables.reduce((s,t)=>s+t.cols.length,0);
+  const sqlCols = tables.reduce((s,t)=>s+t.cols.filter(c=>c[6]).length,0);
+  const sqlTbl  = tables.filter(t=>t.cols.some(c=>c[6])).length;
+  const sm = DATA.sql_meta;
+  const pct = x => (x*100).toFixed(1)+'%';
+  document.getElementById('genAt').textContent =
+    `元数据快照 ${sm.meta_snapshot} · SQL 快照 ${sm.latest_mtime} · 库统计快照 ${sm.db_stats_time||'—'} · 页面生成于 ${DATA.generated_at}`;
+  document.getElementById('kpis').innerHTML = `
+    <div class="kpi"><div class="v">${fmtNum(nt)}</div><div class="l">表总数（21 类）</div></div>
+    <div class="kpi accent"><div class="v">${fmtNum(sqlCols)}</div><div class="l">已写 SQL 列（${pct(sqlCols/totCols)}）</div></div>
+    <div class="kpi alert"><div class="v">${fmtNum(totCols-sqlCols)}</div><div class="l">未写 SQL 列</div></div>
+    <div class="kpi"><div class="v">${fmtNum(sm.statements)}</div><div class="l">SQL 语句（业务 ${sm.biz} / 占位 ${sm.allnull}）</div></div>
+    <div class="kpi progress"><div class="v">${sqlTbl}/${nt} <span style="font-size:12px;font-weight:400;color:var(--ink2)">SQL 共覆盖 ${sm.tables} 表</span></div>
+      <div class="l">SQL 已覆盖表</div>
+      <div class="bar"><i style="width:${pct(sqlTbl/nt)}"></i></div></div>`;
+}
+
+/* ===== 侧栏 ===== */
+function catTables(name){return name==='全部'?tables:tables.filter(t=>t.cat===name);}
+function sqlTblCount(list){return list.filter(t=>t.cols.some(c=>c[6])).length;}
+function renderNav(){
+  const mk = (name,cnt) => `<div class="nav-item ${state.cat===name?'active':''}" data-cat="${esc(name)}">
+      <span class="name">${esc(name)}</span>
+      <span class="mini"><i style="width:${cnt?Math.round(sqlTblCount(catTables(name))/cnt*100):0}%"></i></span>
+      <span class="cnt">${cnt}</span></div>`;
+  let html = mk('全部',tables.length);
+  for(const c of cats){html += mk(c.name, tables.filter(t=>t.cat===c.name).length);}
+  document.getElementById('nav').innerHTML = html;
+  document.querySelectorAll('.nav-item').forEach(el=>el.onclick=()=>{state.cat=el.dataset.cat;render();});
+}
+
+/* ===== 筛选 ===== */
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  let list = tables.filter(t=>{
+    if(state.cat!=='全部'&&t.cat!==state.cat) return false;
+    if(state.noTbl&&t.cols.some(c=>c[6])) return false;
+    if(state.noCol&&t.cols.every(c=>c[6])) return false;
+    if(state.zero&&Number(t.r)!==0) return false;
+    if(state.work&&effStatus(t)!==state.work) return false;
+    if(q){
+      const hay = t.n.toLowerCase()+' '+(t.c||'').toLowerCase()+' '+
+        t.cols.map(c=>c[1].toLowerCase()+' '+(c[6]||'').toLowerCase()+' '+(c[5]||'').toLowerCase()).join(' ');
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  const miss = t=>t.cols.filter(c=>!c[6]).length;
+  const cmp = {rows:(a,b)=>b.r-a.r, cols:(a,b)=>b.cols.length-a.cols.length,
+    miss:(a,b)=>miss(b)-miss(a), name:(a,b)=>a.n.localeCompare(b.n)}[state.sort];
+  if(cmp) list.sort(cmp);
+  return list;
+}
+
+/* ===== 卡片 ===== */
+function cardHtml(t,q){
+  const total=t.cols.length, sqlN=t.cols.filter(c=>c[6]).length, miss=total-sqlN, p=total?sqlN/total:0;
+  const ws = effStatus(t);
+  const badge = sqlN===0?'<span class="badge none">未写 SQL</span>':
+    (miss===0?'<span class="badge ok">SQL 已写全表</span>':`<span class="badge part">SQL 缺 ${miss} 列</span>`);
+  const nameHtml = q ? highlight(t.n,q) : esc(t.n);
+  const cmmtHtml = t.c ? (q ? highlight(t.c,q) : esc(t.c)) :
+    (t.sc ? ((q ? highlight(t.sc,q) : esc(t.sc)) + '（库无表注释 · SQL 已备）') : '（库无表注释）');
+  return `<div class="card ${ws==='done'?'work-done':ws==='doing'?'work-doing':''}" data-tn="${esc(t.n)}">
+    <div class="r1">
+      <span class="tname">${nameHtml}</span>
+      <span class="tcmmt ${!t.c?'miss':''}">${cmmtHtml}</span>
+      ${badge}
+    </div>
+    <div class="r2">
+      <span class="rows">${fmtNum(t.r)} 行</span><span>·</span><span>${total} 列 / SQL ${sqlN}</span>
+      <span class="cov"><span class="track"><i style="width:${(p*100).toFixed(1)}%;background:${covColor(p)}"></i></span>
+      <span class="pct">${(p*100).toFixed(0)}%（缺${miss}）</span></span>
+      <select class="worksel" data-tn="${esc(t.n)}" onclick="event.stopPropagation()">
+        <option value="todo"${ws==='todo'?' selected':''}>待处理</option>
+        <option value="doing"${ws==='doing'?' selected':''}>进行中</option>
+        <option value="done"${ws==='done'?' selected':''}>已完成</option>
+      </select>
+    </div>
+    <div class="detail" id="d_${esc(t.n)}"></div>
+  </div>`;
+}
+
+function detailHtml(t){
+  const rows = t.cols.map(c=>{
+    const sqlc = c[6] || '', dbc = c[5] || '';
+    const miss = !sqlc;
+    const nr = c[7];
+    const nrTxt = (nr===null||nr===undefined)?'—':(nr*100).toFixed(1)+'%';
+    return `<tr class="${miss?'miss':''}">
+      <td>${c[0]}</td>
+      <td class="cn">${esc(c[1])}</td>
+      <td class="ty">${esc(c[2])}</td>
+      <td>${c[3]==='YES'?'是':'否'}</td>
+      <td class="${nr>=0.999?'miss':''}">${nrTxt}</td>
+      <td class="cm ${miss?'miss':''}">${miss?'未写 SQL':esc(sqlc)}</td>
+      <td class="cm db">${dbc?esc(dbc):'—'}</td></tr>`;
+  }).join('');
+  const sqlN = t.cols.filter(c=>c[6]).length;
+  return `<div class="tools">
+      <button class="btn" onclick="genDdl('${esc(t.n)}',this)">查看该表 SQL / 缺列骨架</button>
+      <button class="btn" onclick="copyText(COLCSV['${esc(t.n)}'],this)">复制列清单(TSV)</button>
+      <span class="hint">已写 SQL ${sqlN} 列 · 建表时间 ${esc(t.ct)} · 只读账号不执行 DDL，脚本交 DBA</span>
+    </div>
+    <table class="coltable"><colgroup>
+      <col style="width:4%"><col style="width:21%"><col style="width:14%"><col style="width:5%"><col style="width:8%"><col style="width:28%"><col style="width:20%"></colgroup>
+      <thead><tr><th>#</th><th>列名</th><th>类型</th><th>可空</th><th>空值占比</th><th>SQL 拟注释</th><th>库现有注释</th></tr></thead>
+      <tbody>${rows}</tbody></table>
+    <pre class="ddl" id="ddl_${esc(t.n)}"></pre>`;
+}
+
+function genDdl(tn,btn){
+  const pre = document.getElementById('ddl_'+tn);
+  if(pre.style.display==='block'){pre.style.display='none';btn.textContent='查看该表 SQL / 缺列骨架';return;}
+  if(!pre.textContent){
+    const t = tables.find(x=>x.n===tn);
+    const has = t.cols.filter(c=>c[6]), lack = t.cols.filter(c=>!c[6]);
+    let s = `-- ${tn}：以下为 sql/注释DDL 已写内容（单引号 COMMENT）；缺列仅给骨架，待人工确认\n`;
+    if(has.length){
+      s += has.map(c=>`ALTER TABLE ${tn} MODIFY COLUMN ${c[1]} ${c[2]} COMMENT '${c[6].replace(/\\/g,'\\\\').replace(/'/g,"\\'")}';`).join('\n')+'\n';
+    }
+    if(lack.length){
+      s += `\n-- 未写 SQL 的 ${lack.length} 列（骨架，确认后再启用）\n`;
+      s += lack.slice(0,80).map(c=>`-- ALTER TABLE ${tn} MODIFY COLUMN ${c[1]} ${c[2]} COMMENT '【待补充】';`).join('\n');
+      if(lack.length>80) s += `\n-- …其余 ${lack.length-80} 列同上，从 CSV 真源导出更完整`;
+    }
+    pre.textContent = s;
+  }
+  pre.style.display='block';
+  btn.textContent='收起 SQL';
+}
+function copyText(txt,btn){
+  navigator.clipboard.writeText(txt).then(()=>{
+    const old=btn.textContent;btn.textContent='已复制';setTimeout(()=>btn.textContent=old,1200);
+  }).catch(()=>{window.prompt('复制失败，请手动复制：',txt);});
+}
+
+/* 列清单 TSV 缓存 */
+const COLCSV = {};
+tables.forEach(t=>{COLCSV[t.n]=['序号\t列名\t类型\t可空\t空值占比\tSQL拟注释\t库现有注释'].concat(
+  t.cols.map(c=>[c[0],c[1],c[2],c[3]==='YES'?'是':'否',
+    (c[7]===null||c[7]===undefined)?'':(c[7]*100).toFixed(1)+'%',c[6]||'',c[5]||''].join('\t'))).join('\r\n');});
+
+/* ===== 主渲染 ===== */
+function highlight(text,q){
+  if(!q) return esc(text);
+  const i=text.toLowerCase().indexOf(q);
+  if(i<0) return esc(text);
+  return esc(text.slice(0,i))+'<mark>'+esc(text.substr(i,q.length))+'</mark>'+esc(text.slice(i+q.length));
+}
+function render(){
+  const list = filtered();
+  const q = state.q.trim();
+  let html='';
+  const groups = CAT_ORDER.map(c=>({cat:c,items:list.filter(t=>t.cat===c)}))
+    .filter(g=>g.items.length||state.cat===g.cat);
+  if(!list.length){html='<div class="empty">没有符合条件的表</div>';}
+  groups.forEach(g=>{
+    const meta = cats.find(c=>c.name===g.cat);
+    const total = tables.filter(t=>t.cat===g.cat).length;
+    const sqlDone = sqlTblCount(g.items);
+    html += `<div class="cat-head"><h2>${esc(g.cat)}</h2><span class="desc">${esc(meta.desc)}　<code style="font-size:11px">${esc(meta.prefixes)}</code></span>
+      <span class="stat">筛选 ${g.items.length}/${total}　SQL 已覆盖 ${sqlDone}</span></div><div class="cards">`;
+    const items = state.sort==='cat' ? g.items.slice().sort((a,b)=>a.n.localeCompare(b.n)) : g.items;
+    items.forEach(t=>{ html += cardHtml(t,q); });
+    html += '</div>';
+  });
+  document.getElementById('main').innerHTML = html;
+  // 绑定展开/状态
+  document.querySelectorAll('.card').forEach(card=>{
+    const tn = card.dataset.tn;
+    const t = tables.find(x=>x.n===tn);
+    card.onclick = (e)=>{
+      if(e.target.closest('select,button,.detail')) return;
+      const d = card.querySelector('.detail');
+      if(!d.innerHTML) d.innerHTML = detailHtml(t);
+      card.classList.toggle('open');
+    };
+    card.querySelector('.worksel').onchange = (e)=>{
+      e.stopPropagation();
+      workStatus[tn]=e.target.value;
+      const t2=tables.find(x=>x.n===tn);
+      if(t2&&e.target.value===defaultStatus(t2)) delete workStatus[tn];  // 与默认值一致时清掉手动记录
+      saveStatus();renderKpis();renderNav();
+      card.classList.toggle('work-done',e.target.value==='done');
+      card.classList.toggle('work-doing',e.target.value==='doing');
+    };
+  });
+}
+
+/* ===== 总体概况 ===== */
+function renderOverview(){
+  const nt = tables.length;
+  const sm = DATA.sql_meta;
+  const totCols = tables.reduce((s,t)=>s+t.cols.length,0);
+  const sqlCols = tables.reduce((s,t)=>s+t.cols.filter(c=>c[6]).length,0);
+  const sqlTbl  = tables.filter(t=>t.cols.some(c=>c[6])).length;
+  const dbTbl   = tables.filter(t=>t.c).length;
+  const dbCols  = tables.reduce((s,t)=>s+t.cols.filter(c=>c[5]).length,0);
+  const other = tables.filter(t=>t.cat==='其它').length;
+  const pct = x => (x*100).toFixed(1)+'%';
+  document.getElementById('ovTitle').textContent =
+    `注释治理总览 · 口径＝sql/注释DDL 已写语句 · 元数据快照 ${sm.meta_snapshot}`;
+  document.getElementById('ovDesc').innerHTML = `
+    <div class="sentence">治理对象 <b>${fmtNum(nt)}</b> 张 ods_his_* 贴源表 / <b>${fmtNum(totCols)}</b> 列（Doris datacenter / 东华 HIS），
+      按业务归入 <b>21 个分类</b>${other?`，「其它」待确认 <b class="danger">${other}</b> 张`:''}。</div>
+    <div class="sentence">已写 SQL：<b>${sm.files}</b> 个分类脚本、<b>${sm.statements}</b> 条 <code>MODIFY COLUMN</code>
+      （业务注释 ${sm.biz} 条 + <code>(ALL NULL)</code> 占位 ${sm.allnull} 条），覆盖 <b>${sm.tables}</b> 张表；
+      另备表级注释 <b>${sm.tab_comments||0}</b> 条（表注释补充.sql）。
+      其中 <b>${sqlCols}</b> 列可在元数据快照中定位（${sqlTbl} 张表）。</div>
+    <div class="sentence">SQL 与快照对账：同表缺列 <b class="danger">${sm.unmatched_drift}</b> 条${
+      sm.unmatched_drift ? `（${sm.zero_hit_tables.length} 张表整表列名都对不上，如 ${esc(sm.zero_hit_tables.slice(0,3).join('、'))}）` : ''
+    }；快照外（非 ods_his 表）<b>${sm.unmatched_outside}</b> 条（${esc(sm.outside_tables.join('、'))}），
+      已在库内回读确认列存在、类型一致，不计作漂移。</div>
+    <div class="sentence">库里现有：表注释 <b>${dbTbl}</b> 张、列注释 <b>${fmtNum(dbCols)}</b> 列——DDL 尚未执行，
+      「SQL 拟注释」只是待执行脚本，不等于已生效。</div>`;
+  // 饼图（ECharts；加载失败时降级为文字）
+  const els = [['donutTbl','表 SQL 覆盖',sqlTbl,nt-sqlTbl],['donutCol','列 SQL 覆盖',sqlCols,totCols-sqlCols]];
+  if (typeof echarts === 'undefined'){
+    document.querySelectorAll('.donut').forEach(d=>{
+      d.outerHTML = '<div class="ov-fallback">饼图组件加载失败（需联网访问 jsDelivr CDN）<br>占比见左侧统计</div>';
+    });
+    return;
+  }
+  els.forEach(([id,label,has,miss])=>{
+    const el = document.getElementById(id);
+    if(!el) return;
+    const total = has+miss, p = total?has/total:0;
+    const chart = echarts.init(el);
+    chart.setOption({
+      tooltip:{trigger:'item', formatter:'{b}：{c}（{d}%）'},
+      legend:{bottom:0, itemWidth:9, itemHeight:9, textStyle:{fontSize:10.5,color:'#5b6675'}},
+      series:[{
+        type:'pie', radius:['52%','74%'], center:['50%','44%'], avoidLabelOverlap:true,
+        label:{show:true, position:'center', formatter:['{v|'+pct(p)+'}','{t|'+label+'覆盖}'].join('\n'),
+          rich:{v:{fontSize:19,fontWeight:700,color:miss>has?'#dc2626':'#0f766e',lineHeight:24},
+                t:{fontSize:10.5,color:'#8b96a5'}}},
+        labelLine:{show:false},
+        data:[
+          {value:has, name:'已有', itemStyle:{color:'#0f766e'}},
+          {value:miss, name:'缺失', itemStyle:{color:'#dc2626'}}
+        ]
+      }]
+    });
+    charts.push(chart);
+  });
+}
+const charts = [];
+
+/* ===== 事件 ===== */
+document.getElementById('search').oninput = e=>{state.q=e.target.value;render();};
+document.getElementById('fNoTbl').onchange = e=>{state.noTbl=e.target.checked;render();};
+document.getElementById('fNoCol').onchange = e=>{state.noCol=e.target.checked;render();};
+document.getElementById('fZero').onchange = e=>{state.zero=e.target.checked;render();};
+document.getElementById('fWork').onchange = e=>{state.work=e.target.value;render();};
+document.getElementById('sort').onchange = e=>{state.sort=e.target.value;render();};
+window.addEventListener('resize',()=>charts.forEach(c=>c.resize()));
+renderKpis();renderOverview();renderNav();render();
+</script>
+</body>
+</html>

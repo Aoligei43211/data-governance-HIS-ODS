@@ -1,0 +1,30 @@
+﻿表名,列名,SQL拟注释,库现有注释,处置,所在脚本
+ods_his_pac_ward,ward_roomdr,房间指针→ods_his_pac_room.room_rowid,房间,执行前跳过（既有注释不动）,01_患者建档与就诊.sql
+ods_his_inc_itm,inci_incpo_dr,(ALL NULL),Des Ref to INCPO (Stock type/ PO Type),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_inctg_dr,(ALL NULL),Des Ref to INCTG (Stock take group),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_ctvat_dr,(ALL NULL),Des Ref to CTVAT (des ref to get VAT),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_ctloc_dr,科室指针→ods_his_ct_loc.ctloc_rowid,Des Ref to CTLOC (Main Loc/Warehouse),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_minqty,(ALL NULL),Minimum Quantity (Safety stock level),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_maxqty,(ALL NULL),Maximum Quantity (Limit of storage),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_reordlevel,(ALL NULL),Reorder Level (EOQ),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_reordqty,(ALL NULL),Reorder Quantity (EOQ),执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_dirtyqty,(ALL NULL),Dirty Qty,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_financecategory,(ALL NULL),Finance Category,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_stercat_dr,灭菌类别指针→ods_his_inc_sterilecategory.SCAT_RowId,Des Ref INC SterCat,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_stockqtylastyear,(ALL NULL),Stock Qty of Prev. Year,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_stockamtlastyear,(ALL NULL),Stock Amt of Prev. Year,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_finalvendor_dr,(ALL NULL),Des Ref Vendor,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_stocklocations,(ALL NULL),Stock Locations of item,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_wardstock,(ALL NULL),Ward Stock Replenishment Option,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_barcode,(ALL NULL),BarCode,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_account_dr,(ALL NULL),Des Ref Account,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_reportingdays,(ALL NULL),Reporting Days,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_account1_dr,(ALL NULL),Des Ref Account1,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_prefvendor_dr,(ALL NULL),Des Ref PrefVendor,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_packinstr_dr,(ALL NULL),Des Ref PackInstr,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_inc_itm,inci_lightsens_dr,(ALL NULL),Des Ref LightSens,执行前跳过（既有注释不动）,11_耗材物资与库存.sql
+ods_his_ct_zip,CTZIP_HCA_DR,(ALL NULL),指向健康监护区域CT_HealthCareArea表的Row ID,执行前跳过（既有注释不动）,15_公共码表与机构.sql
+ods_his_ct_zip,CTZIP_Complement,(ALL NULL),补充说明,执行前跳过（既有注释不动）,15_公共码表与机构.sql
+ods_his_ct_zip,CTZIP_Type,(ALL NULL),邮编类别,执行前跳过（既有注释不动）,15_公共码表与机构.sql
+ods_his_ct_zip,CTZIP_Active,(ALL NULL),是否为默认值,执行前跳过（既有注释不动）,15_公共码表与机构.sql
+ods_his_ct_zip,CTZIP_Remark,(ALL NULL),备注,执行前跳过（既有注释不动）,15_公共码表与机构.sql

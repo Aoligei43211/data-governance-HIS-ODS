@@ -1,0 +1,2672 @@
+{
+  "ods_ris_icnris_exam_bg": {
+    "CBGYS": {
+      "n_distinct": "20",
+      "values": [
+        "190081",
+        "190151",
+        "190462",
+        "190499",
+        "190572",
+        "190645",
+        "190786",
+        "190816",
+        "190933",
+        "190964",
+        "191060",
+        "191285",
+        "191373",
+        "191374",
+        "191383",
+        "191400",
+        "191589",
+        "191821",
+        "admin",
+        "fs"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CBGYSXM": {
+      "n_distinct": "20",
+      "values": [
+        "admin",
+        "何学红",
+        "傅磊",
+        "刘婷婷",
+        "刘岁寒",
+        "刘杰",
+        "向守洪",
+        "周贵芳",
+        "康钟井",
+        "张瓅引",
+        "戚跃勇",
+        "放射管理员",
+        "李夕彤",
+        "杜根发",
+        "王钰",
+        "瞿浩帆",
+        "罗春兰",
+        "许子君",
+        "陈俊源",
+        "黄雅雪"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CSHYS": {
+      "n_distinct": "21",
+      "values": [
+        "-",
+        "190022",
+        "190081",
+        "190151",
+        "190462",
+        "190499",
+        "190572",
+        "190645",
+        "190786",
+        "190816",
+        "190933",
+        "190964",
+        "191060",
+        "191285",
+        "191373",
+        "191374",
+        "191383",
+        "191400",
+        "191589",
+        "191821",
+        "admin"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CSHYSXM": {
+      "n_distinct": "21",
+      "values": [
+        "-",
+        "admin",
+        "何学红",
+        "傅磊",
+        "刘婷婷",
+        "刘岁寒",
+        "刘杰",
+        "向守洪",
+        "周贵芳",
+        "康钟井",
+        "张瓅引",
+        "戚跃勇",
+        "李夕彤",
+        "杜根发",
+        "王钰",
+        "瞿浩帆",
+        "罗春兰",
+        "许子君",
+        "陈俊源",
+        "黄宇轲",
+        "黄雅雪"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CFLAG": {
+      "n_distinct": "2",
+      "values": [
+        "0",
+        "9"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CBGZT": {
+      "n_distinct": "5",
+      "values": [
+        "已书写",
+        "已删除",
+        "已审核",
+        "已提交",
+        "已退回"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CBGLX": {
+      "n_distinct": "4",
+      "values": [
+        "--",
+        "退费\n\n",
+        "随访,",
+        "随访,随访,"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CJBGL": {
+      "n_distinct": "3",
+      "values": [
+        "-",
+        "--",
+        "退费\n\n"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CICD10": {
+      "n_distinct": "5",
+      "values": [
+        "-",
+        "144",
+        "RADS 1",
+        "RADS 2",
+        "指骨良性肿瘤"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CHTTS": {
+      "n_distinct": "9",
+      "values": [
+        "-",
+        "0",
+        "1",
+        "11",
+        "12",
+        "图像不全",
+        "误点",
+        "退费",
+        "部位"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CHTYY": {
+      "n_distinct": "7",
+      "values": [
+        "-",
+        "0",
+        "1",
+        "图像不全",
+        "误点",
+        "退费",
+        "非本人"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CHTMS": {
+      "n_distinct": "9",
+      "values": [
+        "-",
+        "0",
+        "1",
+        "1\n",
+        "111",
+        "开单错误",
+        "无\n",
+        "误点",
+        "退费\n\n"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "DBGFFSJ": {
+      "n_distinct": "2",
+      "values": [
+        "2020-05-04 22:19:42",
+        "2020-05-24 13:54:44"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CQC_REPORT": {
+      "n_distinct": "4",
+      "values": [
+        "-",
+        "乙",
+        "乙-",
+        "甲"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CQC_FILM": {
+      "n_distinct": "3",
+      "values": [
+        "-",
+        "丙",
+        "甲"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CQC_CRITCAL": {
+      "n_distinct": "2",
+      "values": [
+        "0",
+        "1"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CQC_CRITCAL_CONTENT": {
+      "n_distinct": "2",
+      "values": [
+        "-",
+        "RADS 1"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CXGYSXM": {
+      "n_distinct": "21",
+      "values": [
+        "admin",
+        "何学红",
+        "傅磊",
+        "刘婷婷",
+        "刘岁寒",
+        "刘杰",
+        "向守洪",
+        "周贵芳",
+        "康钟井",
+        "张瓅引",
+        "戚跃勇",
+        "放射管理员",
+        "李夕彤",
+        "杜根发",
+        "王钰",
+        "瞿浩帆",
+        "罗春兰",
+        "许子君",
+        "陈俊源",
+        "黄宇轲",
+        "黄雅雪"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_slow_pa_adm": {
+    "PAADM_Type": {
+      "n_distinct": "4",
+      "values": [
+        "E",
+        "H",
+        "I",
+        "O"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_CurrentWard_DR": {
+      "n_distinct": "45",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "21",
+        "34",
+        "35",
+        "37",
+        "41",
+        "43",
+        "45",
+        "46",
+        "47",
+        "57",
+        "60",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "72",
+        "73",
+        "76",
+        "79",
+        "80",
+        "81",
+        "84",
+        "85",
+        "86",
+        "89",
+        "90"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_VisitStatus": {
+      "n_distinct": "4",
+      "values": [
+        "A",
+        "C",
+        "D",
+        "P"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_AdmCateg_DR": {
+      "n_distinct": "2",
+      "values": [
+        "1",
+        "2"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_AdmSrc_DR": {
+      "n_distinct": "4",
+      "values": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_Priority_DR": {
+      "n_distinct": "4",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "19"
+      ],
+      "dict_table": "ods_his_oec_priority",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAADM_DischCond_DR": {
+      "n_distinct": "7",
+      "values": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "27"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_Epissubtype_DR": {
+      "n_distinct": "3",
+      "values": [
+        "6",
+        "30",
+        "46"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_AdmReason_DR": {
+      "n_distinct": "22",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "11",
+        "12",
+        "16",
+        "32",
+        "33",
+        "37",
+        "40",
+        "43",
+        "44",
+        "45",
+        "46",
+        "49"
+      ],
+      "dict_table": "ods_his_pac_admreason",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAADM_ReferralPriority_DR": {
+      "n_distinct": "4",
+      "values": [
+        "4",
+        "5",
+        "18",
+        "19"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_ReadmToRehab_DR": {
+      "n_distinct": "4",
+      "values": [
+        "1",
+        "2",
+        "4",
+        "7"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_BillFlag": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_FirstOrReadmis": {
+      "n_distinct": "2",
+      "values": [
+        "F",
+        "R"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_Completed": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAADM_EstDischConfirmed": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_slow_pa_patmas": {
+    "papmi_sex_dr": {
+      "n_distinct": "6",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "34"
+      ],
+      "dict_table": "ods_his_ct_sex",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "papmi_cardtype_dr": {
+      "n_distinct": "12",
+      "values": [
+        "0",
+        "1",
+        "20",
+        "21",
+        "22",
+        "23",
+        "25",
+        "26",
+        "27",
+        "29",
+        "30",
+        "31"
+      ],
+      "dict_table": "ods_his_pac_cardtype",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "papmi_active": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "papmi_deceased": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "papmi_allergy": {
+      "n_distinct": "7",
+      "values": [
+        "190944",
+        "A46724867",
+        "F06350203",
+        "复方盐酸阿替卡因注射液",
+        "复方盐酸阿替卡因注射液(丰原)(卡式芯)",
+        "复方阿替卡因注射液",
+        "复方阿替卡因注射液瞬间过敏，盐酸甲哌卡因注射液延迟过敏"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "papmi_ct_province_dr": {
+      "n_distinct": "31",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "dict_table": "ods_his_ct_province",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "papmi_vipflag": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "papmi_name6": {
+      "n_distinct": "7",
+      "values": [
+        "18",
+        "3柜",
+        "400062",
+        "500101199303223641",
+        "C",
+        "重",
+        "重庆市"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_his_pa_person": {
+    "PAPER_Sex_DR": {
+      "n_distinct": "6",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "34"
+      ],
+      "dict_table": "ods_his_ct_sex",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Marital_DR": {
+      "n_distinct": "8",
+      "values": [
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "dict_table": "ods_his_ct_marital",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_SocialStatus_DR": {
+      "n_distinct": "21",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "13",
+        "22",
+        "23",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ],
+      "dict_table": "ods_his_ct_socialstatus",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Occupation_DR": {
+      "n_distinct": "13",
+      "values": [
+        "316",
+        "317",
+        "318",
+        "319",
+        "320",
+        "321",
+        "322",
+        "323",
+        "324",
+        "325",
+        "326",
+        "327",
+        "328"
+      ],
+      "dict_table": "ods_his_ct_occupation",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Country_DR": {
+      "n_distinct": "26",
+      "values": [
+        "1",
+        "2",
+        "12",
+        "14",
+        "39",
+        "45",
+        "46",
+        "47",
+        "67",
+        "76",
+        "77",
+        "84",
+        "107",
+        "109",
+        "115",
+        "130",
+        "154",
+        "161",
+        "192",
+        "205",
+        "210",
+        "221",
+        "223",
+        "224",
+        "226",
+        "227"
+      ],
+      "dict_table": "ods_his_ct_country",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Nation_DR": {
+      "n_distinct": "44",
+      "values": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "44",
+        "45",
+        "47",
+        "48",
+        "56",
+        "62"
+      ],
+      "dict_table": "ods_his_ct_nation",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Name6": {
+      "n_distinct": "7",
+      "values": [
+        "18",
+        "3柜",
+        "400062",
+        "500101199303223641",
+        "C",
+        "重",
+        "重庆市"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_CTRLT_DR": {
+      "n_distinct": "11",
+      "values": [
+        "0",
+        "1",
+        "173",
+        "174",
+        "176",
+        "177",
+        "178",
+        "179",
+        "180",
+        "181",
+        "182"
+      ],
+      "dict_table": "ods_his_ct_relation",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_CT_Province_DR": {
+      "n_distinct": "31",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "dict_table": "ods_his_ct_province",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_HCP_DR": {
+      "n_distinct": "8",
+      "values": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "26",
+        "31",
+        "41"
+      ],
+      "dict_table": "ods_his_ct_healthcareprovider",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "PAPER_Province_Birth_DR": {
+      "n_distinct": "31",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_EmployeeFunction": {
+      "n_distinct": "2",
+      "values": [
+        "8",
+        "11"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_Deceased": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_ForeignCardTypeDR": {
+      "n_distinct": "5",
+      "values": [
+        "20",
+        "22",
+        "25",
+        "26",
+        "30"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_NokAddress2": {
+      "n_distinct": "5",
+      "values": [
+        "北大资源博雅东项目",
+        "珞璜宝湾物流园项目",
+        "重庆中车轨道装备检修服务有限公司",
+        "重庆京东方项目",
+        "金科联发东悦府项目"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_Para": {
+      "n_distinct": "4",
+      "values": [
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_PreTerm": {
+      "n_distinct": "4",
+      "values": [
+        "1.0",
+        "2.0",
+        "3.0",
+        "4.0"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "PAPER_PatSource": {
+      "n_distinct": "20",
+      "values": [
+        "52",
+        "",
+        "1",
+        "52",
+        "",
+        "10",
+        "52",
+        "",
+        "11",
+        "52",
+        "",
+        "12",
+        "52",
+        "",
+        "13",
+        "52",
+        "",
+        "14",
+        "52",
+        "",
+        "16",
+        "52",
+        "",
+        "17",
+        "52",
+        "",
+        "18",
+        "52",
+        "",
+        "19",
+        "52",
+        "",
+        "3",
+        "52",
+        "",
+        "4",
+        "52",
+        "",
+        "5",
+        "52",
+        "",
+        "6",
+        "52",
+        "",
+        "7",
+        "52",
+        "",
+        "8",
+        "52",
+        "",
+        "9",
+        "其他",
+        "否",
+        "朋友介绍"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_ris_icnris_exam": {
+    "cmodality": {
+      "n_distinct": "5",
+      "values": [
+        "CT",
+        "DR",
+        "DSA",
+        "MG",
+        "MR"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbrlx": {
+      "n_distinct": "5",
+      "values": [
+        "住院",
+        "体检",
+        "急诊",
+        "社保",
+        "门诊"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbqh": {
+      "n_distinct": "2",
+      "values": [
+        "待定",
+        "病区"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "csex": {
+      "n_distinct": "4",
+      "values": [
+        "女",
+        "未知",
+        "未知性别",
+        "男"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "csfzt": {
+      "n_distinct": "3",
+      "values": [
+        "已删除",
+        "已收费",
+        "未收费"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjczt": {
+      "n_distinct": "7",
+      "values": [
+        "呼叫中",
+        "已删除",
+        "已报到",
+        "已挂起",
+        "已登记",
+        "有图像",
+        "检查中"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "clczd": {
+      "n_distinct": "5",
+      "values": [
+        "-",
+        "0000024620",
+        "cd",
+        "胆总管结石伴胆管炎",
+        "骨折"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbgsj": {
+      "n_distinct": "7",
+      "values": [
+        "2022-11-28 14:06:20",
+        "2022-6-27 20:23:29",
+        "2023/7/22 13:26:57",
+        "2024-6-2 5:36:12",
+        "2024/1/21",
+        "2025-6-26 20:05:58",
+        "2025/11/24 12:13:23"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbgys": {
+      "n_distinct": "21",
+      "values": [
+        "190081",
+        "190151",
+        "190462",
+        "190499",
+        "190572",
+        "190629",
+        "190645",
+        "190786",
+        "190816",
+        "190933",
+        "190964",
+        "191060",
+        "191285",
+        "191373",
+        "191374",
+        "191383",
+        "191400",
+        "191589",
+        "191821",
+        "admin",
+        "fs"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbgysxm": {
+      "n_distinct": "21",
+      "values": [
+        "admin",
+        "何学红",
+        "傅磊",
+        "刘婷婷",
+        "刘岁寒",
+        "刘杰",
+        "向守洪",
+        "周贵芳",
+        "康钟井",
+        "张瓅引",
+        "戚跃勇",
+        "放射管理员",
+        "李夕彤",
+        "杜根发",
+        "王钰",
+        "瞿浩帆",
+        "米鹏",
+        "罗春兰",
+        "许子君",
+        "陈俊源",
+        "黄雅雪"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjclx": {
+      "n_distinct": "14",
+      "values": [
+        "-",
+        ".",
+        "0000005335",
+        "0000018652",
+        "0000407974",
+        "0000747289",
+        "6933631577891",
+        "PTAEMD0043",
+        "`1829rfv un7mi8o9p\\",
+        "、、",
+        "】",
+        "增强",
+        "平扫",
+        "平扫+增强"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ccxff": {
+      "n_distinct": "5",
+      "values": [
+        "-",
+        "--",
+        "CT",
+        "·",
+        "碘佛醇注射液"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cyxj": {
+      "n_distinct": "2",
+      "values": [
+        "普通",
+        "紧急"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbgzt": {
+      "n_distinct": "6",
+      "values": [
+        "已书写",
+        "已删除",
+        "已审核",
+        "已提交",
+        "已退回",
+        "未报告"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cyyzt": {
+      "n_distinct": "3",
+      "values": [
+        "报告时间",
+        "普通",
+        "预约"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjpzt": {
+      "n_distinct": "2",
+      "values": [
+        "已取",
+        "未取"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "iroomid": {
+      "n_distinct": "20",
+      "values": [
+        "0",
+        "14650",
+        "16272",
+        "220554",
+        "220557",
+        "2117046",
+        "2120954",
+        "2120955",
+        "2120956",
+        "6981445",
+        "7148389",
+        "8915428",
+        "8920934",
+        "8929329",
+        "10825842",
+        "14210934",
+        "23565934",
+        "29925630",
+        "29925637",
+        "29993310"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "croom": {
+      "n_distinct": "26",
+      "values": [
+        "-",
+        "1号检查室",
+        "2号检查室",
+        "3.0T核磁共振检查室",
+        "3号检查室",
+        "4号检查室",
+        "CT（1）检查室",
+        "CT（2）检查室",
+        "DR床旁",
+        "DR（1）检查室",
+        "DR（2）检查室",
+        "介入（1）室",
+        "介入（2）室",
+        "体检2楼CT检查室",
+        "体检3楼DR检查室",
+        "体检CT检查室",
+        "体检DR检查室",
+        "体检骨密度检查室",
+        "核磁共振检查室",
+        "牙片(大CT)",
+        "牙片(小CT)",
+        "牙片室",
+        "牙片室1",
+        "牙片室2",
+        "牙科诊室",
+        "胃肠检查室"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryid_sp": {
+      "n_distinct": "26",
+      "values": [
+        "-",
+        "190081",
+        "190083",
+        "190237",
+        "190238",
+        "190459",
+        "190587",
+        "190629",
+        "190630",
+        "190810",
+        "190816",
+        "190964",
+        "190965",
+        "190971",
+        "190984",
+        "191265",
+        "191289",
+        "191461",
+        "191502",
+        "191521",
+        "191527",
+        "191528",
+        "191551",
+        "191640",
+        "192032",
+        "admin"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryname_sp": {
+      "n_distinct": "27",
+      "values": [
+        "admin",
+        "任宇",
+        "冉海江",
+        "刘杰",
+        "刘海博",
+        "吴浩",
+        "宋治金",
+        "崔寒露",
+        "康钟井",
+        "张昆盈",
+        "徐文静",
+        "徐鑫",
+        "李冠霖",
+        "李夕彤",
+        "杨文豪",
+        "杨朝森",
+        "王玉柱",
+        "王福建",
+        "米鹏",
+        "肖习",
+        "肖鑫懿",
+        "胡飞",
+        "谭显华",
+        "陈俊源",
+        "陈康康",
+        "黄宇轲",
+        "黄文洋"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryid_cz": {
+      "n_distinct": "29",
+      "values": [
+        "190081",
+        "190083",
+        "190151",
+        "190237",
+        "190238",
+        "190400",
+        "190459",
+        "190587",
+        "190629",
+        "190630",
+        "190635",
+        "190810",
+        "190816",
+        "190964",
+        "190965",
+        "190971",
+        "190984",
+        "191265",
+        "191289",
+        "191383",
+        "191461",
+        "191502",
+        "191521",
+        "191527",
+        "191528",
+        "191551",
+        "191640",
+        "192032",
+        "admin"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryname_cz": {
+      "n_distinct": "29",
+      "values": [
+        "admin",
+        "任宇",
+        "冉海江",
+        "凌受洪",
+        "刘杰",
+        "刘海博",
+        "向守洪",
+        "吴浩",
+        "宋治金",
+        "崔寒露",
+        "康钟井",
+        "张昆盈",
+        "徐文静",
+        "徐鑫",
+        "戚跃勇",
+        "李冠霖",
+        "杨文豪",
+        "杨朝森",
+        "王玉柱",
+        "王福建",
+        "米鹏",
+        "肖习",
+        "肖鑫懿",
+        "胡飞",
+        "谭亚军",
+        "谭显华",
+        "陈俊源",
+        "陈康康",
+        "黄文洋"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryid_fjs": {
+      "n_distinct": "15",
+      "values": [
+        "--",
+        "190010",
+        "190083",
+        "190238",
+        "190587",
+        "190629",
+        "190630",
+        "190641",
+        "190645",
+        "190964",
+        "191521",
+        "191551",
+        "192032",
+        "admin",
+        "fs"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcryname_fjs": {
+      "n_distinct": "15",
+      "values": [
+        "--",
+        "admin",
+        "任宇",
+        "冉海江",
+        "向珈瑶",
+        "放射管理员",
+        "李冠霖",
+        "李夕彤",
+        "王福建",
+        "米鹏",
+        "肖鑫懿",
+        "胡飞",
+        "郑艳",
+        "陈俊源",
+        "陈康康"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjczsyw": {
+      "n_distinct": "3",
+      "values": [
+        "--",
+        "6-542",
+        "碘佛醇注射液"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjpgg": {
+      "n_distinct": "3",
+      "values": [
+        "--",
+        "10*8",
+        "16*10"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjpsl": {
+      "n_distinct": "3",
+      "values": [
+        "0",
+        "1",
+        "2"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcjs": {
+      "n_distinct": "17",
+      "values": [
+        "-",
+        "--",
+        "-DR",
+        "-冠状动脉CTA",
+        "CT",
+        "DR",
+        "MRI",
+        "冠状动脉钙化积分",
+        "增强",
+        "头颅CT平扫",
+        "头颈部CTA",
+        "平扫",
+        "平扫+增强",
+        "直肠MRI增强（下段）",
+        "肺部低剂量CT平扫",
+        "胸片",
+        "脑垂体磁共振平扫"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ctjx3": {
+      "n_distinct": "3",
+      "values": [
+        "-",
+        "阳性",
+        "阴性"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ctjx4": {
+      "n_distinct": "3",
+      "values": [
+        "-",
+        "不符合",
+        "符合"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ctjx6": {
+      "n_distinct": "37",
+      "values": [
+        "2020-03-25 10:31:14",
+        "2020-08-17 09:28:17",
+        "2020-09-04 08:31:35",
+        "2021-07-18 09:51:03",
+        "2021-08-10 11:51:52",
+        "2021-08-23 10:58:47",
+        "2021-09-13 13:45:35",
+        "2021-11-18 09:23:37",
+        "2021-11-18 09:53:55",
+        "2022-02-20 08:32:25",
+        "2022-05-28 09:04:54",
+        "2022-05-28 12:28:31",
+        "2022-08-08 08:39:15",
+        "2022-09-28 20:04:04",
+        "2023-02-06 11:00:13",
+        "2023-02-07 14:44:36",
+        "2023-02-08 09:55:07",
+        "2023-02-13 11:10:05",
+        "2023-02-17 10:24:04",
+        "2023-02-20 11:09:07",
+        "2023-05-04 13:00:45",
+        "2023-05-12 14:32:44",
+        "2023-06-06 08:07:45",
+        "2023-06-07 08:17:46",
+        "2023-06-20 08:03:02",
+        "2023-08-02 15:07:44",
+        "2023-08-06 11:33:19",
+        "2023-10-20 15:42:55",
+        "2023-11-04 11:17:03",
+        "2024-01-26 11:29:11",
+        "2024-07-12 14:55:27",
+        "2024-07-15 11:58:03",
+        "2024-07-30 10:42:42",
+        "2024-09-11 10:09:36",
+        "2024-11-26 11:30:14",
+        "2025-12-01 14:45:41",
+        "2026-06-04 10:21:29"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ctjx7": {
+      "n_distinct": "2",
+      "values": [
+        "1",
+        "2"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcjl": {
+      "n_distinct": "49",
+      "values": [
+        "--",
+        "--改为右肩关节",
+        "3天前胃切除，无法喝水",
+        "PICC",
+        "不观察胆囊，无需涨尿",
+        "临床医嘱：不喝水",
+        "临床医嘱：今日上午行胃息肉手术，暂不喝水",
+        "临床医嘱：无需空腹",
+        "临床要求手侧位。",
+        "临床要求：麻烦看一下双侧肾上腺。",
+        "冈上肌出口位",
+        "卧位，内衣无法取",
+        "卧位，内衣无法取出",
+        "卧位，被动体位",
+        "只看肝脏和脾脏。",
+        "右上肢无法上举，被动体位。",
+        "右手体位受限。",
+        "右足体表异物，已确认",
+        "外伤后，被动体位",
+        "左肺上叶穿刺术后两小时，观察评估气胸状况。",
+        "患儿配合度较差，被动体位",
+        "患者体位不适，无法配合，被动体位。",
+        "患者假牙无法取脱，且焦虑，并伴有不自主运动，无法完全配合检查，被动体位。\n告知临床后，坚持检查。",
+        "患者吃过早餐，已于医生沟通，主要观察肝周积液",
+        "患者无法右斜位.",
+        "患者无法站立，卧位检查，被动体位。",
+        "患者无法配合",
+        "患者无法饮水，无法举手",
+        "患者无自主意识，被动体位，双手无法上举。",
+        "患者活动受限，无法脱取内衣。",
+        "患者自愿放弃左膝关节平扫",
+        "患者自述不取内衣。",
+        "患者自述内衣无法取。",
+        "患者自述无法取内衣。",
+        "患者自述自昨晚8点后无进食饮水。",
+        "患者被动体位",
+        "无家属，无法举手",
+        "无法更换内衣",
+        "无法涨尿。",
+        "术后复查，被动体位",
+        "牙套无法取",
+        "甲状腺结节复查",
+        "经临床确认，被动体位。",
+        "自主疼痛，无外伤史",
+        "自述内衣无法取。",
+        "被动体位",
+        "被动体位。",
+        "隆胸。",
+        "骨折后复查，被动体位"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ccxfw": {
+      "n_distinct": "8",
+      "values": [
+        "-",
+        "--",
+        "UNG",
+        "ung",
+        "冠状位TSE/T2WI FS",
+        "横断位、冠状位 HASTE/T2WI",
+        "横轴位SE/T1WI TSE/T2WI",
+        "横轴位：TSE/T2WI"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ccxch": {
+      "n_distinct": "4",
+      "values": [
+        "-",
+        "10mm",
+        "20mm",
+        "分解"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "ibgcs": {
+      "n_distinct": "12",
+      "values": [
+        "0.00",
+        "1.00",
+        "2.00",
+        "3.00",
+        "4.00",
+        "5.00",
+        "6.00",
+        "8.00",
+        "9.00",
+        "10.00",
+        "20.00",
+        "21.00"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cjcpdhqz": {
+      "n_distinct": "2",
+      "values": [
+        "急诊",
+        "预约"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cdjrybm": {
+      "n_distinct": "49",
+      "values": [
+        "190010",
+        "190011",
+        "190081",
+        "190083",
+        "190135",
+        "190237",
+        "190238",
+        "190261",
+        "190279",
+        "190318",
+        "190341",
+        "190429",
+        "190459",
+        "190462",
+        "190499",
+        "190508",
+        "190534",
+        "190572",
+        "190587",
+        "190629",
+        "190635",
+        "190641",
+        "190644",
+        "190645",
+        "190786",
+        "190810",
+        "190816",
+        "190927",
+        "190931",
+        "190942",
+        "190964",
+        "190965",
+        "190971",
+        "190984",
+        "190992",
+        "191065",
+        "191245",
+        "191255",
+        "191265",
+        "191289",
+        "191461",
+        "191502",
+        "191521",
+        "191527",
+        "191528",
+        "191551",
+        "191640",
+        "192032",
+        "admin"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cdjryxm": {
+      "n_distinct": "49",
+      "values": [
+        "admin",
+        "于文春",
+        "代娅鹃",
+        "代玲",
+        "何学红",
+        "冉海江",
+        "刘婷婷",
+        "刘晓玲",
+        "刘杰",
+        "刘海博",
+        "向珈瑶",
+        "吴浩",
+        "喻瑶瑶",
+        "孙云兰",
+        "宋治金",
+        "崔寒露",
+        "康钟井",
+        "张昆盈",
+        "徐文静",
+        "徐鑫",
+        "李冠霖",
+        "李双",
+        "李夕彤",
+        "杜根发",
+        "杨仁欢",
+        "杨文豪",
+        "杨朝森",
+        "王玉柱",
+        "王福建",
+        "王钰",
+        "米鹏",
+        "肖习",
+        "肖盛英",
+        "肖鑫懿",
+        "胡飞",
+        "苏小蓉",
+        "苏艳玲",
+        "莫麒琪",
+        "蒋一宁",
+        "蒋莹银",
+        "谭亚军",
+        "谭显华",
+        "郑艳",
+        "郭劭鹏",
+        "郭红",
+        "陈俊源",
+        "陈康康",
+        "高洁",
+        "黄文洋"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "caccno2": {
+      "n_distinct": "5",
+      "values": [
+        "11199327,11199329",
+        "12097455,12097853",
+        "12283056",
+        "12384358,12384370",
+        "12585206,12585218"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cgzl_bsh": {
+      "n_distinct": "4",
+      "values": [
+        " ",
+        "0",
+        "493··0000749378",
+        "·"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "cbwgroup": {
+      "n_distinct": "16",
+      "values": [
+        "''",
+        "'',''",
+        "'','',''",
+        "'','','',''",
+        "'','','','',''",
+        "'','','','','',''",
+        ",",
+        ",,",
+        ",,,",
+        ",,,,",
+        ",,,,,",
+        ",,,,,,",
+        ",,,,,,,",
+        ",,,,,,,,",
+        ",,,,,,,,,",
+        ",,,,,,,,,,,,,,,,,,"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_his_arc_itmmast": {
+    "arcim_sensitive": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_sensitiveorder": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_maxqty": {
+      "n_distinct": "3",
+      "values": [
+        "10.0000",
+        "45.0000",
+        "50.0000"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_defpriority_dr": {
+      "n_distinct": "5",
+      "values": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "30"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_chgpostflg": {
+      "n_distinct": "2",
+      "values": [
+        "O",
+        "Upon Order Entry"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_orderonitsown": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_updateuser": {
+      "n_distinct": "31",
+      "values": [
+        "1",
+        "6",
+        "11931",
+        "11936",
+        "11945",
+        "11954",
+        "11997",
+        "12027",
+        "12084",
+        "12146",
+        "12157",
+        "12183",
+        "12261",
+        "12356",
+        "12372",
+        "12374",
+        "12393",
+        "12440",
+        "12503",
+        "12673",
+        "12693",
+        "12849",
+        "13041",
+        "13307",
+        "13416",
+        "13493",
+        "13520",
+        "13677",
+        "13787",
+        "13980",
+        "14042"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_alloworderwostockcheck": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_useodbcforword": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_chgorderperhour": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_maxcumdose": {
+      "n_distinct": "2",
+      "values": [
+        "2.5000",
+        "50.0000"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_noofcumdays": {
+      "n_distinct": "2",
+      "values": [
+        "10.0000",
+        "30.0000"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_text1": {
+      "n_distinct": "4",
+      "values": [
+        "N",
+        "Y",
+        "传承健康卡项目",
+        "输送导管系统"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_maxqtyperday": {
+      "n_distinct": "3",
+      "values": [
+        "15.0000",
+        "45.0000",
+        "100.0000"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_restrictem": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_restrictip": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_restrictop": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "arcim_restricthp": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_his_oe_orditem": {
+    "OEORI_Abnormal": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_Action_DR": {
+      "n_distinct": "4",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "11"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_AdministerSkinTest": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_BBExtCode": {
+      "n_distinct": "18",
+      "values": [
+        "1",
+        "11",
+        "12",
+        "16",
+        "2",
+        "3",
+        "32",
+        "33",
+        "37",
+        "40",
+        "43",
+        "49",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "true"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_Billed": {
+      "n_distinct": "5",
+      "values": [
+        "B",
+        "I",
+        "P",
+        "R",
+        "TB"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_CoverMainIns": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_ItemGroup": {
+      "n_distinct": "2",
+      "values": [
+        "0",
+        "1"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_ItemStat_DR": {
+      "n_distinct": "6",
+      "values": [
+        "1",
+        "2",
+        "4",
+        "6",
+        "10",
+        "12"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_PhSpecInstr": {
+      "n_distinct": "9",
+      "values": [
+        "先煎",
+        "兑服",
+        "冲服",
+        "包煎",
+        "单包",
+        "后下",
+        "打碎煎",
+        "烊化",
+        "煎服"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_Priority_DR": {
+      "n_distinct": "10",
+      "values": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "29",
+        "30",
+        "53"
+      ],
+      "dict_table": "ods_his_oec_priority",
+      "e3_status": "dict_matched(行id命中,同E1)"
+    },
+    "OEORI_Qty": {
+      "n_distinct": "42",
+      "values": [
+        "0",
+        "00",
+        "01",
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "1·1",
+        "1天",
+        "1月",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "27",
+        "2周",
+        "2月",
+        "3",
+        "30",
+        "4",
+        "47",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "bid",
+        "qd",
+        "·",
+        "、1",
+        "半",
+        "晚",
+        "每晚"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_Unit_DR": {
+      "n_distinct": "49",
+      "values": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "8",
+        "10",
+        "12",
+        "20",
+        "34",
+        "38",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "72",
+        "73",
+        "84",
+        "88",
+        "97",
+        "99",
+        "109",
+        "111",
+        "112",
+        "113",
+        "119",
+        "120",
+        "126",
+        "140",
+        "142",
+        "154",
+        "166",
+        "167",
+        "209",
+        "210",
+        "212",
+        "213",
+        "214",
+        "217",
+        "218",
+        "243",
+        "331",
+        "340",
+        "376",
+        "377",
+        "390",
+        "404",
+        "472"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_AnaOper_DR": {
+      "n_distinct": "8",
+      "values": [
+        "2689208",
+        "",
+        "1",
+        "",
+        "1",
+        "2902380",
+        "",
+        "1",
+        "",
+        "1",
+        "3166706",
+        "",
+        "1",
+        "",
+        "3",
+        "3263506",
+        "",
+        "1",
+        "",
+        "1",
+        "3352172",
+        "",
+        "1",
+        "",
+        "1",
+        "3384054",
+        "",
+        "1",
+        "",
+        "1",
+        "3385038",
+        "",
+        "1",
+        "",
+        "4",
+        "3395435",
+        "",
+        "1",
+        "",
+        "1"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_FlowRateUnit_DR": {
+      "n_distinct": "4",
+      "values": [
+        "1",
+        "2",
+        "4",
+        "11"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_NotifyClinician": {
+      "n_distinct": "2",
+      "values": [
+        "N",
+        "Y"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_PlacerNo": {
+      "n_distinct": "19",
+      "values": [
+        "0000059792",
+        "0000250100",
+        "0000291201",
+        "0000312958",
+        "0000503854",
+        "0000629996",
+        "0000633737",
+        "0000673618",
+        "0000688084",
+        "0000697742",
+        "0000712714",
+        "0000734245",
+        "0000762899",
+        "0000829410",
+        "0000889381",
+        "1004322178",
+        "1004322179",
+        "ZCKP020200610104483",
+        "儿童020PLus……"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "OEORI_ResultFlag": {
+      "n_distinct": "2",
+      "values": [
+        "A",
+        "SC"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_ris_icnris_hisorder": {
+    "CSEX": {
+      "n_distinct": "3",
+      "values": [
+        "女",
+        "未知性别",
+        "男"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CORDER_LEVEL": {
+      "n_distinct": "2",
+      "values": [
+        "-",
+        "DEL"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CWARD_NAME": {
+      "n_distinct": "39",
+      "values": [
+        "-",
+        "16011030401",
+        "16011030501",
+        "16011030511",
+        "16011040401",
+        "16011050501",
+        "16011060601",
+        "16011060801",
+        "16011070301",
+        "16011090401",
+        "16011090601",
+        "16011110301",
+        "16011120301",
+        "16011140301",
+        "16011140401",
+        "16011150301",
+        "16011150401",
+        "16011160301",
+        "16011170301",
+        "16011190201",
+        "16011200201",
+        "16011210601",
+        "16011220401",
+        "16011220501",
+        "16011220601",
+        "16011230401",
+        "16011230901",
+        "16011240901",
+        "16011280201",
+        "16011280601",
+        "16011290401",
+        "16011291101",
+        "16011330201",
+        "16011600101",
+        "16011610101",
+        "16011620101",
+        "16011630101",
+        "16011640101",
+        "CSBQ001"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CEXAM_CLASS": {
+      "n_distinct": "4",
+      "values": [
+        "内窥镜",
+        "支气管镜",
+        "放射",
+        "超声"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CCHECK_ROOM": {
+      "n_distinct": "42",
+      "values": [
+        "-",
+        "B102",
+        "B105",
+        "B110",
+        "B223",
+        "D109",
+        "D111",
+        "E206",
+        "E209",
+        "E210",
+        "E217",
+        "E301",
+        "E302",
+        "E309",
+        "E311",
+        "E312",
+        "E405",
+        "E406",
+        "E411",
+        "E412",
+        "E417",
+        "T666",
+        "T888",
+        "体1",
+        "体3",
+        "体4",
+        "体5",
+        "妇产科超声",
+        "床旁超声",
+        "心功能室",
+        "自动分配",
+        "超声",
+        "超声室1",
+        "超声室10",
+        "超声室11",
+        "超声室2",
+        "超声室3",
+        "超声室4",
+        "超声室6",
+        "超声室7",
+        "超声室8",
+        "超声室9"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CMODALITY": {
+      "n_distinct": "12",
+      "values": [
+        "CT",
+        "DR",
+        "MR",
+        "MRI增强（特殊）",
+        "US",
+        "内窥镜",
+        "呼吸科",
+        "支气管镜",
+        "泌尿系统（检查）",
+        "肠镜",
+        "胃镜",
+        "膀胱镜"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CFSOURCE": {
+      "n_distinct": "5",
+      "values": [
+        "互联网",
+        "住院",
+        "体检",
+        "急诊",
+        "门诊"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CSFCXBZ": {
+      "n_distinct": "2",
+      "values": [
+        "-",
+        "N"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CSFZT": {
+      "n_distinct": "2",
+      "values": [
+        "已收费",
+        "未收费"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    },
+    "CCHECK_GROUP": {
+      "n_distinct": "29",
+      "values": [
+        "10194997",
+        "13104181",
+        "13104182",
+        "15403729",
+        "20396228",
+        "20396261",
+        "2219830",
+        "2220793",
+        "2220835",
+        "2220836",
+        "2220838",
+        "2220839",
+        "2451150",
+        "25174858",
+        "2556835",
+        "3077619",
+        "31037078",
+        "31037087",
+        "31037110",
+        "4626277",
+        "4626286",
+        "4626324",
+        "4626398",
+        "8050424",
+        "9339552",
+        "9339557",
+        "9339577",
+        "9339647",
+        "9447121"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  },
+  "ods_getviewbg": {
+    "type": {
+      "n_distinct": "3",
+      "values": [
+        "EIS",
+        "RIS",
+        "UIS"
+      ],
+      "dict_table": "",
+      "e3_status": "values_only_no_dict(未找到对应字典)"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# 本项目真正 import 的第三方依赖（2026-11-05 核对）
+# 安装：python -m pip install -r requirements.txt
+# 说明：除此之外仓库脚本只用标准库；不要用 `pip install --upgrade` 动全局环境，
+#       这台机器上还装着 Django / celery / torch / monai 等别的项目，会被一起带崩。
+
+openpyxl>=3.1,<4      # Excel 读写、染色、工作簿生成（当前 3.1.5）
+SQLAlchemy>=2.0,<3    # sql 取证脚本（当前 2.1.4，代码用的是 2.0 风格的 conn.execute）
+PyMySQL>=1.1,<2       # 连接 Doris（当前 1.1.1）

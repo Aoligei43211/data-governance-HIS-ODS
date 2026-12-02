@@ -1,0 +1,71 @@
+﻿表名,SQL原列名,真实列名,处置,SQL类型,库类型,类型一致,库现有注释,说明
+ods_his_pac_episodesubtype,subt_code,SUBT_Code,已按库内真实大小写修正,一致,varchar(90),是,,SQL 原写小写，库列为 SUBT_Code；类型一致、库现无注释
+ods_his_pac_episodesubtype,subt_daysurgery,SUBT_DaySurgery,已按库内真实大小写修正,一致,varchar(18),是,,SQL 原写小写，库列为 SUBT_DaySurgery；类型一致、库现无注释
+ods_his_pac_episodesubtype,subt_datefrom,SUBT_DateFrom,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 SUBT_DateFrom；类型一致、库现无注释
+ods_his_oec_orderstatus,ostat_desc,OSTAT_Desc,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 OSTAT_Desc；类型一致、库现无注释
+ods_his_orc_anaestmethod,anmet_code,ANMET_Code,已按库内真实大小写修正,一致,varchar(135),是,,SQL 原写小写，库列为 ANMET_Code；类型一致、库现无注释
+ods_his_orc_anaestmethod,anmet_desc,ANMET_Desc,已按库内真实大小写修正,一致,varchar(1980),是,,SQL 原写小写，库列为 ANMET_Desc；类型一致、库现无注释
+ods_his_orc_anaestmethod,anmet_arcos_dr,ANMET_ARCOS_DR,已按库内真实大小写修正,一致,varchar(450),是,,SQL 原写小写，库列为 ANMET_ARCOS_DR；类型一致、库现无注释
+ods_his_orc_anaestmethod,anmet_datefrom,ANMET_DateFrom,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 ANMET_DateFrom；类型一致、库现无注释
+ods_his_orc_anaestmethod,anmet_type_dr,ANMET_Type_DR,已按库内真实大小写修正,一致,int(11),是,,SQL 原写小写，库列为 ANMET_Type_DR；类型一致、库现无注释
+ods_his_mrc_diagnostype,dtyp_code,DTYP_Code,已按库内真实大小写修正,一致,varchar(45),是,,SQL 原写小写，库列为 DTYP_Code；类型一致、库现无注释
+ods_his_mrc_diagnostype,dtyp_desc,DTYP_Desc,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 DTYP_Desc；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_code,ITM_Code,已按库内真实大小写修正,一致,varchar(135),是,,SQL 原写小写，库列为 ITM_Code；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_desc,ITM_Desc,已按库内真实大小写修正,一致,varchar(1980),是,,SQL 原写小写，库列为 ITM_Desc；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_inputtype,ITM_InputType,已按库内真实大小写修正,一致,varchar(90),是,,SQL 原写小写，库列为 ITM_InputType；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_ctuom_dr,ITM_CTUOM_DR,已按库内真实大小写修正,一致,int(11),是,,SQL 原写小写，库列为 ITM_CTUOM_DR；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_length,ITM_Length,已按库内真实大小写修正,一致,double,是,,SQL 原写小写，库列为 ITM_Length；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_fluidbalancetype,ITM_FluidBalanceType,已按库内真实大小写修正,一致,varchar(54),是,,SQL 原写小写，库列为 ITM_FluidBalanceType；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_graphcolor,ITM_GraphColor,已按库内真实大小写修正,一致,varchar(270),是,,SQL 原写小写，库列为 ITM_GraphColor；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_system,ITM_System,已按库内真实大小写修正,一致,varchar(27),是,,SQL 原写小写，库列为 ITM_System；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_graphmarker,ITM_GraphMarker,已按库内真实大小写修正,一致,double,是,,SQL 原写小写，库列为 ITM_GraphMarker；类型一致、库现无注释
+ods_his_mrc_observationitem,itm_graphpattern,ITM_GraphPattern,已按库内真实大小写修正,一致,double,是,,SQL 原写小写，库列为 ITM_GraphPattern；类型一致、库现无注释
+ods_his_phc_duration,phcdu_code,PHCDU_Code,已按库内真实大小写修正,一致,varchar(45),是,,SQL 原写小写，库列为 PHCDU_Code；类型一致、库现无注释
+ods_his_phc_duration,phcdu_desc1,PHCDU_Desc1,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 PHCDU_Desc1；类型一致、库现无注释
+ods_his_phc_duration,phcdu_desc2,PHCDU_Desc2,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 PHCDU_Desc2；类型一致、库现无注释
+ods_his_apc_vendcat,apcvc_cocode_dr,APCVC_CoCode_DR,已按库内真实大小写修正,一致,int(11),是,,SQL 原写小写，库列为 APCVC_CoCode_DR；类型一致、库现无注释
+ods_his_apc_vendcat,apcvc_code,APCVC_Code,已按库内真实大小写修正,一致,varchar(45),是,,SQL 原写小写，库列为 APCVC_Code；类型一致、库现无注释
+ods_his_apc_vendcat,apcvc_desc,APCVC_Desc,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 APCVC_Desc；类型一致、库现无注释
+ods_his_inc_stkbin,incsb_code,INCSB_Code,已按库内真实大小写修正,一致,varchar(45),是,,SQL 原写小写，库列为 INCSB_Code；类型一致、库现无注释
+ods_his_inc_stkbin,incsb_desc,INCSB_Desc,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 INCSB_Desc；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_code,CTCPT_Code,已按库内真实大小写修正,一致,varchar(45),是,,SQL 原写小写，库列为 CTCPT_Code；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_desc,CTCPT_Desc,已按库内真实大小写修正,一致,varchar(660),是,,SQL 原写小写，库列为 CTCPT_Desc；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_activeflag,CTCPT_ActiveFlag,已按库内真实大小写修正,一致,varchar(9),是,,SQL 原写小写，库列为 CTCPT_ActiveFlag；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_internaltype,CTCPT_InternalType,已按库内真实大小写修正,一致,varchar(30),是,,SQL 原写小写，库列为 CTCPT_InternalType；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_datefrom,CTCPT_DateFrom,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTCPT_DateFrom；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_dateto,CTCPT_DateTo,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTCPT_DateTo；类型一致、库现无注释
+ods_his_ct_carprvtp,ctcpt_arcim_dr,CTCPT_ARCIM_DR,已按库内真实大小写修正,一致,varchar(762),是,,SQL 原写小写，库列为 CTCPT_ARCIM_DR；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_code,CTPM_Code,已按库内真实大小写修正,一致,varchar(90),是,,SQL 原写小写，库列为 CTPM_Code；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_desc,CTPM_Desc,已按库内真实大小写修正,一致,varchar(1320),是,,SQL 原写小写，库列为 CTPM_Desc；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_notuseflag,CTPM_NotUseFlag,已按库内真实大小写修正,一致,varchar(18),是,,SQL 原写小写，库列为 CTPM_NotUseFlag；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_grpcode,CTPM_GrpCode,已按库内真实大小写修正,一致,varchar(78),是,,SQL 原写小写，库列为 CTPM_GrpCode；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_datefrom,CTPM_DateFrom,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTPM_DateFrom；类型一致、库现无注释
+ods_his_ct_paymode,ctpm_dateto,CTPM_DateTo,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTPM_DateTo；类型一致、库现无注释
+ods_his_ct_zip,ctzip_hcregion_dr,CTZIP_HCRegion_DR,已按库内真实大小写修正,一致,int(11),是,,SQL 原写小写，库列为 CTZIP_HCRegion_DR；类型一致、库现无注释
+ods_his_ct_zip,ctzip_datefrom,CTZIP_DateFrom,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTZIP_DateFrom；类型一致、库现无注释
+ods_his_ct_zip,ctzip_dateto,CTZIP_DateTo,已按库内真实大小写修正,一致,date,是,,SQL 原写小写，库列为 CTZIP_DateTo；类型一致、库现无注释
+ods_ris_icnris_hisorder,CSFZT,CSFZT,快照外（非 ods_his 表）,一致,varchar(1500),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_PreAdmitDate,PAADM_PreAdmitDate,快照外（非 ods_his 表）,一致,date,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_PreAdmitTime,PAADM_PreAdmitTime,快照外（非 ods_his 表）,一致,datetime,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_BillFlag,PAADM_BillFlag,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_EstimDischargeDate,PAADM_EstimDischargeDate,快照外（非 ods_his 表）,一致,date,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_EstimDischargeTime,PAADM_EstimDischargeTime,快照外（非 ods_his 表）,一致,datetime,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_UpdateDate,PAADM_UpdateDate,快照外（非 ods_his 表）,一致,date,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_UpdateTime,PAADM_UpdateTime,快照外（非 ods_his 表）,一致,datetime,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_SocialWorkerName,PAADM_SocialWorkerName,快照外（非 ods_his 表）,一致,string,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_PreAdmitted,PAADM_PreAdmitted,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_Confidential,PAADM_Confidential,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_ShowInFutureEpisode,PAADM_ShowInFutureEpisode,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_InPatNo,PAADM_InPatNo,快照外（非 ods_his 表）,一致,string,是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_Isolate,PAADM_Isolate,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_FirstOrReadmis,PAADM_FirstOrReadmis,快照外（非 ods_his 表）,一致,varchar(90),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_EmergencyStatus,PAADM_EmergencyStatus,快照外（非 ods_his 表）,一致,varchar(42),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_SpecialDocument,PAADM_SpecialDocument,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_ReadOnly,PAADM_ReadOnly,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_Verified,PAADM_Verified,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_Completed,PAADM_Completed,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_RequestMR,PAADM_RequestMR,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_FrequentAdmissions,PAADM_FrequentAdmissions,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_EstDischConfirmed,PAADM_EstDischConfirmed,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_Related,PAADM_Related,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释
+ods_slow_pa_adm,PAADM_ViewablebyEpCareProv,PAADM_ViewablebyEpCareProv,快照外（非 ods_his 表）,一致,varchar(18),是,,不在 523 表快照范围；库内列存在、类型一致、库现无注释

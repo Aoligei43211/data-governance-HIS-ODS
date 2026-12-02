@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 密钥与本地环境（绝不提交）----
+.env
+.env.local
+*.secret
+
+# ---- 日常工作 xlsx（CSV 为真源，xlsx 仅染色派生物）----
+*.xlsx
+# 但放行 deliverables 下的阶段性快照
+!deliverables/**
+!deliverables/**/*.xlsx
+
+# ---- 截图/预览/临时文件 ----
+_shots/
+.preview/
+*.tmp
+*.bak
+*.log.tmp
+~$*
+
+# ---- 系统杂项 ----
+.DS_Store
+Thumbs.db
+
+# ---- lark-cli 中间导出产物（非真源）----
+sheets/
+sql/注释DDL/generated/

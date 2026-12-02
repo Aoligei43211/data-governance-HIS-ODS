@@ -1,0 +1,196 @@
+{
+  "direct_keep": {
+    "n": 290,
+    "k_strict": 290,
+    "k_lenient": 290,
+    "sum_soft": 290.0,
+    "raw_strict": 1.0,
+    "raw_lenient": 1.0,
+    "beta_point": 0.9966,
+    "beta_prior": "Beta(1,1) uniform",
+    "wilson95_center": 0.9935,
+    "wilson95_low": 0.9869,
+    "wilson95_high": 1.0
+  },
+  "doc_measured": {
+    "n": 33,
+    "k_strict": 29,
+    "k_lenient": 32,
+    "sum_soft": 30.5,
+    "raw_strict": 0.8788,
+    "raw_lenient": 0.9697,
+    "beta_point": 0.8571,
+    "beta_prior": "Beta(1,1) uniform",
+    "wilson95_center": 0.8393,
+    "wilson95_low": 0.7267,
+    "wilson95_high": 0.9518
+  },
+  "vendor_doc": {
+    "n": 31,
+    "k_strict": 23,
+    "k_lenient": 31,
+    "sum_soft": 27.0,
+    "raw_strict": 0.7419,
+    "raw_lenient": 1.0,
+    "beta_point": 0.7273,
+    "beta_prior": "Beta(1,1) uniform",
+    "wilson95_center": 0.7153,
+    "wilson95_low": 0.5675,
+    "wilson95_high": 0.863
+  },
+  "sub_buckets_n>=10": {
+    "direct_keep__code_id": {
+      "n": 16,
+      "k_strict": 16,
+      "k_lenient": 16,
+      "sum_soft": 16.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.9444,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9032,
+      "wilson95_low": 0.8064,
+      "wilson95_high": 1.0
+    },
+    "direct_keep__date_time": {
+      "n": 16,
+      "k_strict": 16,
+      "k_lenient": 16,
+      "sum_soft": 16.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.9444,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9032,
+      "wilson95_low": 0.8064,
+      "wilson95_high": 1.0
+    },
+    "direct_keep__name_desc": {
+      "n": 25,
+      "k_strict": 25,
+      "k_lenient": 25,
+      "sum_soft": 25.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.963,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9334,
+      "wilson95_low": 0.8668,
+      "wilson95_high": 1.0
+    },
+    "direct_keep__numeric": {
+      "n": 14,
+      "k_strict": 14,
+      "k_lenient": 14,
+      "sum_soft": 14.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.9375,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.8923,
+      "wilson95_low": 0.7847,
+      "wilson95_high": 1.0
+    },
+    "direct_keep__other_text": {
+      "n": 181,
+      "k_strict": 181,
+      "k_lenient": 181,
+      "sum_soft": 181.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.9945,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9896,
+      "wilson95_low": 0.9792,
+      "wilson95_high": 1.0
+    },
+    "direct_keep__pointer_dr": {
+      "n": 35,
+      "k_strict": 35,
+      "k_lenient": 35,
+      "sum_soft": 35.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.973,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9505,
+      "wilson95_low": 0.9011,
+      "wilson95_high": 1.0
+    },
+    "noncircular__date_time": {
+      "n": 13,
+      "k_strict": 12,
+      "k_lenient": 13,
+      "sum_soft": 12.5,
+      "raw_strict": 0.9231,
+      "raw_lenient": 1.0,
+      "beta_point": 0.8667,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.8266,
+      "wilson95_low": 0.6669,
+      "wilson95_high": 0.9863
+    },
+    "noncircular__other_text": {
+      "n": 21,
+      "k_strict": 17,
+      "k_lenient": 20,
+      "sum_soft": 18.5,
+      "raw_strict": 0.8095,
+      "raw_lenient": 0.9524,
+      "beta_point": 0.7826,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.7617,
+      "wilson95_low": 0.6,
+      "wilson95_high": 0.9233
+    },
+    "noncircular__pointer_dr": {
+      "n": 18,
+      "k_strict": 15,
+      "k_lenient": 18,
+      "sum_soft": 16.5,
+      "raw_strict": 0.8333,
+      "raw_lenient": 1.0,
+      "beta_point": 0.8,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.7747,
+      "wilson95_low": 0.6078,
+      "wilson95_high": 0.9416
+    }
+  },
+  "_audit": {
+    "total_gold": 354,
+    "manual_override_count": 29,
+    "manual_override_pct": 8.19,
+    "auto_keep_count": 290,
+    "auto_kept_manual_confirmed": 35,
+    "vague_gold_count": 3
+  },
+  "_semantic_type_rule": {
+    "order": "pointer_dr -> date_time -> numeric -> flag -> code_id -> name_desc -> other_text",
+    "rules": {
+      "pointer_dr": "field_name lower endswith _dr",
+      "date_time": "sql_type lower contains date or time",
+      "numeric": "sql_type lower contains int/double/decimal",
+      "flag": "field_name endswith flag/_active, or in {active,deceased}",
+      "code_id": "field_name endswith _code/code/_id, or ==id",
+      "name_desc": "field_name endswith _name/name2/_desc/_remark/_alias, or contains name/desc",
+      "other_text": "else"
+    }
+  },
+  "_no_gold_buckets": {
+    "note": "name_rule / other_inference / unknown 三类无金标准字段(共949行,H空)，本次不可直接估计命中率，禁止臆造。",
+    "count_h_empty": 978,
+    "count_non_gold_no_field": 949,
+    "interface_for_doris_lr": "待 Doris 上线后，用真实空值率/取值分布/抽样人工核验作为证据，按 source_class 映射到本 JSON 的同语义类型桶，用其 Beta 后验作为先验；新证据到达后以 Beta-Binomial 增量更新 (k+alpha, n+alpha+beta)，再对规则桶重新做 LR(似然比) 迁移：LR = p_hit_rule / p_miss_rule，叠加到 direct_keep 先验 odds 上。",
+    "prior_to_reuse": {
+      "from": "buckets above",
+      "keys": [
+        "direct_keep",
+        "doc_measured",
+        "vendor_doc"
+      ]
+    }
+  },
+  "_synonym_dict_path": "synonym_dict.json",
+  "_soft_label_scale": "s in {1,0.5,0}; k_strict=count(s==1); k_lenient=count(s>=0.5)"
+}

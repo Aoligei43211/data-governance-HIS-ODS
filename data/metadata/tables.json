@@ -1,0 +1,4709 @@
+[
+ {
+  "table_name": "ods_his_anaarrange",
+  "table_comment": "麻醉排班",
+  "table_rows": "419132",
+  "create_time": "2023-11-30 18:09:42",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_anaesthesia",
+  "table_comment": "麻醉信息表",
+  "table_rows": "277426",
+  "create_time": "2023-10-25 17:38:27",
+  "col_cnt": "55",
+  "cols_no_comment": "55",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_anamethod",
+  "table_comment": "麻醉方法",
+  "table_rows": "31",
+  "create_time": "2023-10-12 10:17:40",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_apc_vendcat",
+  "table_comment": "供应商分类",
+  "table_rows": "3",
+  "create_time": "2023-10-18 15:16:19",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_apc_vendor",
+  "table_comment": "",
+  "table_rows": "1960",
+  "create_time": "2025-04-16 09:15:35",
+  "col_cnt": "42",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_ar_rcptalloc",
+  "table_comment": "",
+  "table_rows": "397879",
+  "create_time": "2024-04-11 18:31:10",
+  "col_cnt": "29",
+  "cols_no_comment": "29",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_ar_rcptpaymode",
+  "table_comment": "",
+  "table_rows": "8078193",
+  "create_time": "2024-04-11 17:30:37",
+  "col_cnt": "40",
+  "cols_no_comment": "40",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_ar_receipts",
+  "table_comment": "",
+  "table_rows": "5404951",
+  "create_time": "2024-04-11 17:28:15",
+  "col_cnt": "63",
+  "cols_no_comment": "63",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_alias",
+  "table_comment": "医嘱项别名表",
+  "table_rows": "81676",
+  "create_time": "2023-10-13 11:05:53",
+  "col_cnt": "15",
+  "cols_no_comment": "4",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_billgrp",
+  "table_comment": "帐单类",
+  "table_rows": "58",
+  "create_time": "2023-10-13 11:08:07",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_billsub",
+  "table_comment": "帐单子类(只有统计组用到)",
+  "table_rows": "55",
+  "create_time": "2023-10-13 11:09:53",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_itemcat",
+  "table_comment": "医嘱子分类",
+  "table_rows": "694",
+  "create_time": "2023-10-13 11:14:16",
+  "col_cnt": "33",
+  "cols_no_comment": "33",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_itemcatrecloc",
+  "table_comment": "医嘱子分类接收科室",
+  "table_rows": "23903",
+  "create_time": "2023-10-13 11:15:33",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_itemexternalcodes",
+  "table_comment": "",
+  "table_rows": "3178",
+  "create_time": "2025-03-31 11:45:50",
+  "col_cnt": "15",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_itmmast",
+  "table_comment": "医嘱项",
+  "table_rows": "119825",
+  "create_time": "2023-10-13 11:16:50",
+  "col_cnt": "152",
+  "cols_no_comment": "148",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_itmrecloc",
+  "table_comment": "医嘱项接收科室",
+  "table_rows": "2866",
+  "create_time": "2023-10-13 11:18:11",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_ordsets",
+  "table_comment": "医嘱套",
+  "table_rows": "52868",
+  "create_time": "2023-10-13 11:19:42",
+  "col_cnt": "31",
+  "cols_no_comment": "31",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_arc_sktinfo",
+  "table_comment": "皮试关联",
+  "table_rows": "14",
+  "create_time": "2023-10-17 17:30:56",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_bd_pack",
+  "table_comment": "",
+  "table_rows": "49156",
+  "create_time": "2025-04-24 19:51:10",
+  "col_cnt": "91",
+  "cols_no_comment": "91",
+  "category": "输血"
+ },
+ {
+  "table_name": "ods_his_bd_packin",
+  "table_comment": "",
+  "table_rows": "8247",
+  "create_time": "2025-04-24 19:44:23",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "输血"
+ },
+ {
+  "table_name": "ods_his_bd_packinitems",
+  "table_comment": "",
+  "table_rows": "39264",
+  "create_time": "2025-04-24 19:47:14",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "输血"
+ },
+ {
+  "table_name": "ods_his_bd_reqform",
+  "table_comment": "输血申请单",
+  "table_rows": "7356",
+  "create_time": "2023-10-12 10:26:07",
+  "col_cnt": "112",
+  "cols_no_comment": "112",
+  "category": "输血"
+ },
+ {
+  "table_name": "ods_his_bd_takerecord",
+  "table_comment": "取血单",
+  "table_rows": "6254",
+  "create_time": "2023-10-12 10:36:22",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "输血"
+ },
+ {
+  "table_name": "ods_his_bladetype",
+  "table_comment": "切口类型",
+  "table_rows": "4",
+  "create_time": "2023-10-25 14:49:13",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_bodysite",
+  "table_comment": "身体部位",
+  "table_rows": "53",
+  "create_time": "2023-10-25 14:49:37",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_bt_admissiontype",
+  "table_comment": "",
+  "table_rows": "34",
+  "create_time": "2026-01-19 17:09:13",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_antibiotics",
+  "table_comment": "",
+  "table_rows": "1418",
+  "create_time": "2024-04-29 15:26:18",
+  "col_cnt": "22",
+  "cols_no_comment": "22",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_department",
+  "table_comment": "",
+  "table_rows": "10",
+  "create_time": "2023-10-13 17:36:13",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_disease",
+  "table_comment": "",
+  "table_rows": "26224",
+  "create_time": "2023-10-13 16:59:57",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_diseasetype",
+  "table_comment": "",
+  "table_rows": "2",
+  "create_time": "2023-10-13 17:34:31",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_doctor",
+  "table_comment": "",
+  "table_rows": "6179",
+  "create_time": "2023-10-13 16:58:23",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_hospital",
+  "table_comment": "",
+  "table_rows": "4",
+  "create_time": "2023-10-13 16:38:35",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_location",
+  "table_comment": "",
+  "table_rows": "1238",
+  "create_time": "2023-10-13 16:40:06",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_locationclass",
+  "table_comment": "",
+  "table_rows": "3",
+  "create_time": "2023-10-13 16:41:58",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_positiontitle",
+  "table_comment": "",
+  "table_rows": "27",
+  "create_time": "2023-10-13 16:56:25",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_sensitivity",
+  "table_comment": "",
+  "table_rows": "46",
+  "create_time": "2024-04-29 15:50:28",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_specimen",
+  "table_comment": "标本类型",
+  "table_rows": "537",
+  "create_time": "2024-02-04 09:10:11",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_testcode",
+  "table_comment": "检测项目",
+  "table_rows": "11532",
+  "create_time": "2023-12-22 14:02:38",
+  "col_cnt": "37",
+  "cols_no_comment": "37",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_testset",
+  "table_comment": "",
+  "table_rows": "2363",
+  "create_time": "2024-09-10 13:59:33",
+  "col_cnt": "28",
+  "cols_no_comment": "28",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_testsetlayout",
+  "table_comment": "",
+  "table_rows": "2981",
+  "create_time": "2024-09-10 13:56:18",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_ward",
+  "table_comment": "",
+  "table_rows": "20",
+  "create_time": "2024-04-28 10:44:01",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_bt_workgroup",
+  "table_comment": "",
+  "table_rows": "17",
+  "create_time": "2023-10-13 17:37:51",
+  "col_cnt": "19",
+  "cols_no_comment": "19",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_careprovider",
+  "table_comment": "医护人员",
+  "table_rows": "1765",
+  "create_time": "2023-10-25 14:42:24",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_careprovtype",
+  "table_comment": "医护人员类型",
+  "table_rows": "25",
+  "create_time": "2023-10-25 14:50:01",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_codecfgversion",
+  "table_comment": "",
+  "table_rows": "3",
+  "create_time": "2023-12-04 17:18:57",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_careprov",
+  "table_comment": "员工信息",
+  "table_rows": "10429",
+  "create_time": "2023-10-11 14:37:37",
+  "col_cnt": "75",
+  "cols_no_comment": "39",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_carprvtp",
+  "table_comment": "医护人员类别",
+  "table_rows": "102",
+  "create_time": "2023-11-30 18:17:31",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_city",
+  "table_comment": "城市",
+  "table_rows": "1847",
+  "create_time": "2023-10-12 10:44:32",
+  "col_cnt": "9",
+  "cols_no_comment": "4",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_cityarea",
+  "table_comment": "城市区域",
+  "table_rows": "3139",
+  "create_time": "2023-10-12 10:54:20",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_community",
+  "table_comment": "",
+  "table_rows": "0",
+  "create_time": "2024-07-31 14:58:00",
+  "col_cnt": "5",
+  "cols_no_comment": "1",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_confac",
+  "table_comment": "单位转换系数表",
+  "table_rows": "652",
+  "create_time": "2023-10-13 16:24:10",
+  "col_cnt": "5",
+  "cols_no_comment": "0",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_country",
+  "table_comment": "国家",
+  "table_rows": "239",
+  "create_time": "2023-10-24 10:20:49",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_dayofweek",
+  "table_comment": "",
+  "table_rows": "7",
+  "create_time": "2024-04-24 18:26:55",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_education",
+  "table_comment": "教育水平表",
+  "table_rows": "40",
+  "create_time": "2023-10-12 10:58:30",
+  "col_cnt": "3",
+  "cols_no_comment": "0",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_healthcareprovider",
+  "table_comment": "",
+  "table_rows": "274",
+  "create_time": "2024-03-27 14:07:49",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_hospital",
+  "table_comment": "医院信息",
+  "table_rows": "2",
+  "create_time": "2023-10-13 09:35:25",
+  "col_cnt": "38",
+  "cols_no_comment": "36",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_loc",
+  "table_comment": "科室",
+  "table_rows": "2313",
+  "create_time": "2023-10-11 14:37:52",
+  "col_cnt": "89",
+  "cols_no_comment": "86",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_localitytype",
+  "table_comment": "",
+  "table_rows": "120613",
+  "create_time": "2024-07-29 15:29:37",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_locationlist",
+  "table_comment": "",
+  "table_rows": "0",
+  "create_time": "2024-07-31 15:09:03",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_loclinklocation",
+  "table_comment": "",
+  "table_rows": "718",
+  "create_time": "2024-04-24 15:38:15",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_marital",
+  "table_comment": "婚姻状况表",
+  "table_rows": "8",
+  "create_time": "2023-10-12 11:39:52",
+  "col_cnt": "6",
+  "cols_no_comment": "2",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_nation",
+  "table_comment": "民族",
+  "table_rows": "57",
+  "create_time": "2023-10-24 10:22:24",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_occupation",
+  "table_comment": "职业表",
+  "table_rows": "13",
+  "create_time": "2023-10-12 11:42:29",
+  "col_cnt": "5",
+  "cols_no_comment": "2",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_paymode",
+  "table_comment": "支付方式",
+  "table_rows": "64",
+  "create_time": "2023-10-25 15:15:24",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_province",
+  "table_comment": "省",
+  "table_rows": "33",
+  "create_time": "2023-10-24 10:17:08",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_region",
+  "table_comment": "区域",
+  "table_rows": "1",
+  "create_time": "2023-10-24 10:26:48",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_relation",
+  "table_comment": "家庭关系",
+  "table_rows": "84",
+  "create_time": "2023-10-24 10:25:30",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_report",
+  "table_comment": "",
+  "table_rows": "0",
+  "create_time": "2024-08-02 11:28:27",
+  "col_cnt": "19",
+  "cols_no_comment": "1",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_sex",
+  "table_comment": "性别",
+  "table_rows": "6",
+  "create_time": "2023-10-12 11:45:16",
+  "col_cnt": "8",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_socialstatus",
+  "table_comment": "病人费别类型",
+  "table_rows": "20",
+  "create_time": "2023-10-12 11:47:40",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_title",
+  "table_comment": "",
+  "table_rows": "7",
+  "create_time": "2023-11-16 09:31:02",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_uom",
+  "table_comment": "单位表",
+  "table_rows": "2374",
+  "create_time": "2023-10-13 16:26:35",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ct_zip",
+  "table_comment": "邮编",
+  "table_rows": "2401",
+  "create_time": "2023-10-24 10:23:56",
+  "col_cnt": "18",
+  "cols_no_comment": "4",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ctorganizationschemeitem",
+  "table_comment": "患者完整病历内容的组织方案明细项目代码表",
+  "table_rows": "295",
+  "create_time": "2024-01-26 17:33:49",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_data_governance_standard",
+  "table_comment": "数据治理-数据标准",
+  "table_rows": "1198",
+  "create_time": "2024-03-07 13:43:36",
+  "col_cnt": "20",
+  "cols_no_comment": "0",
+  "category": "数据治理标准"
+ },
+ {
+  "table_name": "ods_his_data_governance_standard_category",
+  "table_comment": "数据治理-标准目录",
+  "table_rows": "138",
+  "create_time": "2024-03-07 13:47:03",
+  "col_cnt": "14",
+  "cols_no_comment": "0",
+  "category": "数据治理标准"
+ },
+ {
+  "table_name": "ods_his_data_governance_standard_code",
+  "table_comment": "数据治理-标准码表数据",
+  "table_rows": "60043",
+  "create_time": "2024-03-07 13:48:10",
+  "col_cnt": "11",
+  "cols_no_comment": "0",
+  "category": "数据治理标准"
+ },
+ {
+  "table_name": "ods_his_data_governance_standard_code_mapping",
+  "table_comment": "数据治理-标准码表数据映射",
+  "table_rows": "2769",
+  "create_time": "2024-03-07 13:49:15",
+  "col_cnt": "10",
+  "cols_no_comment": "0",
+  "category": "数据治理标准"
+ },
+ {
+  "table_name": "ods_his_dataitems",
+  "table_comment": "",
+  "table_rows": "1296",
+  "create_time": "2023-10-25 10:21:12",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_datamaster",
+  "table_comment": "病案首页主记录",
+  "table_rows": "77383",
+  "create_time": "2023-10-25 17:35:27",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_datarecord",
+  "table_comment": "",
+  "table_rows": "67030",
+  "create_time": "2023-10-25 10:19:35",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_department",
+  "table_comment": "手术相关部门",
+  "table_rows": "2768",
+  "create_time": "2024-03-26 11:38:00",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_dhc_admvisitstatus",
+  "table_comment": "",
+  "table_rows": "560143",
+  "create_time": "2024-10-25 11:10:08",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_dhc_advmaster",
+  "table_comment": "",
+  "table_rows": "5607",
+  "create_time": "2024-09-26 17:12:10",
+  "col_cnt": "39",
+  "cols_no_comment": "1",
+  "category": "医疗质量与不良事件"
+ },
+ {
+  "table_name": "ods_his_dhc_an_oparrange",
+  "table_comment": "",
+  "table_rows": "283941",
+  "create_time": "2024-10-28 14:39:46",
+  "col_cnt": "324",
+  "cols_no_comment": "1",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_dhc_antcvreport",
+  "table_comment": "",
+  "table_rows": "97982",
+  "create_time": "2024-09-25 17:02:51",
+  "col_cnt": "23",
+  "cols_no_comment": "2",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_dhc_antcvreporttrans",
+  "table_comment": "",
+  "table_rows": "116281",
+  "create_time": "2024-09-25 17:02:59",
+  "col_cnt": "11",
+  "cols_no_comment": "1",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_dhc_appreparc",
+  "table_comment": "",
+  "table_rows": "13469939",
+  "create_time": "2024-02-06 16:59:29",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhc_appreport",
+  "table_comment": "",
+  "table_rows": "8517829",
+  "create_time": "2024-02-06 17:02:04",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhc_appreppart",
+  "table_comment": "",
+  "table_rows": "9",
+  "create_time": "2024-02-20 11:20:42",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhc_arcitemaut",
+  "table_comment": "医生用药限制表",
+  "table_rows": "1889",
+  "create_time": "2023-10-17 16:29:54",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_aspamount",
+  "table_comment": "科室调价损益总表",
+  "table_rows": "55920",
+  "create_time": "2023-10-19 17:18:23",
+  "col_cnt": "19",
+  "cols_no_comment": "19",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_aspamountlb",
+  "table_comment": "科室调价损益批次表",
+  "table_rows": "241620",
+  "create_time": "2023-10-19 17:22:58",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_billconinv",
+  "table_comment": "",
+  "table_rows": "7091524",
+  "create_time": "2026-07-01 14:22:47",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_cardref",
+  "table_comment": "卡表",
+  "table_rows": "2337497",
+  "create_time": "2023-10-12 11:51:42",
+  "col_cnt": "23",
+  "cols_no_comment": "10",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_cardtypedef",
+  "table_comment": "卡类型表",
+  "table_rows": "11",
+  "create_time": "2024-01-25 14:41:21",
+  "col_cnt": "38",
+  "cols_no_comment": "36",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_carrier",
+  "table_comment": "配送商",
+  "table_rows": "42",
+  "create_time": "2023-10-18 15:22:55",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_emconsdicitem",
+  "table_comment": "",
+  "table_rows": "136",
+  "create_time": "2024-01-15 17:41:29",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "急诊与会诊"
+ },
+ {
+  "table_name": "ods_his_dhc_emconsult",
+  "table_comment": "OLAP",
+  "table_rows": "297353",
+  "create_time": "2023-10-11 14:38:00",
+  "col_cnt": "41",
+  "cols_no_comment": "41",
+  "category": "急诊与会诊"
+ },
+ {
+  "table_name": "ods_his_dhc_emconsultitm",
+  "table_comment": "OLAP",
+  "table_rows": "422820",
+  "create_time": "2023-10-11 14:38:09",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "急诊与会诊"
+ },
+ {
+  "table_name": "ods_his_dhc_empatchecklev",
+  "table_comment": "",
+  "table_rows": "446936",
+  "create_time": "2024-10-25 15:52:17",
+  "col_cnt": "57",
+  "cols_no_comment": "1",
+  "category": "急诊与会诊"
+ },
+ {
+  "table_name": "ods_his_dhc_empatchkadm",
+  "table_comment": "",
+  "table_rows": "620364",
+  "create_time": "2024-12-24 17:23:32",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "急诊与会诊"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cclasslevel",
+  "table_comment": "分类级别表",
+  "table_rows": "23",
+  "create_time": "2023-11-21 09:18:01",
+  "col_cnt": "7",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_ccodetable",
+  "table_comment": "基础代码表",
+  "table_rows": "20",
+  "create_time": "2023-11-20 09:34:34",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cevaluationdetail",
+  "table_comment": "评估内容维护",
+  "table_rows": "29",
+  "create_time": "2023-11-20 09:35:16",
+  "col_cnt": "9",
+  "cols_no_comment": "2",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cexpression",
+  "table_comment": "表达式表",
+  "table_rows": "45",
+  "create_time": "2023-11-20 09:44:40",
+  "col_cnt": "12",
+  "cols_no_comment": "11",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_chumanclass",
+  "table_comment": "人员分类表",
+  "table_rows": "6",
+  "create_time": "2023-11-21 09:19:10",
+  "col_cnt": "8",
+  "cols_no_comment": "4",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cmagazine",
+  "table_comment": "健康杂志表",
+  "table_rows": "6",
+  "create_time": "2023-11-21 09:22:13",
+  "col_cnt": "9",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cmedicalstandards",
+  "table_comment": "医学判别标准表",
+  "table_rows": "1",
+  "create_time": "2023-11-20 09:43:56",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cmedicaltips",
+  "table_comment": "健康提示维护",
+  "table_rows": "18",
+  "create_time": "2023-11-21 09:21:30",
+  "col_cnt": "6",
+  "cols_no_comment": "2",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cplainness",
+  "table_comment": "知晓情况表",
+  "table_rows": "4",
+  "create_time": "2023-11-21 09:17:11",
+  "col_cnt": "7",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cqdoptions",
+  "table_comment": "问卷内容选择维护",
+  "table_rows": "650",
+  "create_time": "2023-11-20 09:38:02",
+  "col_cnt": "10",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cquestionnaire",
+  "table_comment": "问卷主表",
+  "table_rows": "3",
+  "create_time": "2023-11-20 09:38:47",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cquestionsdetail",
+  "table_comment": "问卷基本内容维护",
+  "table_rows": "181",
+  "create_time": "2023-11-20 09:36:00",
+  "col_cnt": "13",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cscqlink",
+  "table_comment": "服务级别关联问卷表",
+  "table_rows": "5",
+  "create_time": "2023-11-21 09:20:50",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_cserviceclass",
+  "table_comment": "服务级别表",
+  "table_rows": "3",
+  "create_time": "2023-11-28 16:58:24",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_csetting",
+  "table_comment": "设置说明表",
+  "table_rows": "65",
+  "create_time": "2023-11-20 09:33:37",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_obaseinfo",
+  "table_comment": "人员基本信息",
+  "table_rows": "97",
+  "create_time": "2023-11-21 15:35:46",
+  "col_cnt": "32",
+  "cols_no_comment": "5",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_oevaluationrecord",
+  "table_comment": "人员评估记录表",
+  "table_rows": "113",
+  "create_time": "2023-11-20 09:46:00",
+  "col_cnt": "13",
+  "cols_no_comment": "1",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_hm_oqequestion",
+  "table_comment": "评估问卷主表",
+  "table_rows": "226",
+  "create_time": "2023-11-21 15:36:22",
+  "col_cnt": "23",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhc_inadj",
+  "table_comment": "库存调整单主表",
+  "table_rows": "5576",
+  "create_time": "2023-10-19 15:19:08",
+  "col_cnt": "30",
+  "cols_no_comment": "30",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inadjitm",
+  "table_comment": "库存调整单子表",
+  "table_rows": "102356",
+  "create_time": "2023-10-19 15:32:40",
+  "col_cnt": "16",
+  "cols_no_comment": "16",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inasp_detail",
+  "table_comment": "调价生效记录表",
+  "table_rows": "60448",
+  "create_time": "2023-10-19 17:13:15",
+  "col_cnt": "15",
+  "cols_no_comment": "15",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_incildispuom",
+  "table_comment": "销售包装定义表",
+  "table_rows": "132",
+  "create_time": "2023-10-20 15:46:04",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_incitmbat",
+  "table_comment": "批次附加表",
+  "table_rows": "206317",
+  "create_time": "2023-10-18 09:36:40",
+  "col_cnt": "29",
+  "cols_no_comment": "29",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_incitmlcbt",
+  "table_comment": "科室批次库存附加表",
+  "table_rows": "296672",
+  "create_time": "2024-02-02 14:08:09",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_incitmloc",
+  "table_comment": "科室库存附加表",
+  "table_rows": "6216",
+  "create_time": "2023-10-17 17:38:06",
+  "col_cnt": "62",
+  "cols_no_comment": "62",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_incitmlocbin",
+  "table_comment": "新建库位表",
+  "table_rows": "3335",
+  "create_time": "2023-10-18 10:12:26",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inctarrela",
+  "table_comment": "库存项收费项关联",
+  "table_rows": "4382",
+  "create_time": "2023-10-17 17:32:32",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_indisp",
+  "table_comment": "物资发放单主表",
+  "table_rows": "9954",
+  "create_time": "2023-10-19 15:47:00",
+  "col_cnt": "24",
+  "cols_no_comment": "24",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_indispitm",
+  "table_comment": "物资发放单子表",
+  "table_rows": "42003",
+  "create_time": "2023-10-19 15:53:33",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_ingdrec",
+  "table_comment": "",
+  "table_rows": "166761",
+  "create_time": "2025-04-15 08:52:36",
+  "col_cnt": "56",
+  "cols_no_comment": "2",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_ingdrecitm",
+  "table_comment": "",
+  "table_rows": "413260",
+  "create_time": "2025-04-15 09:22:01",
+  "col_cnt": "101",
+  "cols_no_comment": "3",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_ingdret",
+  "table_comment": "",
+  "table_rows": "4774",
+  "create_time": "2025-04-24 16:23:19",
+  "col_cnt": "38",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_ingrtitm",
+  "table_comment": "退货明细记录表",
+  "table_rows": "38946",
+  "create_time": "2023-10-19 15:17:37",
+  "col_cnt": "34",
+  "cols_no_comment": "34",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inistrf",
+  "table_comment": "转移记录主表",
+  "table_rows": "632000",
+  "create_time": "2023-10-19 14:42:43",
+  "col_cnt": "40",
+  "cols_no_comment": "40",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inistrfitm",
+  "table_comment": "转移记录子表",
+  "table_rows": "941053",
+  "create_time": "2023-10-19 14:45:47",
+  "col_cnt": "36",
+  "cols_no_comment": "36",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inpo",
+  "table_comment": "订单主表附加表",
+  "table_rows": "18211",
+  "create_time": "2023-10-19 14:21:49",
+  "col_cnt": "20",
+  "cols_no_comment": "20",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inpoitm",
+  "table_comment": "",
+  "table_rows": "46423",
+  "create_time": "2023-10-19 14:26:20",
+  "col_cnt": "16",
+  "cols_no_comment": "16",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inppreqitm",
+  "table_comment": "采购计划明细与转移请求对应表",
+  "table_rows": "51714",
+  "create_time": "2023-10-18 16:50:58",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inreqitm",
+  "table_comment": "库存转移请求单子表附加表",
+  "table_rows": "204636",
+  "create_time": "2024-02-02 14:13:21",
+  "col_cnt": "21",
+  "cols_no_comment": "21",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inrequest",
+  "table_comment": "库存转移请求单主表附加表",
+  "table_rows": "17306",
+  "create_time": "2023-10-19 14:38:31",
+  "col_cnt": "34",
+  "cols_no_comment": "34",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inscrap",
+  "table_comment": "报损单主表",
+  "table_rows": "1816",
+  "create_time": "2023-10-19 15:43:46",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_inspitm",
+  "table_comment": "报损单子表",
+  "table_rows": "5854",
+  "create_time": "2023-10-19 15:45:21",
+  "col_cnt": "15",
+  "cols_no_comment": "15",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_instktk",
+  "table_comment": "盘点主表",
+  "table_rows": "3709",
+  "create_time": "2023-10-23 10:15:24",
+  "col_cnt": "37",
+  "cols_no_comment": "37",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_instktkinput",
+  "table_comment": "盘点录入明细表",
+  "table_rows": "51716",
+  "create_time": "2023-10-23 10:18:46",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_instktkitm",
+  "table_comment": "盘点明细",
+  "table_rows": "214915",
+  "create_time": "2023-10-23 10:17:24",
+  "col_cnt": "43",
+  "cols_no_comment": "43",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_instktkitmwd",
+  "table_comment": "盘点明细表",
+  "table_rows": "97324",
+  "create_time": "2023-10-23 10:20:06",
+  "col_cnt": "15",
+  "cols_no_comment": "15",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_instktkwindow",
+  "table_comment": "科室窗口定义表",
+  "table_rows": "7",
+  "create_time": "2023-10-23 10:21:41",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_intrans",
+  "table_comment": "科室库存操作跟踪表",
+  "table_rows": "21434823",
+  "create_time": "2024-02-02 14:21:07",
+  "col_cnt": "22",
+  "cols_no_comment": "22",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_invpaymode",
+  "table_comment": "",
+  "table_rows": "19096306",
+  "create_time": "2024-04-11 17:49:30",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_invprt",
+  "table_comment": "",
+  "table_rows": "13950162",
+  "create_time": "2024-04-11 17:17:34",
+  "col_cnt": "45",
+  "cols_no_comment": "45",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_invprtreports",
+  "table_comment": "",
+  "table_rows": "83760",
+  "create_time": "2025-04-25 10:38:44",
+  "col_cnt": "75",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_invprtzy",
+  "table_comment": "",
+  "table_rows": "310182",
+  "create_time": "2024-04-11 17:27:14",
+  "col_cnt": "35",
+  "cols_no_comment": "35",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmaddhosp",
+  "table_comment": "库存项医院授权关联表",
+  "table_rows": "0",
+  "create_time": "2023-10-16 16:14:42",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmaddioninfo",
+  "table_comment": "库存项附加表",
+  "table_rows": "29191",
+  "create_time": "2023-10-17 14:40:38",
+  "col_cnt": "176",
+  "cols_no_comment": "176",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itminsucategory",
+  "table_comment": "医保类别",
+  "table_rows": "6",
+  "create_time": "2023-10-17 14:55:19",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmmast",
+  "table_comment": "医嘱项扩展（第3级）",
+  "table_rows": "9420",
+  "create_time": "2023-10-17 16:20:47",
+  "col_cnt": "22",
+  "cols_no_comment": "22",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmnotusereason",
+  "table_comment": "屏蔽原因",
+  "table_rows": "2",
+  "create_time": "2023-10-17 15:01:39",
+  "col_cnt": "2",
+  "cols_no_comment": "2",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmpblevel",
+  "table_comment": "招标级别代码",
+  "table_rows": "3",
+  "create_time": "2023-10-17 14:52:33",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmqualitylevel",
+  "table_comment": "质量层次",
+  "table_rows": "4",
+  "create_time": "2023-10-17 14:49:38",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmremark",
+  "table_comment": "库存项厂商表",
+  "table_rows": "16385",
+  "create_time": "2023-10-16 16:18:03",
+  "col_cnt": "27",
+  "cols_no_comment": "27",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmrevendor",
+  "table_comment": "库存项厂商授权供应商",
+  "table_rows": "481",
+  "create_time": "2023-10-16 16:21:31",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmstorecond",
+  "table_comment": "存储条件",
+  "table_rows": "1037",
+  "create_time": "2023-10-17 14:58:05",
+  "col_cnt": "23",
+  "cols_no_comment": "23",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmtrack",
+  "table_comment": "高值追踪主表",
+  "table_rows": "36614",
+  "create_time": "2023-10-23 10:31:00",
+  "col_cnt": "40",
+  "cols_no_comment": "40",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmtrackdetail",
+  "table_comment": "高值追踪子表",
+  "table_rows": "33436",
+  "create_time": "2023-10-23 10:32:27",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_itmven",
+  "table_comment": "中标项目表",
+  "table_rows": "11404",
+  "create_time": "2023-10-17 15:23:42",
+  "col_cnt": "24",
+  "cols_no_comment": "24",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_jfuserjk",
+  "table_comment": "",
+  "table_rows": "23253",
+  "create_time": "2025-04-25 16:13:15",
+  "col_cnt": "28",
+  "cols_no_comment": "3",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_locbtdailytotal",
+  "table_comment": "科室库存批次表",
+  "table_rows": "695015",
+  "create_time": "2023-10-18 09:47:39",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_locdailytotal",
+  "table_comment": "科室库存主表",
+  "table_rows": "2306692",
+  "create_time": "2024-02-02 14:29:17",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_locmangrp",
+  "table_comment": "科室管理组表",
+  "table_rows": "1",
+  "create_time": "2023-10-18 09:46:41",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_manf_addioninfo",
+  "table_comment": "厂商附加信息",
+  "table_rows": "3121",
+  "create_time": "2023-10-17 15:05:11",
+  "col_cnt": "40",
+  "cols_no_comment": "40",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_manf_history",
+  "table_comment": "厂商历史信息表",
+  "table_rows": "173",
+  "create_time": "2023-10-17 15:07:57",
+  "col_cnt": "23",
+  "cols_no_comment": "23",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_manfhosp",
+  "table_comment": "厂商医院授权关联表",
+  "table_rows": "0",
+  "create_time": "2023-10-17 15:15:44",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_marktype",
+  "table_comment": "定价类型",
+  "table_rows": "4",
+  "create_time": "2023-10-23 10:23:09",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_mripdetail",
+  "table_comment": "工作量明细数据表",
+  "table_rows": "12510455",
+  "create_time": "2024-01-30 10:17:41",
+  "col_cnt": "4",
+  "cols_no_comment": "0",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_dhc_oe_ordexec",
+  "table_comment": "医嘱执行扩展表",
+  "table_rows": "8821695",
+  "create_time": "2023-12-19 09:02:55",
+  "col_cnt": "30",
+  "cols_no_comment": "21",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_dhc_oe_orditem",
+  "table_comment": "医嘱扩展表",
+  "table_rows": "71411",
+  "create_time": "2023-12-18 17:43:33",
+  "col_cnt": "41",
+  "cols_no_comment": "2",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_dhc_orderlinktar",
+  "table_comment": "医嘱与收费项目关联表",
+  "table_rows": "21851",
+  "create_time": "2023-10-25 15:12:28",
+  "col_cnt": "10",
+  "cols_no_comment": "2",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_pacvisitstatus",
+  "table_comment": "",
+  "table_rows": "38",
+  "create_time": "2024-10-25 10:26:13",
+  "col_cnt": "10",
+  "cols_no_comment": "1",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_dhc_patbilldetails",
+  "table_comment": "账单详情（按收费项目）",
+  "table_rows": "37882504",
+  "create_time": "2026-07-01 17:00:36",
+  "col_cnt": "28",
+  "cols_no_comment": "13",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_patbillorder",
+  "table_comment": "账单详情（按医嘱）",
+  "table_rows": "28437071",
+  "create_time": "2023-11-07 11:34:30",
+  "col_cnt": "21",
+  "cols_no_comment": "10",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_patientbill",
+  "table_comment": "账单主表",
+  "table_rows": "951732",
+  "create_time": "2023-10-11 14:38:19",
+  "col_cnt": "23",
+  "cols_no_comment": "2",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_patlisttype",
+  "table_comment": "",
+  "table_rows": "32",
+  "create_time": "2025-06-24 16:20:25",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_admrecordmanager",
+  "table_comment": "体检流程管理（个人）",
+  "table_rows": "4852958",
+  "create_time": "2024-02-02 15:02:22",
+  "col_cnt": "7",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_advancepayment",
+  "table_comment": "预交金主表",
+  "table_rows": "50241",
+  "create_time": "2023-11-15 15:51:35",
+  "col_cnt": "16",
+  "cols_no_comment": "5",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_apamountchange",
+  "table_comment": "预交金金额变动表",
+  "table_rows": "201643",
+  "create_time": "2024-02-02 15:05:10",
+  "col_cnt": "21",
+  "cols_no_comment": "8",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_apstatuschange",
+  "table_comment": "预交金状态变动表",
+  "table_rows": "86896",
+  "create_time": "2024-02-02 15:08:23",
+  "col_cnt": "10",
+  "cols_no_comment": "5",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_area",
+  "table_comment": "体检排队分区表",
+  "table_rows": "8",
+  "create_time": "2023-11-13 09:54:56",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_conclusion",
+  "table_comment": "体检人员分类",
+  "table_rows": "7",
+  "create_time": "2023-11-08 15:54:50",
+  "col_cnt": "8",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_contract",
+  "table_comment": "团体合同管理表",
+  "table_rows": "1",
+  "create_time": "2023-11-15 15:32:14",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_crmorder",
+  "table_comment": "与CRM大项对照表",
+  "table_rows": "5390460",
+  "create_time": "2024-02-02 15:12:06",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_curdateadminfo",
+  "table_comment": "体检到达记录表",
+  "table_rows": "183206",
+  "create_time": "2023-11-15 16:15:06",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_diagnosticcriteria",
+  "table_comment": "诊断标准",
+  "table_rows": "3",
+  "create_time": "2023-11-13 09:27:55",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_edalias",
+  "table_comment": "专家诊断别名表",
+  "table_rows": "2764",
+  "create_time": "2023-11-08 15:27:39",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_edclass",
+  "table_comment": "建议级别表",
+  "table_rows": "1",
+  "create_time": "2023-11-08 15:45:50",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_editem",
+  "table_comment": "检查内容(项目)",
+  "table_rows": "2",
+  "create_time": "2023-11-08 16:03:55",
+  "col_cnt": "10",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_edkey",
+  "table_comment": "建议关键词表",
+  "table_rows": "16",
+  "create_time": "2023-11-08 15:53:08",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_endanger",
+  "table_comment": "危害因素",
+  "table_rows": "6",
+  "create_time": "2023-11-08 16:01:07",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_endangertype",
+  "table_comment": "危害因素分类",
+  "table_rows": "3",
+  "create_time": "2023-11-08 15:59:17",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_expertdiagnosis",
+  "table_comment": "专家诊断主表",
+  "table_rows": "2782",
+  "create_time": "2023-11-08 15:29:33",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_express",
+  "table_comment": "自动建议维护表",
+  "table_rows": "6353",
+  "create_time": "2023-11-08 15:38:01",
+  "col_cnt": "13",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gadm",
+  "table_comment": "团体客户ADM表",
+  "table_rows": "16734",
+  "create_time": "2024-05-13 15:41:54",
+  "col_cnt": "21",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gadmrecordmanager",
+  "table_comment": "体检流程管理（团体）",
+  "table_rows": "1605376",
+  "create_time": "2024-02-02 15:14:48",
+  "col_cnt": "7",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gbaseinfo",
+  "table_comment": "团体客户基本信息登记表",
+  "table_rows": "22589",
+  "create_time": "2023-11-15 15:07:09",
+  "col_cnt": "20",
+  "cols_no_comment": "14",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_generalsummarize",
+  "table_comment": "总检结论",
+  "table_rows": "656374",
+  "create_time": "2024-02-02 15:16:46",
+  "col_cnt": "10",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gsdiagnosis",
+  "table_comment": "总检结论诊断明细",
+  "table_rows": "1856608",
+  "create_time": "2023-11-15 15:57:20",
+  "col_cnt": "14",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gsdmodifiedrecords",
+  "table_comment": "总检结论诊断明细修改记录",
+  "table_rows": "49106171",
+  "create_time": "2024-02-02 15:20:40",
+  "col_cnt": "13",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gsdunitrecord",
+  "table_comment": "总检建议合并记录",
+  "table_rows": "65507",
+  "create_time": "2024-02-05 10:53:00",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gsresult",
+  "table_comment": "总检结论阳性体征",
+  "table_rows": "8595771",
+  "create_time": "2024-02-02 15:25:21",
+  "col_cnt": "9",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_gteam",
+  "table_comment": "团体分组表",
+  "table_rows": "108089",
+  "create_time": "2023-11-15 15:10:39",
+  "col_cnt": "18",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_iadm",
+  "table_comment": "体检人员ADM表",
+  "table_rows": "1202285",
+  "create_time": "2023-11-13 10:22:06",
+  "col_cnt": "22",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_idrelate",
+  "table_comment": "疾病和诊断对照表",
+  "table_rows": "775",
+  "create_time": "2023-11-08 15:44:08",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_ieprice",
+  "table_comment": "体检项目价格维护",
+  "table_rows": "14",
+  "create_time": "2023-11-13 09:53:17",
+  "col_cnt": "12",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_iesenditem",
+  "table_comment": "体检赠送项目维护",
+  "table_rows": "8",
+  "create_time": "2023-11-13 09:36:30",
+  "col_cnt": "13",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_illnessstandard",
+  "table_comment": "疾病标准表",
+  "table_rows": "152",
+  "create_time": "2023-11-08 15:39:55",
+  "col_cnt": "12",
+  "cols_no_comment": "8",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_industry",
+  "table_comment": "行业",
+  "table_rows": "4",
+  "create_time": "2023-11-13 09:24:23",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_invfocusprt",
+  "table_comment": "发票集中打印表",
+  "table_rows": "10",
+  "create_time": "2023-11-15 15:50:08",
+  "col_cnt": "15",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_invprt",
+  "table_comment": "体检发票表",
+  "table_rows": "196075",
+  "create_time": "2023-10-12 14:49:52",
+  "col_cnt": "28",
+  "cols_no_comment": "23",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_itemdetailrecord",
+  "table_comment": "到达增减项目记录表",
+  "table_rows": "5145815",
+  "create_time": "2024-02-02 15:29:53",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_itemextend",
+  "table_comment": "体检项目扩展",
+  "table_rows": "6",
+  "create_time": "2023-11-13 09:33:17",
+  "col_cnt": "5",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_modifydaterecord",
+  "table_comment": "修改体检日期",
+  "table_rows": "743",
+  "create_time": "2023-11-20 09:25:03",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_modifyrecord",
+  "table_comment": "体检修改记录表（个人基本信息维护）",
+  "table_rows": "214070",
+  "create_time": "2023-11-13 10:24:03",
+  "col_cnt": "8",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_netitemtype",
+  "table_comment": "套餐项目分类表",
+  "table_rows": "6",
+  "create_time": "2023-11-20 09:27:24",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_netordsets",
+  "table_comment": "套餐扩展表",
+  "table_rows": "100",
+  "create_time": "2023-11-20 09:29:23",
+  "col_cnt": "13",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_netpreitemrecord",
+  "table_comment": "预约项目表",
+  "table_rows": "5178",
+  "create_time": "2023-11-20 09:26:35",
+  "col_cnt": "5",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_netprerecord",
+  "table_comment": "预约记录主表",
+  "table_rows": "6523",
+  "create_time": "2023-11-20 09:25:53",
+  "col_cnt": "26",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_newmessagetemplet",
+  "table_comment": "短信模板",
+  "table_rows": "13",
+  "create_time": "2023-11-13 10:09:32",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_newsendmessage",
+  "table_comment": "体检短信消息表",
+  "table_rows": "16",
+  "create_time": "2023-11-15 16:11:53",
+  "col_cnt": "26",
+  "cols_no_comment": "10",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_odstandard",
+  "table_comment": "体检细项选择",
+  "table_rows": "1122",
+  "create_time": "2023-11-08 15:19:14",
+  "col_cnt": "12",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_omeillness",
+  "table_comment": "目标疾病",
+  "table_rows": "4",
+  "create_time": "2023-11-08 15:57:41",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_ometype",
+  "table_comment": "职业健康检查种类",
+  "table_rows": "5",
+  "create_time": "2023-11-08 15:56:19",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_orderdetail",
+  "table_comment": "细项表",
+  "table_rows": "1959",
+  "create_time": "2023-11-08 15:12:11",
+  "col_cnt": "14",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_orderdetailrelate",
+  "table_comment": "大项和细项组合关系对照表",
+  "table_rows": "1009",
+  "create_time": "2023-11-08 15:16:27",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_ordsetsex",
+  "table_comment": "医嘱套功能扩展表",
+  "table_rows": "101",
+  "create_time": "2023-11-13 09:31:20",
+  "col_cnt": "12",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_papbrelate",
+  "table_comment": "（预约）审核表和收费表的对照",
+  "table_rows": "960019",
+  "create_time": "2024-02-02 15:31:51",
+  "col_cnt": "7",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_positiverecord",
+  "table_comment": "阳性记录维护",
+  "table_rows": "11",
+  "create_time": "2023-11-13 10:06:50",
+  "col_cnt": "8",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preaudit",
+  "table_comment": "（预约）团体和个人ADM审核表 ",
+  "table_rows": "1710443",
+  "create_time": "2024-05-13 15:40:16",
+  "col_cnt": "24",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pregadm",
+  "table_comment": "（预约）团体客户ADM表",
+  "table_rows": "2758",
+  "create_time": "2023-11-15 15:33:55",
+  "col_cnt": "26",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pregbaseinfo",
+  "table_comment": "（预约）团体客户基本信息表",
+  "table_rows": "15817",
+  "create_time": "2023-11-15 15:24:28",
+  "col_cnt": "15",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pregteam",
+  "table_comment": "（预约）团体分组表",
+  "table_rows": "13377",
+  "create_time": "2023-11-15 15:35:16",
+  "col_cnt": "22",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pregtordent",
+  "table_comment": "（预约）团体分组项目套餐表",
+  "table_rows": "73",
+  "create_time": "2024-05-13 15:25:41",
+  "col_cnt": "10",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pregtorditem",
+  "table_comment": "（预约）团体分组项目表",
+  "table_rows": "1330625",
+  "create_time": "2024-05-13 15:26:52",
+  "col_cnt": "17",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiadm",
+  "table_comment": "职业病预约信息",
+  "table_rows": "969935",
+  "create_time": "2024-05-13 15:23:20",
+  "col_cnt": "29",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiadmreplace",
+  "table_comment": "替换信息表（个人预约查询）",
+  "table_rows": "276",
+  "create_time": "2023-11-15 15:05:21",
+  "col_cnt": "8",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preibaseinfo",
+  "table_comment": "（预约）个人基本信息表",
+  "table_rows": "815575",
+  "create_time": "2023-11-13 10:18:30",
+  "col_cnt": "21",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiordent",
+  "table_comment": "（预约）个人项目套餐表",
+  "table_rows": "10728",
+  "create_time": "2024-05-13 15:49:39",
+  "col_cnt": "12",
+  "cols_no_comment": "5",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiordentfee",
+  "table_comment": "（预约）个人项目套餐费用表",
+  "table_rows": "12423",
+  "create_time": "2024-05-13 15:51:55",
+  "col_cnt": "11",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiorditem",
+  "table_comment": "（预约）个人项目表 ",
+  "table_rows": "21974394",
+  "create_time": "2024-05-13 15:13:53",
+  "col_cnt": "20",
+  "cols_no_comment": "6",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_preiorditemfee",
+  "table_comment": "（预约）个人项目费用表",
+  "table_rows": "20348937",
+  "create_time": "2024-05-13 15:21:12",
+  "col_cnt": "11",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_premanager",
+  "table_comment": "预约限额管理",
+  "table_rows": "8276",
+  "create_time": "2023-11-20 09:23:08",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pretemplate",
+  "table_comment": "预约限额模版",
+  "table_rows": "166",
+  "create_time": "2023-11-20 09:21:12",
+  "col_cnt": "11",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pretimemanager",
+  "table_comment": "时间段预约限额管理",
+  "table_rows": "1914",
+  "create_time": "2023-11-20 09:23:54",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_pretimetemplate",
+  "table_comment": "时段预约限额模板",
+  "table_rows": "146",
+  "create_time": "2023-11-20 09:22:15",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_protectivemeasures",
+  "table_comment": "防护措施",
+  "table_rows": "3",
+  "create_time": "2023-11-09 14:07:56",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_qmtype",
+  "table_comment": "体检质量类型",
+  "table_rows": "12",
+  "create_time": "2023-11-13 10:11:08",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_qualitymanager",
+  "table_comment": "体检质量管理",
+  "table_rows": "103",
+  "create_time": "2023-11-15 16:10:55",
+  "col_cnt": "14",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_report",
+  "table_comment": "体检报告",
+  "table_rows": "1693152",
+  "create_time": "2023-11-15 15:58:30",
+  "col_cnt": "17",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_reportexportpdf",
+  "table_comment": "报告导出PDF表",
+  "table_rows": "150557",
+  "create_time": "2023-11-16 09:28:01",
+  "col_cnt": "17",
+  "cols_no_comment": "6",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_reportprintrecords",
+  "table_comment": "报告打印记录",
+  "table_rows": "228004",
+  "create_time": "2023-11-15 16:02:21",
+  "col_cnt": "6",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_result",
+  "table_comment": "体检结果表",
+  "table_rows": "50442783",
+  "create_time": "2024-02-02 15:39:26",
+  "col_cnt": "16",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_room",
+  "table_comment": "体检诊室表",
+  "table_rows": "8",
+  "create_time": "2023-11-13 10:04:38",
+  "col_cnt": "19",
+  "cols_no_comment": "5",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_serviceaction",
+  "table_comment": "Webservice接口说明",
+  "table_rows": "157",
+  "create_time": "2023-11-13 10:16:34",
+  "col_cnt": "5",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_ssdiagnosis",
+  "table_comment": "站点（科室）小结诊断明细",
+  "table_rows": "497",
+  "create_time": "2023-11-15 16:05:37",
+  "col_cnt": "10",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_ssresult",
+  "table_comment": "站点（科室）小结阳性体征",
+  "table_rows": "7605128",
+  "create_time": "2023-11-15 16:04:54",
+  "col_cnt": "9",
+  "cols_no_comment": "4",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_station",
+  "table_comment": "站点基本信息表",
+  "table_rows": "51",
+  "create_time": "2024-01-23 15:24:07",
+  "col_cnt": "10",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_stationloc",
+  "table_comment": "站点对应科室",
+  "table_rows": "15",
+  "create_time": "2023-11-08 15:05:40",
+  "col_cnt": "5",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_stationorder",
+  "table_comment": "站点和体检大项（医嘱）对照表",
+  "table_rows": "1492",
+  "create_time": "2023-11-08 15:09:31",
+  "col_cnt": "10",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_stationsummarize",
+  "table_comment": "站点（科室）小结",
+  "table_rows": "1087780",
+  "create_time": "2023-11-15 16:04:02",
+  "col_cnt": "10",
+  "cols_no_comment": "5",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_pe_worktype",
+  "table_comment": "工种维护",
+  "table_rows": "3",
+  "create_time": "2023-11-13 09:22:12",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhc_phacollected",
+  "table_comment": "住院发药主表",
+  "table_rows": "1441625",
+  "create_time": "2023-10-12 15:10:45",
+  "col_cnt": "46",
+  "cols_no_comment": "31",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phacollectitm",
+  "table_comment": "",
+  "table_rows": "15200589",
+  "create_time": "2025-04-16 20:00:00",
+  "col_cnt": "26",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phacollectitmlb",
+  "table_comment": "",
+  "table_rows": "21173291",
+  "create_time": "2025-04-16 19:48:01",
+  "col_cnt": "11",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phareturn",
+  "table_comment": "",
+  "table_rows": "460966",
+  "create_time": "2025-04-17 18:59:51",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phareturnitm",
+  "table_comment": "",
+  "table_rows": "1040873",
+  "create_time": "2025-04-17 17:53:46",
+  "col_cnt": "17",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phareturnitmlb",
+  "table_comment": "",
+  "table_rows": "910510",
+  "create_time": "2025-04-17 17:39:14",
+  "col_cnt": "11",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phccat",
+  "table_comment": "新药学分类（第0级）",
+  "table_rows": "4522",
+  "create_time": "2023-10-17 15:34:38",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phcgeneric",
+  "table_comment": "处方通用名（PHC_Generic扩展）",
+  "table_rows": "11249",
+  "create_time": "2023-10-17 16:04:51",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phchemical",
+  "table_comment": "化学通用名（第1级）",
+  "table_rows": "2155",
+  "create_time": "2023-10-17 16:03:07",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phcpivacat",
+  "table_comment": "药品配液分类表",
+  "table_rows": "3",
+  "create_time": "2023-10-13 16:05:28",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phdisitem",
+  "table_comment": "",
+  "table_rows": "4052262",
+  "create_time": "2025-04-22 17:46:43",
+  "col_cnt": "16",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phdisitmclb",
+  "table_comment": "",
+  "table_rows": "5728257",
+  "create_time": "2025-04-22 17:39:00",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phdispen",
+  "table_comment": "发药表",
+  "table_rows": "4608327",
+  "create_time": "2023-10-12 16:34:00",
+  "col_cnt": "42",
+  "cols_no_comment": "41",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phloc",
+  "table_comment": "",
+  "table_rows": "24",
+  "create_time": "2025-04-22 20:12:14",
+  "col_cnt": "12",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phretitm",
+  "table_comment": "",
+  "table_rows": "7547",
+  "create_time": "2025-04-23 08:50:38",
+  "col_cnt": "16",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_phreturn",
+  "table_comment": "",
+  "table_rows": "4524",
+  "create_time": "2025-04-23 08:57:12",
+  "col_cnt": "18",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_dhc_planaudit",
+  "table_comment": "计划单审批表",
+  "table_rows": "4078",
+  "create_time": "2023-10-18 17:00:38",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_planstatus",
+  "table_comment": "计划状态表",
+  "table_rows": "2",
+  "create_time": "2023-10-18 17:33:01",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_publicbiddinglist",
+  "table_comment": "招标轮次表",
+  "table_rows": "2",
+  "create_time": "2023-10-17 15:21:01",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_rbappointment",
+  "table_comment": "",
+  "table_rows": "1581682",
+  "create_time": "2024-04-09 18:02:26",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_rbapptschedule",
+  "table_comment": "",
+  "table_rows": "3029048",
+  "create_time": "2024-04-24 14:44:29",
+  "col_cnt": "29",
+  "cols_no_comment": "29",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_rbapptscheduleappqty",
+  "table_comment": "",
+  "table_rows": "1425666",
+  "create_time": "2024-04-24 14:26:11",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_rbcasstatus",
+  "table_comment": "",
+  "table_rows": "9",
+  "create_time": "2024-04-24 15:06:57",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_rbreseffdatesessappqty",
+  "table_comment": "",
+  "table_rows": "23704",
+  "create_time": "2024-04-24 16:36:30",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_reasonforadjustprice",
+  "table_comment": "调价原因表",
+  "table_rows": "49",
+  "create_time": "2023-10-19 15:57:09",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_reasonforrefuserequest",
+  "table_comment": "拒绝请领原因代码表",
+  "table_rows": "2",
+  "create_time": "2023-10-19 14:47:51",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_retaspamount",
+  "table_comment": "退药调价损益",
+  "table_rows": "625378",
+  "create_time": "2023-10-20 16:56:11",
+  "col_cnt": "15",
+  "cols_no_comment": "15",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_sfprintdetail",
+  "table_comment": "押金表",
+  "table_rows": "348881",
+  "create_time": "2023-10-12 16:41:31",
+  "col_cnt": "46",
+  "cols_no_comment": "14",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_specpat",
+  "table_comment": "",
+  "table_rows": "132339",
+  "create_time": "2025-06-24 15:12:53",
+  "col_cnt": "14",
+  "cols_no_comment": "1",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_dhc_stkcatgroup",
+  "table_comment": "OLAP",
+  "table_rows": "15",
+  "create_time": "2025-05-23 17:41:59",
+  "col_cnt": "8",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkcatgrprelations",
+  "table_comment": "",
+  "table_rows": "78",
+  "create_time": "2025-04-23 10:03:02",
+  "col_cnt": "5",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkcomdictionary",
+  "table_comment": "药房药库通用字典表",
+  "table_rows": "10",
+  "create_time": "2023-10-18 15:04:35",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkdecimal",
+  "table_comment": "小数规则",
+  "table_rows": "2",
+  "create_time": "2023-10-23 10:24:45",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkdecimalitm",
+  "table_comment": "小数规则子表",
+  "table_rows": "2",
+  "create_time": "2023-10-23 10:29:25",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkloccatgroup",
+  "table_comment": "科室类组配置定义",
+  "table_rows": "133",
+  "create_time": "2023-10-20 15:51:30",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stklocgroup",
+  "table_comment": "科室组",
+  "table_rows": "3",
+  "create_time": "2023-10-18 15:10:17",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stklocgrpitm",
+  "table_comment": "",
+  "table_rows": "30",
+  "create_time": "2023-10-18 15:12:37",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmon",
+  "table_comment": "月报主表",
+  "table_rows": "24854",
+  "create_time": "2023-10-23 09:39:51",
+  "col_cnt": "28",
+  "cols_no_comment": "28",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmonreplcbt",
+  "table_comment": "库存月报孙表：批次表",
+  "table_rows": "429275",
+  "create_time": "2023-10-23 10:09:49",
+  "col_cnt": "58",
+  "cols_no_comment": "58",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmonreport",
+  "table_comment": "库存月报子表",
+  "table_rows": "1170591",
+  "create_time": "2023-10-23 09:42:15",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmonstat",
+  "table_comment": "库存月报附加表",
+  "table_rows": "2785744",
+  "create_time": "2023-10-23 09:44:02",
+  "col_cnt": "57",
+  "cols_no_comment": "57",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmonstatin",
+  "table_comment": "库存月报附加表-进价",
+  "table_rows": "1170514",
+  "create_time": "2023-10-23 09:56:19",
+  "col_cnt": "66",
+  "cols_no_comment": "66",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmonsum_transloc",
+  "table_comment": "科室月消耗统计表",
+  "table_rows": "70550",
+  "create_time": "2023-10-23 10:13:37",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stkmontrans",
+  "table_comment": "月报明细子表",
+  "table_rows": "2800245",
+  "create_time": "2023-10-23 10:11:39",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stksysapp",
+  "table_comment": "系统模块代码表",
+  "table_rows": "76",
+  "create_time": "2023-10-18 15:39:46",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stksyscounter",
+  "table_comment": "单据号生成规则定义表",
+  "table_rows": "64",
+  "create_time": "2023-10-18 16:08:59",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stksyscounterloc",
+  "table_comment": "单据号生成规则定义表",
+  "table_rows": "363",
+  "create_time": "2023-10-18 16:10:45",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stksysgridset",
+  "table_comment": "页面表格组件显示用户定制",
+  "table_rows": "1952",
+  "create_time": "2023-10-18 16:12:26",
+  "col_cnt": "29",
+  "cols_no_comment": "29",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_storigin",
+  "table_comment": "产地",
+  "table_rows": "1",
+  "create_time": "2023-10-17 15:18:09",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stvendor",
+  "table_comment": "供应商附加资质表",
+  "table_rows": "477",
+  "create_time": "2023-10-18 15:18:06",
+  "col_cnt": "99",
+  "cols_no_comment": "99",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_stvendor_history",
+  "table_comment": "供应商历史信息表",
+  "table_rows": "191",
+  "create_time": "2023-10-18 15:21:11",
+  "col_cnt": "37",
+  "cols_no_comment": "37",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_dhc_tarac",
+  "table_comment": "会计分类",
+  "table_rows": "17",
+  "create_time": "2023-11-29 11:00:02",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taracctcate",
+  "table_comment": "会计子分类",
+  "table_rows": "46",
+  "create_time": "2023-10-11 14:38:37",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_tarcate",
+  "table_comment": "收费大类",
+  "table_rows": "20",
+  "create_time": "2023-10-25 14:48:15",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taric",
+  "table_comment": "住院分类",
+  "table_rows": "61",
+  "create_time": "2024-03-14 16:08:45",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_tarinpatcate",
+  "table_comment": "",
+  "table_rows": "143",
+  "create_time": "2025-03-25 16:44:51",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taritem",
+  "table_comment": "收费项目表",
+  "table_rows": "24873",
+  "create_time": "2023-10-11 14:38:45",
+  "col_cnt": "32",
+  "cols_no_comment": "19",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taritemalias",
+  "table_comment": "收费项目别名",
+  "table_rows": "76771",
+  "create_time": "2023-10-25 17:14:58",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taritemprice",
+  "table_comment": "费用项目价格表",
+  "table_rows": "652523",
+  "create_time": "2023-10-25 15:13:54",
+  "col_cnt": "17",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_tarmrcate",
+  "table_comment": "",
+  "table_rows": "85",
+  "create_time": "2024-11-11 11:25:42",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taroc",
+  "table_comment": "",
+  "table_rows": "34",
+  "create_time": "2025-03-25 11:52:12",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_taroutpatcate",
+  "table_comment": "",
+  "table_rows": "153",
+  "create_time": "2025-03-25 16:43:00",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_tarsubcate",
+  "table_comment": "收费项目子分类",
+  "table_rows": "135",
+  "create_time": "2023-10-25 17:16:32",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_dhc_timerange",
+  "table_comment": "出诊时段表",
+  "table_rows": "485",
+  "create_time": "2023-12-01 16:20:57",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhc_userfavitems",
+  "table_comment": "个人医嘱套,第三个字段指向医嘱套表",
+  "table_rows": "5009",
+  "create_time": "2023-10-13 16:34:15",
+  "col_cnt": "10",
+  "cols_no_comment": "4",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_dhc_workload",
+  "table_comment": "工作量统计表",
+  "table_rows": "103854095",
+  "create_time": "2023-12-15 09:52:41",
+  "col_cnt": "65",
+  "cols_no_comment": "32",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_dhc_workload_1",
+  "table_comment": "OLAP",
+  "table_rows": "18297836",
+  "create_time": "2023-12-19 12:45:08",
+  "col_cnt": "65",
+  "cols_no_comment": "65",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_dhcborexaroom",
+  "table_comment": "",
+  "table_rows": "471",
+  "create_time": "2024-11-07 16:03:53",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhcdoc_ct_define",
+  "table_comment": "",
+  "table_rows": "29",
+  "create_time": "2024-02-23 10:01:33",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcdoc_ct_definedata",
+  "table_comment": "",
+  "table_rows": "226",
+  "create_time": "2024-02-23 10:02:39",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcdocipbdictory",
+  "table_comment": "",
+  "table_rows": "47",
+  "create_time": "2024-04-30 10:45:41",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcdocipbooking",
+  "table_comment": "住院证表",
+  "table_rows": "578470",
+  "create_time": "2023-10-12 16:45:22",
+  "col_cnt": "37",
+  "cols_no_comment": "37",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcexabordep",
+  "table_comment": "",
+  "table_rows": "698",
+  "create_time": "2024-11-07 16:07:54",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhcexaborough",
+  "table_comment": "",
+  "table_rows": "72",
+  "create_time": "2024-11-07 16:06:54",
+  "col_cnt": "10",
+  "cols_no_comment": "6",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_dhchmcalias",
+  "table_comment": "拼音别名表DHC_HM_Calias",
+  "table_rows": "26",
+  "create_time": "2023-11-20 09:45:17",
+  "col_cnt": "4",
+  "cols_no_comment": "2",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmcqedlink",
+  "table_comment": "问卷与评估内容关联表",
+  "table_rows": "31",
+  "create_time": "2023-11-20 09:42:00",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmcquestionsubject",
+  "table_comment": "问卷主题表",
+  "table_rows": "11",
+  "create_time": "2023-11-20 09:40:48",
+  "col_cnt": "8",
+  "cols_no_comment": "6",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmcsdlink",
+  "table_comment": "问卷主题与问卷内容关联表",
+  "table_rows": "177",
+  "create_time": "2023-11-20 09:41:24",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmoqevaluation",
+  "table_comment": "问卷评估表",
+  "table_rows": "2916",
+  "create_time": "2023-11-20 09:49:02",
+  "col_cnt": "10",
+  "cols_no_comment": "4",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmoqmedicaltips",
+  "table_comment": "问卷提示表",
+  "table_rows": "4",
+  "create_time": "2023-11-20 09:53:47",
+  "col_cnt": "11",
+  "cols_no_comment": "3",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhchmoqresult",
+  "table_comment": "问卷结果表",
+  "table_rows": "65085",
+  "create_time": "2023-11-20 09:48:54",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "健康管理(HMC)"
+ },
+ {
+  "table_name": "ods_his_dhcmrbed",
+  "table_comment": "",
+  "table_rows": "1256",
+  "create_time": "2024-04-19 16:29:58",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcmrinfo",
+  "table_comment": "",
+  "table_rows": "174790",
+  "create_time": "2025-04-29 10:11:47",
+  "col_cnt": "353",
+  "cols_no_comment": "2",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcmripday",
+  "table_comment": "工作量基础数据表",
+  "table_rows": "1051408",
+  "create_time": "2024-01-30 10:56:56",
+  "col_cnt": "39",
+  "cols_no_comment": "14",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcpecardmonthreport",
+  "table_comment": "体检卡月报",
+  "table_rows": "1",
+  "create_time": "2023-11-20 10:03:19",
+  "col_cnt": "14",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhcpecardmonthreportdetail",
+  "table_comment": "体检卡月报明细表",
+  "table_rows": "1036",
+  "create_time": "2023-11-15 15:54:46",
+  "col_cnt": "12",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhcpenetsetsitemdetail",
+  "table_comment": "套餐项目明细表",
+  "table_rows": "1970",
+  "create_time": "2023-11-20 09:33:07",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhcpenetsetsitemtype",
+  "table_comment": "套餐项目类别表",
+  "table_rows": "217",
+  "create_time": "2023-11-20 09:28:45",
+  "col_cnt": "5",
+  "cols_no_comment": "3",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhcperoomroomplace",
+  "table_comment": "诊室位置",
+  "table_rows": "2",
+  "create_time": "2023-11-13 10:02:11",
+  "col_cnt": "4",
+  "cols_no_comment": "2",
+  "category": "体检(PE)"
+ },
+ {
+  "table_name": "ods_his_dhcqueue",
+  "table_comment": "挂号队列",
+  "table_rows": "7288676",
+  "create_time": "2023-11-03 12:03:14",
+  "col_cnt": "27",
+  "cols_no_comment": "19",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhcqueuestatus",
+  "table_comment": "",
+  "table_rows": "20205876",
+  "create_time": "2024-06-21 16:35:59",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhcregistrationfee",
+  "table_comment": "挂号登记表",
+  "table_rows": "6643621",
+  "create_time": "2023-10-25 09:37:07",
+  "col_cnt": "41",
+  "cols_no_comment": "41",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_dhcst_ctloc",
+  "table_comment": "科室附加表",
+  "table_rows": "204",
+  "create_time": "2023-10-18 15:07:02",
+  "col_cnt": "16",
+  "cols_no_comment": "16",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_dhcst_locrelation",
+  "table_comment": "科室关联表（用于供给请求科室的关联设置）",
+  "table_rows": "153",
+  "create_time": "2023-10-18 15:08:48",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_dhctempmultdata",
+  "table_comment": "",
+  "table_rows": "2436630",
+  "create_time": "2023-10-13 11:06:28",
+  "col_cnt": "432",
+  "cols_no_comment": "432",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_dhcwccodecfgholiday",
+  "table_comment": "",
+  "table_rows": "239",
+  "create_time": "2023-12-04 17:56:27",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_dhcwlcodecfggroup",
+  "table_comment": "分组维护",
+  "table_rows": "50",
+  "create_time": "2023-12-04 17:39:06",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "互联网医院"
+ },
+ {
+  "table_name": "ods_his_dhcwlcodecfgsubgroup",
+  "table_comment": "分组子归集",
+  "table_rows": "298",
+  "create_time": "2023-10-24 16:22:59",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "互联网医院"
+ },
+ {
+  "table_name": "ods_his_dhcwlcodecfgsubgroupitem",
+  "table_comment": "分组子归集明细项目",
+  "table_rows": "7927",
+  "create_time": "2024-04-09 10:18:01",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "互联网医院"
+ },
+ {
+  "table_name": "ods_his_dhcwlpatbaseinfor",
+  "table_comment": "",
+  "table_rows": "25026362",
+  "create_time": "2024-09-25 15:52:32",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "互联网医院"
+ },
+ {
+  "table_name": "ods_his_dhcworkregreport",
+  "table_comment": "挂号记录",
+  "table_rows": "8771681",
+  "create_time": "2023-12-01 17:35:06",
+  "col_cnt": "48",
+  "cols_no_comment": "6",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_directoryinformation",
+  "table_comment": "患者就诊病历目录信息",
+  "table_rows": "8445424",
+  "create_time": "2024-02-01 09:22:42",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_ecrecord",
+  "table_comment": "外部图表记录",
+  "table_rows": "6599393",
+  "create_time": "2024-01-26 15:47:00",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_emr_dtl",
+  "table_comment": "his电子病历数据详情表",
+  "table_rows": "20083518",
+  "create_time": "2025-03-14 14:36:05",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_emrnavigationschemeitem",
+  "table_comment": "患者完整病历内容的组织方案明细项目定义",
+  "table_rows": "305",
+  "create_time": "2024-01-26 17:32:32",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_emrtemplatecategory",
+  "table_comment": "病历展现结构-模板目录表",
+  "table_rows": "13820",
+  "create_time": "2024-01-26 17:20:15",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_ens_status",
+  "table_comment": "",
+  "table_rows": "24803122",
+  "create_time": "2024-03-01 16:59:38",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_ens_statuscode",
+  "table_comment": "",
+  "table_rows": "91",
+  "create_time": "2024-03-01 16:56:51",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "医技检查(RIS)"
+ },
+ {
+  "table_name": "ods_his_extraitem",
+  "table_comment": "",
+  "table_rows": "633",
+  "create_time": "2024-11-12 16:18:44",
+  "col_cnt": "8",
+  "cols_no_comment": "2",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_fpadmitinfo",
+  "table_comment": "",
+  "table_rows": "50342714",
+  "create_time": "2024-07-30 15:29:30",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_fpoperation",
+  "table_comment": "",
+  "table_rows": "281154",
+  "create_time": "2024-07-30 15:28:30",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_frontpage",
+  "table_comment": "",
+  "table_rows": "363747",
+  "create_time": "2024-07-30 14:52:02",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_full_dhc_patientbill",
+  "table_comment": "账单主表",
+  "table_rows": "9611547",
+  "create_time": "2026-07-17 14:47:55",
+  "col_cnt": "23",
+  "cols_no_comment": "2",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_full_oe_orditem",
+  "table_comment": "医嘱子表",
+  "table_rows": "44860959",
+  "create_time": "2026-07-28 09:40:17",
+  "col_cnt": "302",
+  "cols_no_comment": "254",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_full_rp_visitnumber",
+  "table_comment": "",
+  "table_rows": "14287889",
+  "create_time": "2026-07-28 10:16:20",
+  "col_cnt": "90",
+  "cols_no_comment": "90",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_full_rp_visitnumberreport",
+  "table_comment": "",
+  "table_rows": "7705995",
+  "create_time": "2026-07-28 10:22:36",
+  "col_cnt": "53",
+  "cols_no_comment": "53",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_full_rp_visitnumberreportresult",
+  "table_comment": "OLAP",
+  "table_rows": "116151497",
+  "create_time": "2026-07-28 10:32:21",
+  "col_cnt": "33",
+  "cols_no_comment": "33",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_glossaryitem",
+  "table_comment": "",
+  "table_rows": "795",
+  "create_time": "2024-04-09 14:31:14",
+  "col_cnt": "9",
+  "cols_no_comment": "9",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_hrp_workload",
+  "table_comment": "工作量统计表",
+  "table_rows": "9652893",
+  "create_time": "2026-05-27 15:56:04",
+  "col_cnt": "65",
+  "cols_no_comment": "32",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_icompositeconceptsimple",
+  "table_comment": "实例数据-医学元素简单单元打散表",
+  "table_rows": "4216108",
+  "create_time": "2024-01-26 16:35:12",
+  "col_cnt": "19",
+  "cols_no_comment": "19",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_icompositesimple",
+  "table_comment": "实例数据-简单单元打散表",
+  "table_rows": "146127445",
+  "create_time": "2024-01-26 16:31:23",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_in_adjpricebatch",
+  "table_comment": "批次调价表",
+  "table_rows": "448293",
+  "create_time": "2023-10-19 17:10:08",
+  "col_cnt": "38",
+  "cols_no_comment": "38",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_adjsaleprice",
+  "table_comment": "调价表",
+  "table_rows": "34217",
+  "create_time": "2023-10-19 17:07:57",
+  "col_cnt": "35",
+  "cols_no_comment": "35",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_po",
+  "table_comment": "订单主表",
+  "table_rows": "17827",
+  "create_time": "2023-10-19 14:19:32",
+  "col_cnt": "28",
+  "cols_no_comment": "28",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_poitm",
+  "table_comment": "订单子表",
+  "table_rows": "64579",
+  "create_time": "2023-10-19 14:24:06",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_purplan",
+  "table_comment": "采购计划主表",
+  "table_rows": "9914",
+  "create_time": "2023-10-18 16:28:44",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_purplanitm",
+  "table_comment": "采购计划子表",
+  "table_rows": "260630",
+  "create_time": "2023-10-18 16:48:06",
+  "col_cnt": "27",
+  "cols_no_comment": "27",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_in_request",
+  "table_comment": "库存转移请求单主表",
+  "table_rows": "17245",
+  "create_time": "2023-10-19 14:35:40",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_alias",
+  "table_comment": "库存项别名表",
+  "table_rows": "97729",
+  "create_time": "2023-10-16 16:30:17",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_consumptionreason",
+  "table_comment": "损耗原因",
+  "table_rows": "2",
+  "create_time": "2023-10-18 15:02:35",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_gdrectype",
+  "table_comment": "接收类型表",
+  "table_rows": "1",
+  "create_time": "2023-10-18 14:51:13",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_itm",
+  "table_comment": "",
+  "table_rows": "29191",
+  "create_time": "2024-08-21 15:32:10",
+  "col_cnt": "45",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_itmbat",
+  "table_comment": "库存批次",
+  "table_rows": "206295",
+  "create_time": "2023-10-18 09:33:30",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_itmlcbt",
+  "table_comment": "科室批次库存",
+  "table_rows": "419306",
+  "create_time": "2023-10-17 17:40:20",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_itmloc",
+  "table_comment": "",
+  "table_rows": "96458",
+  "create_time": "2025-04-23 09:29:49",
+  "col_cnt": "20",
+  "cols_no_comment": "1",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_reasonforadjustment",
+  "table_comment": "库存调整原因",
+  "table_rows": "8",
+  "create_time": "2023-10-18 14:52:59",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_reasonforreturn",
+  "table_comment": "退货原因",
+  "table_rows": "15",
+  "create_time": "2023-10-18 15:00:37",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_sterilecategory",
+  "table_comment": "消毒项分类表",
+  "table_rows": "3",
+  "create_time": "2023-10-17 14:46:46",
+  "col_cnt": "2",
+  "cols_no_comment": "2",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_stkbin",
+  "table_comment": "货位代码",
+  "table_rows": "936",
+  "create_time": "2023-10-18 11:34:21",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_inc_stkcat",
+  "table_comment": "库存项分类表",
+  "table_rows": "349",
+  "create_time": "2023-10-16 17:55:59",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_instancecode",
+  "table_comment": "存储病历Code代码",
+  "table_rows": "2242933",
+  "create_time": "2024-01-26 17:17:36",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_instancedata",
+  "table_comment": "实例数据-实例数据表",
+  "table_rows": "8033908",
+  "create_time": "2024-01-31 16:15:28",
+  "col_cnt": "31",
+  "cols_no_comment": "31",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_insu_adminfo",
+  "table_comment": "医保就诊信息",
+  "table_rows": "2354978",
+  "create_time": "2024-03-15 11:33:02",
+  "col_cnt": "51",
+  "cols_no_comment": "51",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_dataportlist",
+  "table_comment": "",
+  "table_rows": "1343422",
+  "create_time": "2025-05-21 15:54:59",
+  "col_cnt": "9",
+  "cols_no_comment": "1",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_diagnosis",
+  "table_comment": "",
+  "table_rows": "281620",
+  "create_time": "2025-04-16 14:48:21",
+  "col_cnt": "25",
+  "cols_no_comment": "1",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_dicdata",
+  "table_comment": "医保字典维护",
+  "table_rows": "237176",
+  "create_time": "2024-03-15 11:00:09",
+  "col_cnt": "15",
+  "cols_no_comment": "11",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_divide",
+  "table_comment": "医保结算信息",
+  "table_rows": "2273463",
+  "create_time": "2024-03-15 11:04:43",
+  "col_cnt": "71",
+  "cols_no_comment": "59",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_dividesub",
+  "table_comment": "医保结算子表",
+  "table_rows": "46156696",
+  "create_time": "2024-03-15 11:35:35",
+  "col_cnt": "40",
+  "cols_no_comment": "11",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_icdcontrast",
+  "table_comment": "",
+  "table_rows": "206591",
+  "create_time": "2025-03-31 09:22:02",
+  "col_cnt": "19",
+  "cols_no_comment": "1",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_tarcontrast",
+  "table_comment": "医保三大目录对照",
+  "table_rows": "185989",
+  "create_time": "2024-03-15 11:25:08",
+  "col_cnt": "27",
+  "cols_no_comment": "27",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_insu_taritems",
+  "table_comment": "医保三大目录字典",
+  "table_rows": "4734055",
+  "create_time": "2026-03-25 11:06:22",
+  "col_cnt": "45",
+  "cols_no_comment": "45",
+  "category": "医保"
+ },
+ {
+  "table_name": "ods_his_invupdetails",
+  "table_comment": "",
+  "table_rows": "5988932",
+  "create_time": "2025-02-07 15:31:08",
+  "col_cnt": "46",
+  "cols_no_comment": "29",
+  "category": "耗材物资与库存"
+ },
+ {
+  "table_name": "ods_his_isectiondesc",
+  "table_comment": "章节打散表",
+  "table_rows": "44647955",
+  "create_time": "2024-01-24 10:24:23",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_lbl_ks_income",
+  "table_comment": "科室量本利收入报表",
+  "table_rows": "6211",
+  "create_time": "2023-12-29 09:41:18",
+  "col_cnt": "7",
+  "cols_no_comment": "0",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_location",
+  "table_comment": "手术室",
+  "table_rows": "28",
+  "create_time": "2024-03-26 11:37:19",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_mc_processrecord",
+  "table_comment": "",
+  "table_rows": "2",
+  "create_time": "2024-04-30 16:10:06",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_mr_adm",
+  "table_comment": "",
+  "table_rows": "4787050",
+  "create_time": "2025-07-15 17:43:59",
+  "col_cnt": "170",
+  "cols_no_comment": "1",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mr_diagnos",
+  "table_comment": "就诊诊断表",
+  "table_rows": "13015148",
+  "create_time": "2023-12-18 16:26:40",
+  "col_cnt": "69",
+  "cols_no_comment": "59",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mr_diagtype",
+  "table_comment": "门诊类别关联表",
+  "table_rows": "13358761",
+  "create_time": "2023-12-18 16:17:25",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mr_observations",
+  "table_comment": "",
+  "table_rows": "13029589",
+  "create_time": "2023-10-13 10:43:59",
+  "col_cnt": "19",
+  "cols_no_comment": "19",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_alltype",
+  "table_comment": "",
+  "table_rows": "5",
+  "create_time": "2024-01-10 09:49:45",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_diagnossignsymptom",
+  "table_comment": "症状",
+  "table_rows": "1867",
+  "create_time": "2023-11-03 17:07:19",
+  "col_cnt": "8",
+  "cols_no_comment": "2",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_diagnosstatus",
+  "table_comment": "诊断类型",
+  "table_rows": "4",
+  "create_time": "2023-11-03 12:03:18",
+  "col_cnt": "3",
+  "cols_no_comment": "1",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_diagnostype",
+  "table_comment": "诊断类型表(出院诊断,主诊断,入院诊断)",
+  "table_rows": "5",
+  "create_time": "2023-10-11 14:54:17",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_icddx",
+  "table_comment": "诊断表",
+  "table_rows": "258090",
+  "create_time": "2023-10-13 11:29:41",
+  "col_cnt": "46",
+  "cols_no_comment": "46",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_mrc_observationitem",
+  "table_comment": "观察项(生命体征数据)  代码表维护",
+  "table_rows": "31",
+  "create_time": "2023-11-14 16:01:22",
+  "col_cnt": "24",
+  "cols_no_comment": "24",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_oe_order",
+  "table_comment": "医嘱表",
+  "table_rows": "3990127",
+  "create_time": "2023-12-18 15:43:58",
+  "col_cnt": "8",
+  "cols_no_comment": "3",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oe_ordexec",
+  "table_comment": "医嘱执行记录表(OE_OrdItem的子表)",
+  "table_rows": "15473336",
+  "create_time": "2026-06-30 10:22:58",
+  "col_cnt": "47",
+  "cols_no_comment": "33",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oe_orditem",
+  "table_comment": "医嘱子表",
+  "table_rows": "22770953",
+  "create_time": "2023-12-20 11:51:05",
+  "col_cnt": "302",
+  "cols_no_comment": "254",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oe_ordstatus",
+  "table_comment": "医嘱状态变化记录表",
+  "table_rows": "10723795",
+  "create_time": "2023-11-03 14:35:01",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_bodysite",
+  "table_comment": "身体部位",
+  "table_rows": "53",
+  "create_time": "2023-11-15 16:27:45",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_ordcatrecloc",
+  "table_comment": "医嘱大类接收科室",
+  "table_rows": "2",
+  "create_time": "2024-03-05 16:14:26",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_order_adminstatus",
+  "table_comment": "医嘱执行状态表",
+  "table_rows": "7",
+  "create_time": "2023-10-13 10:26:40",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_ordercategory",
+  "table_comment": "医嘱大类",
+  "table_rows": "80",
+  "create_time": "2023-10-13 10:23:44",
+  "col_cnt": "23",
+  "cols_no_comment": "17",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_orderstatus",
+  "table_comment": "医嘱状态表",
+  "table_rows": "12",
+  "create_time": "2023-10-25 17:57:44",
+  "col_cnt": "4",
+  "cols_no_comment": "2",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_ordertype",
+  "table_comment": "医嘱类型",
+  "table_rows": "11",
+  "create_time": "2023-10-13 10:21:52",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_oec_priority",
+  "table_comment": "医嘱类型(长期,临时)",
+  "table_rows": "10",
+  "create_time": "2023-10-13 10:20:42",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "医嘱"
+ },
+ {
+  "table_name": "ods_his_operation",
+  "table_comment": "OLAP",
+  "table_rows": "38112",
+  "create_time": "2024-03-26 10:04:04",
+  "col_cnt": "20",
+  "cols_no_comment": "20",
+  "category": "全量宽表(OLAP)"
+ },
+ {
+  "table_name": "ods_his_operlist",
+  "table_comment": "手术定义",
+  "table_rows": "376715",
+  "create_time": "2024-03-26 11:38:23",
+  "col_cnt": "16",
+  "cols_no_comment": "16",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_operschedule",
+  "table_comment": "手术申请",
+  "table_rows": "270335",
+  "create_time": "2023-10-11 15:03:40",
+  "col_cnt": "86",
+  "cols_no_comment": "86",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_operstatus",
+  "table_comment": "手术状态",
+  "table_rows": "49",
+  "create_time": "2023-10-12 17:39:35",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_orc_anaestmethod",
+  "table_comment": "病麻醉方式",
+  "table_rows": "18",
+  "create_time": "2023-11-15 16:31:32",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_orc_bladetype",
+  "table_comment": "手术切口等级",
+  "table_rows": "4",
+  "create_time": "2023-11-15 16:23:49",
+  "col_cnt": "3",
+  "cols_no_comment": "3",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_orc_operation",
+  "table_comment": "手术数据表",
+  "table_rows": "28290",
+  "create_time": "2023-10-12 17:45:57",
+  "col_cnt": "36",
+  "cols_no_comment": "36",
+  "category": "手术麻醉"
+ },
+ {
+  "table_name": "ods_his_pa_adm",
+  "table_comment": "就诊",
+  "table_rows": "4653027",
+  "create_time": "2023-12-15 14:25:18",
+  "col_cnt": "265",
+  "cols_no_comment": "252",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pa_admext",
+  "table_comment": "",
+  "table_rows": "8148164",
+  "create_time": "2024-03-27 14:05:44",
+  "col_cnt": "59",
+  "cols_no_comment": "59",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pa_admtransaction",
+  "table_comment": "病人入院、出院、转床,转床信息表",
+  "table_rows": "1182491",
+  "create_time": "2023-10-12 17:52:18",
+  "col_cnt": "37",
+  "cols_no_comment": "37",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pa_allergy",
+  "table_comment": "过敏信息",
+  "table_rows": "2166",
+  "create_time": "2024-01-09 09:34:07",
+  "col_cnt": "40",
+  "cols_no_comment": "40",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pa_patmas",
+  "table_comment": "患者基本信息",
+  "table_rows": "1945200",
+  "create_time": "2023-11-16 15:48:31",
+  "col_cnt": "79",
+  "cols_no_comment": "70",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pa_person",
+  "table_comment": "患者信息主表",
+  "table_rows": "976434",
+  "create_time": "2023-12-14 15:34:36",
+  "col_cnt": "196",
+  "cols_no_comment": "167",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_admreason",
+  "table_comment": "",
+  "table_rows": "32",
+  "create_time": "2024-04-09 11:09:53",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_allergy",
+  "table_comment": "过敏源基础数据",
+  "table_rows": "21",
+  "create_time": "2024-01-10 09:51:03",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_bed",
+  "table_comment": "床位表",
+  "table_rows": "1942",
+  "create_time": "2023-10-13 09:57:21",
+  "col_cnt": "26",
+  "cols_no_comment": "26",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_bedtype",
+  "table_comment": "床位类型",
+  "table_rows": "39",
+  "create_time": "2023-10-13 09:55:56",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_bloodtype",
+  "table_comment": "病人血型表",
+  "table_rows": "5",
+  "create_time": "2023-10-13 09:54:33",
+  "col_cnt": "3",
+  "cols_no_comment": "0",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_cardtype",
+  "table_comment": "证件类型",
+  "table_rows": "12",
+  "create_time": "2023-10-24 10:18:59",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_episodesubtype",
+  "table_comment": "病人类型",
+  "table_rows": "4",
+  "create_time": "2023-11-03 12:01:36",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_room",
+  "table_comment": "房间",
+  "table_rows": "351",
+  "create_time": "2023-10-13 09:53:19",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_roomtype",
+  "table_comment": "病房类型",
+  "table_rows": "26",
+  "create_time": "2023-10-13 09:50:35",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_ward",
+  "table_comment": "病区",
+  "table_rows": "77",
+  "create_time": "2023-10-13 09:40:19",
+  "col_cnt": "14",
+  "cols_no_comment": "9",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_pac_wardroom",
+  "table_comment": "病区房间(PAC_Ward 子表)",
+  "table_rows": "70",
+  "create_time": "2023-10-13 09:48:16",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_ph_manufacturer",
+  "table_comment": "",
+  "table_rows": "3702",
+  "create_time": "2024-08-19 17:12:47",
+  "col_cnt": "7",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phain_statcat",
+  "table_comment": "统计报表分类",
+  "table_rows": "2",
+  "create_time": "2023-10-17 15:29:23",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phain_statdetail",
+  "table_comment": "统计库存项关联表",
+  "table_rows": "70",
+  "create_time": "2023-10-17 15:31:49",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phain_stattype",
+  "table_comment": "统计报表类型",
+  "table_rows": "3",
+  "create_time": "2023-10-17 15:27:21",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_dispensingtime",
+  "table_comment": "频次分发时间 (PHC_Freq的子表)",
+  "table_rows": "294",
+  "create_time": "2023-10-13 16:19:17",
+  "col_cnt": "4",
+  "cols_no_comment": "4",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_drgform",
+  "table_comment": "药学项子表",
+  "table_rows": "21889",
+  "create_time": "2023-10-13 15:18:45",
+  "col_cnt": "48",
+  "cols_no_comment": "19",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_drgformext",
+  "table_comment": "药学项扩展表和子表的ID一致",
+  "table_rows": "28986",
+  "create_time": "2023-10-13 15:21:40",
+  "col_cnt": "62",
+  "cols_no_comment": "6",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_drgformprop",
+  "table_comment": "",
+  "table_rows": "27162",
+  "create_time": "2025-06-04 08:35:31",
+  "col_cnt": "6",
+  "cols_no_comment": "3",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_drgmast",
+  "table_comment": "药学项主表",
+  "table_rows": "5440",
+  "create_time": "2023-10-13 15:12:26",
+  "col_cnt": "20",
+  "cols_no_comment": "2",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_duration",
+  "table_comment": "疗程",
+  "table_rows": "352",
+  "create_time": "2023-10-13 16:13:52",
+  "col_cnt": "7",
+  "cols_no_comment": "7",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_form",
+  "table_comment": "剂型(颗粒剂,胶囊)",
+  "table_rows": "87",
+  "create_time": "2023-10-13 16:31:31",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_formdoseequiv",
+  "table_comment": "",
+  "table_rows": "20098",
+  "create_time": "2024-08-19 18:05:17",
+  "col_cnt": "7",
+  "cols_no_comment": "2",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_freq",
+  "table_comment": "频次",
+  "table_rows": "488",
+  "create_time": "2023-10-13 16:21:55",
+  "col_cnt": "13",
+  "cols_no_comment": "13",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_generic",
+  "table_comment": " 通用名表(与PHC_DrgGeneric外键关联)",
+  "table_rows": "12605",
+  "create_time": "2023-10-13 16:29:54",
+  "col_cnt": "8",
+  "cols_no_comment": "5",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_instruc",
+  "table_comment": "用药途径",
+  "table_rows": "281",
+  "create_time": "2023-10-13 16:16:25",
+  "col_cnt": "6",
+  "cols_no_comment": "3",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_phc_poison",
+  "table_comment": "管制分类",
+  "table_rows": "9",
+  "create_time": "2023-10-13 16:10:19",
+  "col_cnt": "6",
+  "cols_no_comment": "1",
+  "category": "药品与药房"
+ },
+ {
+  "table_name": "ods_his_qzfs_ks_income",
+  "table_comment": "权责发生-科室",
+  "table_rows": "13922",
+  "create_time": "2023-12-29 18:10:29",
+  "col_cnt": "7",
+  "cols_no_comment": "0",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_qzfs_ksz_income",
+  "table_comment": "权责发生-科室组",
+  "table_rows": "6889",
+  "create_time": "2023-12-29 18:09:48",
+  "col_cnt": "7",
+  "cols_no_comment": "0",
+  "category": "成本核算与绩效"
+ },
+ {
+  "table_name": "ods_his_rb_appointment",
+  "table_comment": "",
+  "table_rows": "1621526",
+  "create_time": "2024-04-09 18:00:36",
+  "col_cnt": "98",
+  "cols_no_comment": "98",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rb_apptschedule",
+  "table_comment": "",
+  "table_rows": "1045681",
+  "create_time": "2024-04-24 12:53:55",
+  "col_cnt": "31",
+  "cols_no_comment": "31",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rb_reseffdate",
+  "table_comment": "",
+  "table_rows": "4613",
+  "create_time": "2024-04-24 12:48:59",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rb_reseffdatesession",
+  "table_comment": "",
+  "table_rows": "2684",
+  "create_time": "2024-04-24 15:46:17",
+  "col_cnt": "44",
+  "cols_no_comment": "44",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rb_resource",
+  "table_comment": "",
+  "table_rows": "30431",
+  "create_time": "2024-04-24 10:24:50",
+  "col_cnt": "26",
+  "cols_no_comment": "26",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rbc_appointmethod",
+  "table_comment": "",
+  "table_rows": "18",
+  "create_time": "2024-04-09 17:57:33",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rbc_clinicgroup",
+  "table_comment": "",
+  "table_rows": "12",
+  "create_time": "2024-04-24 18:01:16",
+  "col_cnt": "5",
+  "cols_no_comment": "5",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rbc_departmentgroup",
+  "table_comment": "科室部门组",
+  "table_rows": "9",
+  "create_time": "2023-10-13 09:37:51",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rbc_reasonnotavail",
+  "table_comment": "",
+  "table_rows": "44",
+  "create_time": "2024-04-24 17:54:34",
+  "col_cnt": "6",
+  "cols_no_comment": "6",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rbc_sessiontype",
+  "table_comment": "",
+  "table_rows": "31",
+  "create_time": "2024-04-08 11:54:40",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "挂号预约"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumber",
+  "table_comment": "",
+  "table_rows": "9788421",
+  "create_time": "2023-12-22 09:46:56",
+  "col_cnt": "90",
+  "cols_no_comment": "90",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberpanicreport",
+  "table_comment": "",
+  "table_rows": "76503",
+  "create_time": "2024-09-25 16:25:21",
+  "col_cnt": "25",
+  "cols_no_comment": "25",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberrecord",
+  "table_comment": "",
+  "table_rows": "25568282",
+  "create_time": "2025-02-28 16:36:50",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberrepmid",
+  "table_comment": "",
+  "table_rows": "36753",
+  "create_time": "2025-03-03 09:36:27",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberrepmidres",
+  "table_comment": "",
+  "table_rows": "12201",
+  "create_time": "2024-04-29 14:44:03",
+  "col_cnt": "14",
+  "cols_no_comment": "14",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberrepmidressen",
+  "table_comment": "",
+  "table_rows": "2538",
+  "create_time": "2024-04-29 15:04:23",
+  "col_cnt": "10",
+  "cols_no_comment": "10",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberreport",
+  "table_comment": "",
+  "table_rows": "9907534",
+  "create_time": "2023-12-22 09:56:31",
+  "col_cnt": "53",
+  "cols_no_comment": "53",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberreportimage",
+  "table_comment": "",
+  "table_rows": "611",
+  "create_time": "2024-09-09 15:28:02",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberreportressen",
+  "table_comment": "",
+  "table_rows": "561670",
+  "create_time": "2024-04-29 11:33:32",
+  "col_cnt": "16",
+  "cols_no_comment": "16",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumberreportresult",
+  "table_comment": "OLAP",
+  "table_rows": "56790864",
+  "create_time": "2023-12-22 11:03:46",
+  "col_cnt": "33",
+  "cols_no_comment": "33",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rp_visitnumbertestset",
+  "table_comment": "",
+  "table_rows": "14793062",
+  "create_time": "2024-02-02 17:55:13",
+  "col_cnt": "11",
+  "cols_no_comment": "11",
+  "category": "检验(LIS)"
+ },
+ {
+  "table_name": "ods_his_rq_request",
+  "table_comment": "",
+  "table_rows": "0",
+  "create_time": "2024-09-10 14:01:33",
+  "col_cnt": "53",
+  "cols_no_comment": "53",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_ss_group",
+  "table_comment": "",
+  "table_rows": "1396",
+  "create_time": "2024-06-21 16:37:37",
+  "col_cnt": "151",
+  "cols_no_comment": "151",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ss_user",
+  "table_comment": "工作人员表",
+  "table_rows": "10190",
+  "create_time": "2023-10-13 10:32:19",
+  "col_cnt": "129",
+  "cols_no_comment": "129",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_ss_userotherlogonloc",
+  "table_comment": "",
+  "table_rows": "33553",
+  "create_time": "2024-06-21 16:38:37",
+  "col_cnt": "8",
+  "cols_no_comment": "8",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_sys_user",
+  "table_comment": "",
+  "table_rows": "1604",
+  "create_time": "2024-04-26 10:15:36",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "公共码表与机构"
+ },
+ {
+  "table_name": "ods_his_tarmrcate",
+  "table_comment": "",
+  "table_rows": "0",
+  "create_time": "2024-11-11 11:20:31",
+  "col_cnt": "4",
+  "cols_no_comment": "1",
+  "category": "价表收费与项目目录"
+ },
+ {
+  "table_name": "ods_his_template",
+  "table_comment": "文档模板主表",
+  "table_rows": "4060",
+  "create_time": "2024-01-26 17:12:58",
+  "col_cnt": "12",
+  "cols_no_comment": "12",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_templateversion",
+  "table_comment": "",
+  "table_rows": "6389",
+  "create_time": "2024-11-28 15:58:26",
+  "col_cnt": "18",
+  "cols_no_comment": "18",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_templatevesion_convert",
+  "table_comment": "病历模板字段定义",
+  "table_rows": "277",
+  "create_time": "2024-11-28 15:59:27",
+  "col_cnt": "4",
+  "cols_no_comment": "0",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_transrecord",
+  "table_comment": "",
+  "table_rows": "941730",
+  "create_time": "2023-10-25 14:48:49",
+  "col_cnt": "15",
+  "cols_no_comment": "15",
+  "category": "患者建档与就诊"
+ },
+ {
+  "table_name": "ods_his_volpaadm",
+  "table_comment": "病案首页信息（病人基本信息+就诊信息）",
+  "table_rows": "424821",
+  "create_time": "2023-10-25 10:15:58",
+  "col_cnt": "61",
+  "cols_no_comment": "61",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_volstatus",
+  "table_comment": "",
+  "table_rows": "1217584",
+  "create_time": "2025-05-27 16:06:53",
+  "col_cnt": "18",
+  "cols_no_comment": "3",
+  "category": "电子病历与病案"
+ },
+ {
+  "table_name": "ods_his_volume",
+  "table_comment": "",
+  "table_rows": "546908",
+  "create_time": "2023-10-25 17:33:58",
+  "col_cnt": "17",
+  "cols_no_comment": "17",
+  "category": "电子病历与病案"
+ }
+]

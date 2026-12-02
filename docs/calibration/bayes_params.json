@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "generated_for": "医疗ODS数仓做表注释 三档置信度（两轮：第一轮硬编码归类、第二轮 AI 修正 + 贝叶斯更新）",
+  "calibration_scope": {
+    "sheet": "影像云前置机对接 (sheet_id 2yLYdy)",
+    "total_fields": 1330,
+    "gold_fields_H_nonempty": 354,
+    "gold_soft_label_counts": {
+      "s=1": 342,
+      "s=0.5": 11,
+      "s=0": 1
+    },
+    "gold_manual_override_pct": 8.19,
+    "note": "direct_keep 290 条为 I==H 逐字拷贝(循环论证)，仅作保留兜底先验；64 条非循环中 11 条仍逐字，真正独立可检验约53条。"
+  },
+  "thresholds": {
+    "interval_convention": "统一左闭右开；边界按四舍五入到4位小数判定，避免浮点误差",
+    "green": {
+      "rule": "p >= 0.90",
+      "action": "直通，不人工检查"
+    },
+    "yellow": {
+      "rule": "0.60 <= p < 0.90",
+      "action": "人工重点检查（0.60归黄）"
+    },
+    "red": {
+      "rule": "p < 0.60",
+      "action": "删除泛化建议/人工重写"
+    }
+  },
+  "bayes_math": {
+    "odds": "O = p/(1-p)",
+    "update": "O_post = O_prior * LR,  p_post = O_post/(1+O_post)",
+    "total_lr_clip": [
+      0.05,
+      20
+    ],
+    "clip_purpose": "防止证据假独立与残余重复计数；多证据连乘后截断",
+    "shrinkage": {
+      "model": "Beta-Binomial，Beta(1,1) 均匀先验；小样本收缩，避免 n 个全对当 100%",
+      "hierarchical_mean_mu": 0.7636,
+      "prior_strength_m": 10,
+      "per_type_shrunk_formula": "p0=(k+mu*m)/(n+m)",
+      "hit_interval": "命中率给 Wilson 95% 区间，每档尽量 30+ 样本"
+    }
+  },
+  "priors_operative": {
+    "direct_keep": {
+      "p0": 0.99,
+      "calibrated": true,
+      "anchors": "beta_point 0.9966, Wilson95 [0.9869,1.0]"
+    },
+    "doc_exact": {
+      "p0": 0.9,
+      "calibrated": false,
+      "anchors": "规则型先验：东华官方文档/字典表逐字命中该字段，非金标准实测"
+    },
+    "rowid_pk": {
+      "p0": 0.95,
+      "calibrated": false,
+      "anchors": "规则型先验：rowid 结尾且前缀匹配本表主体词；全空列不适用"
+    },
+    "doc_measured": {
+      "p0": 0.86,
+      "calibrated": true,
+      "anchors": "beta_point 0.8571, Wilson95 [0.7267,0.9518]"
+    },
+    "vendor_doc": {
+      "p0": 0.73,
+      "calibrated": true,
+      "anchors": "beta_point 0.7273, Wilson95 [0.5675,0.863]"
+    },
+    "other_inference": {
+      "p0": 0.7,
+      "calibrated": false,
+      "anchors": "conservative transfer near non-circular rate; no gold, NOT measured"
+    },
+    "name_rule": {
+      "p0": 0.6,
+      "calibrated": false,
+      "anchors": "generic label, target unknown; yellow-boundary weak prior, NOT measured"
+    },
+    "unknown": {
+      "p0": 0.45,
+      "calibrated": false,
+      "anchors": "generic wrapper, no semantic translation; lowest weak prior, NOT measured"
+    }
+  },
+  "calibrated_prior_detail": {
+    "direct_keep": {
+      "n": 290,
+      "k_strict": 290,
+      "k_lenient": 290,
+      "sum_soft": 290.0,
+      "raw_strict": 1.0,
+      "raw_lenient": 1.0,
+      "beta_point": 0.9966,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.9935,
+      "wilson95_low": 0.9869,
+      "wilson95_high": 1.0
+    },
+    "doc_measured": {
+      "n": 33,
+      "k_strict": 29,
+      "k_lenient": 32,
+      "sum_soft": 30.5,
+      "raw_strict": 0.8788,
+      "raw_lenient": 0.9697,
+      "beta_point": 0.8571,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.8393,
+      "wilson95_low": 0.7267,
+      "wilson95_high": 0.9518
+    },
+    "vendor_doc": {
+      "n": 31,
+      "k_strict": 23,
+      "k_lenient": 31,
+      "sum_soft": 27.0,
+      "raw_strict": 0.7419,
+      "raw_lenient": 1.0,
+      "beta_point": 0.7273,
+      "beta_prior": "Beta(1,1) uniform",
+      "wilson95_center": 0.7153,
+      "wilson95_low": 0.5675,
+      "wilson95_high": 0.863
+    }
+  },
+  "evidence": {
+    "E1_pointer_join": {
+      "applies_to": "semantic_type=pointer_dr",
+      "statistic": "LEFT JOIN 目标表主键的真实匹配率 match_rate，及 distinct 非空样本量 n",
+      "target_pk_naming": "患者主表 前缀_rowid1(如 papmi_rowid1)；ct_* 字典 前缀_rowid；bt_* 通用 rowid",
+      "bins": {
+        "e1_strong": {
+          "condition": "match>=0.99 且 n>=30",
+          "LR": 6.0
+        },
+        "e1_confirm": {
+          "condition": "match>=0.95 或 (match=1.0 且 n>=8)",
+          "LR": 3.0
+        },
+        "e1_weak": {
+          "condition": "0.80<=match<0.95",
+          "LR": 1.5
+        },
+        "e1_low": {
+          "condition": "match<0.80",
+          "LR": 0.6
+        },
+        "e1_nodata": {
+          "condition": "指针列全空 n=0",
+          "LR": 1.0
+        },
+        "e1_unresolved": {
+          "condition": "无候选/多候选无法唯一确定",
+          "LR": 1.0
+        }
+      },
+      "interpretation": "低匹配多为历史/离职数据缺失(如医生0.66)，不直接判错，仅弱负向；高匹配是参照完整性强正向。"
+    },
+    "E2_cardinality_null": {
+      "applies_to": "全部字段",
+      "statistic": "n_distinct、distinct_ratio、null_rate（真实扫描，全字段可算）",
+      "bins": {
+        "e2_consistent": {
+          "condition": "基数与语义类型一致(码表/标志低基数、指针/日期/名称高基数)",
+          "LR": 1.3
+        },
+        "e2_neutral": {
+          "condition": "无法判定或仅弱相关",
+          "LR": 1.0
+        },
+        "e2_contradict": {
+          "condition": "仅 flag 命名字段且 n_distinct>20（本数据集实测不触发）",
+          "LR": 0.5
+        }
+      },
+      "interpretation": "定位为弱佐证，只确认不硬红，避免误伤标识类高基数字段。"
+    },
+    "E3_dict_coverage": {
+      "applies_to": "非指针字段独立生效；指针字段跳过(与E1同一join统计，防止重复计数)",
+      "statistic": "distinct 值落在候选字典 Code 集合的覆盖率 coverage",
+      "bins": {
+        "e3_strong": {
+          "condition": "coverage>=0.95",
+          "LR": 5.0
+        },
+        "e3_confirm": {
+          "condition": "0.80<=coverage<0.95",
+          "LR": 2.5
+        },
+        "e3_low": {
+          "condition": "coverage<0.80",
+          "LR": 0.7
+        },
+        "e3_neutral": {
+          "condition": "无字典/仅值集合/不适用",
+          "LR": 1.0
+        }
+      },
+      "interpretation": "本数据集非指针多为 values_only_no_dict→中性；dict_matched 23 个均为指针，已由E1承接。"
+    },
+    "E4_value_pattern": {
+      "applies_to": "第一轮非绿字段（黄/红），第二轮连库抽样后",
+      "statistic": "SELECT DISTINCT 列名 ... WHERE 列名 IS NOT NULL LIMIT 7，按值模式判角色",
+      "bins": {
+        "e4_strong": {
+          "condition": "强语义唯一确认（身份证/性别/年龄/出生日期/民族等）",
+          "LR": 5.0
+        },
+        "e4_confirm": {
+          "condition": "常规读值确认（日期/时间/编号/金额/枚举等值模式命中）",
+          "LR": 3.0
+        },
+        "e4_nodata": {
+          "condition": "全空列，无值可读",
+          "LR": 1.0
+        },
+        "e4_uncertain": {
+          "condition": "抽样仍无法确认语义",
+          "LR": 1.0
+        }
+      },
+      "interpretation": "读值确认是强证据，红档经确认可直接升绿；无数据时保持先验，不做补偿。"
+    }
+  },
+  "lr_identifiability_warning": "金标准负样本极少(354中软负权重仅约6.5)，判别式 LR 无法从金标准经验估计，实测软LR方向相反(如strong<1、unresolved>1)不可用；故 LR 采用「实测证据统计量→保守标准化映射」，待外部随机抽样获得真实负样本后再校准。",
+  "two_round_flow": {
+    "round1": "硬编码归类（不连库）：现有注释/官方文档/主键三条规则直接出绿（direct_keep/doc_exact/rowid_pk），其余给 name_rule 或 unknown 先验",
+    "round2": "对黄/红字段连库读值，修正注释后用 E1/E2/E3/E4 一次性更新得最终 p，按 p 分档；绿档不再打开",
+    "note": "第二轮只更新一次，不做「先 E1 再 E2/E3」的多次迭代；红档经读值确认可跨档升绿"
+  },
+  "final_tier_counts": {
+    "yellow": 581,
+    "green": 303,
+    "red": 446
+  },
+  "final_tier_by_source": {
+    "direct_keep": {
+      "green": 290,
+      "yellow": 0,
+      "red": 0
+    },
+    "doc_measured": {
+      "green": 5,
+      "yellow": 52,
+      "red": 0
+    },
+    "vendor_doc": {
+      "green": 1,
+      "yellow": 33,
+      "red": 0
+    },
+    "other_inference": {
+      "green": 0,
+      "yellow": 238,
+      "red": 0
+    },
+    "name_rule": {
+      "green": 7,
+      "yellow": 258,
+      "red": 2
+    },
+    "unknown": {
+      "green": 0,
+      "yellow": 0,
+      "red": 444
+    }
+  },
+  "achieved_targets": {
+    "red_with_gold": 0,
+    "green_gold_total": 296,
+    "green_gold_s1": 295,
+    "green_gold_precision": 0.9966
+  },
+  "selection_bias": "354个有注释字段更规范、命中率偏乐观；红档无金标准不能证明全错，仅表示泛化标签需人工。后续做随机抽样外部验证。",
+  "related_files": {
+    "scored_pipeline_csv": "results/scored_pipeline.csv（全部中间值与修正注释）",
+    "knowledge_base": "knowledge_base/命名规范.md、指针映射.md、字典/"
+  }
+}

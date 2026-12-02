@@ -1,0 +1,1426 @@
+{
+ "ods_his_pa_person.PAPER_Soundex1": {
+  "row": 884,
+  "table": "ods_his_pa_person",
+  "column": "PAPER_Soundex1",
+  "type": "string",
+  "conf": 54,
+  "null_rate": 0.9197400088584831,
+  "samples": [
+   "练思奇00",
+   "张霞00",
+   "李雪00",
+   "吕云明00",
+   "唐登美00",
+   "毛治英00",
+   "张维阳00",
+   "谭先奎00",
+   "陈娜00",
+   "彭福林00",
+   "殷乃千00",
+   "简德治00",
+   "黄琼00",
+   "张秀英00",
+   "俞世平00"
+  ],
+  "error": null
+ },
+ "ods_ris_icnris_hisorder.CSFZT": {
+  "row": 885,
+  "table": "ods_ris_icnris_hisorder",
+  "column": "CSFZT",
+  "type": "varchar(1500)",
+  "conf": 54,
+  "null_rate": 0,
+  "samples": [
+   "已收费",
+   "未收费"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Priority_DR": {
+  "row": 886,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Priority_DR",
+  "type": "int(11)",
+  "conf": 54,
+  "null_rate": 0.9589788693483996,
+  "samples": [
+   "1",
+   "19",
+   "3",
+   "2"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_profileflg": {
+  "row": 887,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_profileflg",
+  "type": "varchar(9)",
+  "conf": 52,
+  "null_rate": 3.752486021989568e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_effdatetime": {
+  "row": 888,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_effdatetime",
+  "type": "varchar(765)",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "65952,37064Z",
+   "65455Z61000",
+   "65456Z50556",
+   "65396Z61002",
+   "65163Z41965",
+   "66026Z69742",
+   "65461Z65654",
+   "65462Z36812",
+   "65467Z31710",
+   "65467Z55002",
+   "66064Z34695",
+   "65918Z58704",
+   "65467Z38594",
+   "65163Z41977",
+   "65163Z41979"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_effdate": {
+  "row": 889,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_effdate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.1229314420803782,
+  "samples": [
+   "2021-07-27",
+   "2020-03-13",
+   "2020-03-11",
+   "2021-01-25",
+   "2020-04-02",
+   "2021-03-31",
+   "2020-05-01",
+   "2020-05-08",
+   "2020-07-02",
+   "2021-03-30",
+   "2021-04-22",
+   "2020-07-11",
+   "2020-03-01",
+   "2019-10-01",
+   "2021-05-28"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_efftime": {
+  "row": 890,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_efftime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0.006942099140680701,
+  "samples": [
+   "1970-01-01 09:55:32",
+   "1970-01-01 11:39:17",
+   "1970-01-01 08:37:37",
+   "1970-01-01 10:57:39",
+   "1970-01-01 10:44:19",
+   "1970-01-01 15:05:11",
+   "1970-01-01 13:50:08",
+   "1970-01-01 09:05:17",
+   "1970-01-01 09:06:22",
+   "1970-01-01 16:18:36",
+   "1970-01-01 09:31:22",
+   "1970-01-01 09:20:48",
+   "1970-01-01 10:41:58",
+   "1970-01-01 17:29:37",
+   "1970-01-01 09:32:54"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_chgdispflg": {
+  "row": 891,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_chgdispflg",
+  "type": "varchar(21)",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "I"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_chgpostflg": {
+  "row": 892,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_chgpostflg",
+  "type": "varchar(48)",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "O",
+   "Upon Order Entry"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_submasflg": {
+  "row": 893,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_submasflg",
+  "type": "varchar(9)",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_effdateto": {
+  "row": 894,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_effdateto",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.6573229764719126,
+  "samples": [
+   "2026-07-17",
+   "2020-03-17",
+   "2020-03-30",
+   "2026-10-14",
+   "2026-06-17",
+   "2023-04-24",
+   "2020-12-16",
+   "2021-10-18",
+   "2026-06-14",
+   "2024-05-09",
+   "2023-06-16",
+   "2024-11-29",
+   "2026-05-27",
+   "2026-11-02",
+   "2019-06-11"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_updatedate": {
+  "row": 896,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_updatedate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "2021-02-14",
+   "2024-09-02",
+   "2025-09-10",
+   "2023-10-17",
+   "2026-09-11",
+   "2025-06-13",
+   "2023-12-12",
+   "2026-08-13",
+   "2024-01-03",
+   "2020-07-01",
+   "2024-06-06",
+   "2020-07-27",
+   "2025-08-18",
+   "2024-10-14",
+   "2026-08-31"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_updatetime": {
+  "row": 897,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_updatetime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "1970-01-01 12:13:43",
+   "1970-01-01 12:56:20",
+   "1970-01-01 18:26:23",
+   "1970-01-01 09:12:47",
+   "1970-01-01 08:04:38",
+   "1970-01-01 09:14:43",
+   "1970-01-01 15:02:55",
+   "1970-01-01 09:22:39",
+   "1970-01-01 15:19:30",
+   "1970-01-01 15:17:16",
+   "1970-01-01 16:42:31",
+   "1970-01-01 09:33:29",
+   "1970-01-01 17:10:53",
+   "1970-01-01 15:07:01",
+   "1970-01-01 17:14:38"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_genericdesc": {
+  "row": 898,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_genericdesc",
+  "type": "varchar(765)",
+  "conf": 52,
+  "null_rate": 0.7961649592855267,
+  "samples": [
+   "注射用甘草酸二铵",
+   "茵栀黄颗粒",
+   "氨酚麻美干混悬剂",
+   "氧化锌洗剂",
+   "煅紫石英",
+   "麝香正骨酊",
+   "鱼胆草",
+   "马勃",
+   "凌霄花",
+   "甲紫溶液",
+   "注射用头孢噻肟钠",
+   "防己",
+   "冠心舒通胶囊",
+   "牛膝",
+   "利伐沙班片"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_BilledDate": {
+  "row": 899,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_BilledDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "2024-01-19",
+   "2025-07-25",
+   "2025-10-14",
+   "2025-12-03",
+   "2025-12-09",
+   "2024-03-06",
+   "2024-01-03",
+   "2024-05-05",
+   "2024-01-30",
+   "2024-02-06",
+   "2024-02-20",
+   "2024-02-24",
+   "2024-02-26",
+   "2024-02-29",
+   "2024-03-02"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_BilledTime": {
+  "row": 900,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_BilledTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "1970-01-01 18:21:00",
+   "1970-01-01 16:15:00",
+   "1970-01-01 10:58:13",
+   "1970-01-01 11:26:42",
+   "1970-01-01 03:48:42",
+   "1970-01-01 11:35:00",
+   "1970-01-01 08:28:09",
+   "1970-01-01 16:00:22",
+   "1970-01-01 16:00:43",
+   "1970-01-01 16:41:40",
+   "1970-01-01 16:54:39",
+   "1970-01-01 09:36:37",
+   "1970-01-01 09:07:59",
+   "1970-01-01 15:30:22",
+   "1970-01-01 14:41:05"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_InsertDate": {
+  "row": 903,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_InsertDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "2024-02-06",
+   "2025-09-14",
+   "2025-11-04",
+   "2025-11-25",
+   "2025-12-03",
+   "2026-01-18",
+   "2024-01-07",
+   "2024-02-05",
+   "2024-02-09",
+   "2024-02-22",
+   "2024-02-24",
+   "2024-03-07",
+   "2024-04-01",
+   "2023-07-27",
+   "2023-08-22"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_InsertTime": {
+  "row": 904,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_InsertTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "1970-01-01 00:05:01",
+   "1970-01-01 16:08:11",
+   "1970-01-01 14:51:48",
+   "1970-01-01 14:54:29",
+   "1970-01-01 16:01:51",
+   "1970-01-01 16:39:33",
+   "1970-01-01 16:40:48",
+   "1970-01-01 16:42:03",
+   "1970-01-01 16:56:15",
+   "1970-01-01 15:01:15",
+   "1970-01-01 09:29:58",
+   "1970-01-01 09:39:25",
+   "1970-01-01 06:08:02",
+   "1970-01-01 22:37:48",
+   "1970-01-01 16:37:38"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_ResultFlag": {
+  "row": 906,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_ResultFlag",
+  "type": "string",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "A",
+   "SC"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_TimeOrd": {
+  "row": 907,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_TimeOrd",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0,
+  "samples": [
+   "1970-01-01 11:13:56",
+   "1970-01-01 17:33:42",
+   "1970-01-01 14:40:38",
+   "1970-01-01 11:08:46",
+   "1970-01-01 09:37:01",
+   "1970-01-01 14:40:24",
+   "1970-01-01 08:17:19",
+   "1970-01-01 16:34:56",
+   "1970-01-01 08:14:48",
+   "1970-01-01 16:48:17",
+   "1970-01-01 16:51:32",
+   "1970-01-01 16:52:57",
+   "1970-01-01 17:07:00",
+   "1970-01-01 10:14:21",
+   "1970-01-01 11:13:37"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_UpdateDate": {
+  "row": 908,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_UpdateDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.08375553538763604,
+  "samples": [
+   "2024-04-11",
+   "2024-08-28",
+   "2024-05-28",
+   "2024-02-08",
+   "2024-01-30",
+   "2024-02-12",
+   "2024-02-26",
+   "2024-03-01",
+   "2024-03-03",
+   "2024-03-05",
+   "2024-03-10",
+   "2024-03-19",
+   "2024-03-20",
+   "2024-03-22",
+   "2024-03-31"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_UpdateTime": {
+  "row": 909,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_UpdateTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0.08375553538763604,
+  "samples": [
+   "1970-01-01 08:55:21",
+   "1970-01-01 16:22:02",
+   "1970-01-01 09:36:58",
+   "1970-01-01 09:39:04",
+   "1970-01-01 14:10:28",
+   "1970-01-01 14:39:32",
+   "1970-01-01 16:00:26",
+   "1970-01-01 16:03:08",
+   "1970-01-01 16:34:43",
+   "1970-01-01 16:36:00",
+   "1970-01-01 16:39:40",
+   "1970-01-01 16:45:44",
+   "1970-01-01 16:03:31",
+   "1970-01-01 18:42:17",
+   "1970-01-01 14:58:40"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_UserUpdate": {
+  "row": 910,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_UserUpdate",
+  "type": "int(11)",
+  "conf": 52,
+  "null_rate": 0.03069112007288702,
+  "samples": [
+   "11998",
+   "13088",
+   "13082",
+   "12227",
+   "12593",
+   "12601",
+   "13111",
+   "12959",
+   "13379",
+   "12952",
+   "13546",
+   "12142",
+   "13319",
+   "12411",
+   "13397"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_PreAdmitDate": {
+  "row": 911,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_PreAdmitDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.0003445760910404189,
+  "samples": [
+   "2020-03-23",
+   "2020-04-03",
+   "2020-04-24",
+   "2020-04-27",
+   "2020-05-11",
+   "2020-05-13",
+   "2020-06-10",
+   "2020-06-16",
+   "2020-06-24",
+   "2020-07-02",
+   "2020-07-05",
+   "2020-07-12",
+   "2020-07-18",
+   "2020-07-19",
+   "2020-07-20"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_PreAdmitTime": {
+  "row": 912,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_PreAdmitTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0.0003445760910404189,
+  "samples": [
+   "1970-01-01 07:42:38",
+   "1970-01-01 08:30:14",
+   "1970-01-01 14:42:25",
+   "1970-01-01 09:56:26",
+   "1970-01-01 15:12:18",
+   "1970-01-01 09:41:39",
+   "1970-01-01 09:06:40",
+   "1970-01-01 11:23:00",
+   "1970-01-01 08:30:00",
+   "1970-01-01 16:29:38",
+   "1970-01-01 12:16:37",
+   "1970-01-01 07:55:15",
+   "1970-01-01 08:38:12",
+   "1970-01-01 09:44:47",
+   "1970-01-01 09:14:56"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_BillFlag": {
+  "row": 913,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_BillFlag",
+  "type": "varchar(18)",
+  "conf": 52,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_EstimDischargeDate": {
+  "row": 914,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_EstimDischargeDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.9701115401848053,
+  "samples": [
+   "2020-04-15",
+   "2020-05-07",
+   "2020-05-16",
+   "2020-07-11",
+   "2020-07-15",
+   "2020-07-24",
+   "2020-07-22",
+   "2020-09-29",
+   "2020-08-14",
+   "2020-08-19",
+   "2020-09-02",
+   "2020-09-09",
+   "2020-09-11",
+   "2020-09-21",
+   "2020-09-12"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_EstimDischargeTime": {
+  "row": 915,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_EstimDischargeTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0.9701115401848053,
+  "samples": [
+   "1970-01-01 08:19:31",
+   "1970-01-01 15:09:58",
+   "1970-01-01 08:52:02",
+   "1970-01-01 08:41:26",
+   "1970-01-01 09:18:04",
+   "1970-01-01 09:00:17",
+   "1970-01-01 11:00:00",
+   "1970-01-01 08:48:54",
+   "1970-01-01 10:59:13",
+   "1970-01-01 09:30:07",
+   "1970-01-01 06:19:21",
+   "1970-01-01 07:36:39",
+   "1970-01-01 09:10:33",
+   "1970-01-01 09:26:08",
+   "1970-01-01 10:44:06"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_UpdateDate": {
+  "row": 917,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_UpdateDate",
+  "type": "date",
+  "conf": 52,
+  "null_rate": 0.9285903723631892,
+  "samples": [
+   "2020-03-19",
+   "2020-03-23",
+   "2020-04-03",
+   "2020-04-24",
+   "2020-04-27",
+   "2020-05-13",
+   "2020-06-16",
+   "2020-06-24",
+   "2020-07-02",
+   "2020-07-18",
+   "2020-07-20",
+   "2020-07-12",
+   "2020-07-19",
+   "2020-07-25",
+   "2020-08-10"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_UpdateTime": {
+  "row": 918,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_UpdateTime",
+  "type": "datetime",
+  "conf": 52,
+  "null_rate": 0.9303300797849363,
+  "samples": [
+   "1970-01-01 14:49:17",
+   "1970-01-01 10:50:13",
+   "1970-01-01 09:17:16",
+   "1970-01-01 17:01:30",
+   "1970-01-01 18:03:44",
+   "1970-01-01 16:35:00",
+   "1970-01-01 21:29:36",
+   "1970-01-01 12:05:56",
+   "1970-01-01 07:29:29",
+   "1970-01-01 18:27:02",
+   "1970-01-01 09:13:59",
+   "1970-01-01 18:12:10",
+   "1970-01-01 12:21:43",
+   "1970-01-01 10:47:04",
+   "1970-01-01 10:06:28"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_SocialWorkerName": {
+  "row": 920,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_SocialWorkerName",
+  "type": "string",
+  "conf": 52,
+  "null_rate": 0.9609767576896726,
+  "samples": [
+   "12110",
+   "12160",
+   "12060",
+   "12005",
+   "12646",
+   "12355",
+   "12494",
+   "13152",
+   "13338",
+   "13409",
+   "13469",
+   "12363",
+   "13399",
+   "13638",
+   "13708"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_abbrev": {
+  "row": 922,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_abbrev",
+  "type": "varchar(240)",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "依维莫司洗脱冠状动脉支架系统(PromusElemntPlus)",
+   "拔气管切开导管",
+   "重组牛碱性成纤维细胞生长因子眼用凝胶[2",
+   "丙泊酚乳状注射液[20ml:0.2g]",
+   "导引导管(Guide Catheter)",
+   "密闭式防针刺伤型静脉留置针(欣玛带Q-Syte接头 383727)",
+   "导丝（Thruway Guide Wire）",
+   "支架系统",
+   "密闭式静脉留置针(競玛 383019)",
+   "无痛电子胃镜检查",
+   "球囊扩张导管（商品名：Hiryu）",
+   "导丝（商品名:Runthrough NS)",
+   "血管内造影导管",
+   "C-反应蛋白测定(CRP)",
+   "*腺病毒抗体测定(荧光探针法)"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_chgunitfact": {
+  "row": 924,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_chgunitfact",
+  "type": "decimal(18, 4)",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "1.0000"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_glposttoorderdept": {
+  "row": 930,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_glposttoorderdept",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "Y"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_servmaterial": {
+  "row": 958,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_servmaterial",
+  "type": "varchar(24)",
+  "conf": 45,
+  "null_rate": 0.9272768208938422,
+  "samples": [
+   "S"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_orderonitsown": {
+  "row": 962,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_orderonitsown",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.0004127734624188525,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_updateuser": {
+  "row": 965,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_updateuser",
+  "type": "int(11)",
+  "conf": 45,
+  "null_rate": 0.4312356936470412,
+  "samples": [
+   "11954",
+   "12693",
+   "14042",
+   "12356",
+   "12393",
+   "12027",
+   "13493",
+   "6",
+   "1",
+   "13041",
+   "11936",
+   "11997",
+   "12183",
+   "13416",
+   "11931"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_alloworderwostockcheck": {
+  "row": 970,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_alloworderwostockcheck",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.09141055949566587,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_useodbcforword": {
+  "row": 979,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_useodbcforword",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.3790386130811663,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_displaycumulative": {
+  "row": 990,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_displaycumulative",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.3790386130811663,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_chgorderperhour": {
+  "row": 992,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_chgorderperhour",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.3790386130811663,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_deceasedpatientsonly": {
+  "row": 995,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_deceasedpatientsonly",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.3790386130811663,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_text1": {
+  "row": 998,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_text1",
+  "type": "varchar(150)",
+  "conf": 45,
+  "null_rate": 0.671582423355473,
+  "samples": [
+   "Y",
+   "输送导管系统",
+   "传承健康卡项目",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_restrictem": {
+  "row": 1015,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_restrictem",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.2424105970205261,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_restrictip": {
+  "row": 1016,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_restrictip",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.2424105970205261,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_restrictop": {
+  "row": 1017,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_restrictop",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.2424105970205261,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_restricthp": {
+  "row": 1018,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_restricthp",
+  "type": "varchar(9)",
+  "conf": 45,
+  "null_rate": 0.2424105970205261,
+  "samples": [
+   "N",
+   "Y"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_oemessage": {
+  "row": 1024,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_oemessage",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.8470861946039251,
+  "samples": [
+   "限AST或ALT大于120U/L的患者。",
+   "◇",
+   "国械注准20153021212",
+   "国械注进 20173771484",
+   "国械注进20183662011",
+   "鲁械注准20162100554",
+   "国械注进20153130014",
+   "苏械注准20142660679",
+   "国械注进20163460739",
+   "限烟酸缺乏症患者。",
+   "国械备20190929号",
+   "国械注准20173771535",
+   "国械注进20173460188",
+   "限：1.既往对糖皮质激素、免疫球蛋白等治疗反应不佳的成人和6岁及以上儿童慢性免疫性(特发性)血小板减少症(ITP)患者；2.既往对免疫抑制治疗缓解不充分的重型再生障碍性贫血(SAA)患者。",
+   "限：1.接受了紫杉烷类联合曲妥珠单抗为基础的新辅助治疗后仍残存侵袭性病灶的HER2阳性早期乳腺癌患者的辅助治疗；2.限接受了紫杉烷类和曲妥珠单抗治疗的HER2阳性、不可切除局部晚期或转移性乳腺癌患者。"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_subscript": {
+  "row": 1026,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_subscript",
+  "type": "bigint(20)",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "10034",
+   "1008",
+   "10093",
+   "10105",
+   "10198",
+   "10304",
+   "1034",
+   "10408",
+   "10660",
+   "10665",
+   "10810",
+   "10922",
+   "10957",
+   "11001",
+   "11099"
+  ],
+  "error": null
+ },
+ "ods_his_arc_itmmast.arcim_version": {
+  "row": 1027,
+  "table": "ods_his_arc_itmmast",
+  "column": "arcim_version",
+  "type": "decimal(18, 4)",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "1.0000"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_AccessionNumber": {
+  "row": 1028,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_AccessionNumber",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.9813326335379161,
+  "samples": [
+   "2449210/79",
+   "2456332/26",
+   "2457758/105",
+   "2462922/90",
+   "2463164/120",
+   "2463351/86",
+   "2463402/303",
+   "2463446/127",
+   "2463540/29",
+   "2463567/141",
+   "2463677/58",
+   "2463726/110",
+   "2463726/130",
+   "2463800/39",
+   "2463973/64"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_DemandNumber": {
+  "row": 1065,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_DemandNumber",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.6514712036245753,
+  "samples": [
+   "2024011111191",
+   "2024020117501",
+   "2026012210200",
+   "2024012911261",
+   "2024012921234",
+   "2024020117407",
+   "2024020415245",
+   "2024020518107",
+   "2024020614496",
+   "2024020708288",
+   "2024020716242",
+   "2024020919542",
+   "2024021008173",
+   "2024021110098",
+   "2024021209129"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_LabTestSetRow": {
+  "row": 1102,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_LabTestSetRow",
+  "type": "varchar(594)",
+  "conf": 45,
+  "null_rate": 0.8513469884666182,
+  "samples": [
+   "4214060",
+   "4110098",
+   "4030556",
+   "4038482",
+   "4041414",
+   "4048465",
+   "4078181",
+   "4171110",
+   "4179193",
+   "3948378",
+   "3982011",
+   "4986539",
+   "3975460",
+   "3975440",
+   "3999454"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_NotifyClinician": {
+  "row": 1116,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_NotifyClinician",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 0.5369700771246354,
+  "samples": [
+   "N",
+   "Y"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_PortEquipReq": {
+  "row": 1124,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_PortEquipReq",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 0.03069098764734549,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_PrescSeqNo": {
+  "row": 1135,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_PrescSeqNo",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.6161891548778506,
+  "samples": [
+   "2/2",
+   "5/7",
+   "1/3",
+   "5/13",
+   "2/17",
+   "1/11",
+   "5/11",
+   "3/8",
+   "3/5",
+   "3/13",
+   "1/5",
+   "1/4",
+   "5/19",
+   "7/12",
+   "5/14"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_PRN": {
+  "row": 1137,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_PRN",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0,
+  "samples": [
+   "0000547436",
+   "0000210468",
+   "0000626322",
+   "0000626306",
+   "0000330695",
+   "0000063994",
+   "0000063920",
+   "0000064075",
+   "0000030386",
+   "0000641108",
+   "0000082363",
+   "0000470900",
+   "0000367533",
+   "0000117166",
+   "0000117091"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_SpeedFlowRate": {
+  "row": 1171,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_SpeedFlowRate",
+  "type": "decimal(18, 4)",
+  "conf": 45,
+  "null_rate": 0.9853813237610266,
+  "samples": [
+   "20.0000",
+   "4.2000",
+   "35.0000",
+   "16.0000",
+   "48.0000",
+   "3.6000",
+   "34.0000",
+   "28.0000",
+   "5.8000",
+   "5.7000",
+   "36.0000",
+   "15.5000",
+   "1.2000",
+   "0.6000",
+   "400.0000"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_UserAuthorise": {
+  "row": 1190,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_UserAuthorise",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.9121524712371724,
+  "samples": [
+   "12921,66843,38151,SHTG",
+   "12671,66841,40329,SHTG",
+   "12671,66841,37323,SHTG",
+   "12623,66843,36604,SHTG",
+   "12798,66842,30901,SHTG",
+   "12663,66840,45217,SHTG",
+   "12663,66840,48694,SHTG",
+   "12671,66840,34458,SHTG",
+   "12663,66840,56327,SHTG",
+   "12679,66840,2484,SHTG",
+   "12919,66844,50271,SHTG",
+   "12919,66840,67618,SHTG",
+   "12866,66840,38780,SHTG",
+   "12671,66840,40165,SHTG",
+   "12369,66840,41651,SHTG"
+  ],
+  "error": null
+ },
+ "ods_his_oe_orditem.OEORI_WhoGoWhere": {
+  "row": 1195,
+  "table": "ods_his_oe_orditem",
+  "column": "OEORI_WhoGoWhere",
+  "type": "varchar(102)",
+  "conf": 45,
+  "null_rate": 0.08375553538763604,
+  "samples": [
+   "P"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_PreAdmitted": {
+  "row": 1197,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_PreAdmitted",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Confidential": {
+  "row": 1199,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Confidential",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_ShowInFutureEpisode": {
+  "row": 1201,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_ShowInFutureEpisode",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "Y"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_InPatNo": {
+  "row": 1202,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_InPatNo",
+  "type": "string",
+  "conf": 45,
+  "null_rate": 0.9695328934546616,
+  "samples": [
+   "18",
+   "17",
+   "21",
+   "27",
+   "31",
+   "29",
+   "38",
+   "39",
+   "47",
+   "52",
+   "41",
+   "87",
+   "89",
+   "99",
+   "107"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Isolate": {
+  "row": 1205,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Isolate",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_FirstOrReadmis": {
+  "row": 1222,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_FirstOrReadmis",
+  "type": "varchar(90)",
+  "conf": 45,
+  "null_rate": 0.03506212415588904,
+  "samples": [
+   "R",
+   "F"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_EmergencyStatus": {
+  "row": 1227,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_EmergencyStatus",
+  "type": "varchar(42)",
+  "conf": 45,
+  "null_rate": 0.9581282285172379,
+  "samples": [
+   "Q"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_SpecialDocument": {
+  "row": 1233,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_SpecialDocument",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_ReadOnly": {
+  "row": 1235,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_ReadOnly",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 0.9609767576896726,
+  "samples": [
+   "Y"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Verified": {
+  "row": 1237,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Verified",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Completed": {
+  "row": 1238,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Completed",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_RequestMR": {
+  "row": 1247,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_RequestMR",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_FrequentAdmissions": {
+  "row": 1275,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_FrequentAdmissions",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_EstDischConfirmed": {
+  "row": 1278,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_EstDischConfirmed",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "Y",
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_Related": {
+  "row": 1280,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_Related",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ },
+ "ods_slow_pa_adm.PAADM_ViewablebyEpCareProv": {
+  "row": 1305,
+  "table": "ods_slow_pa_adm",
+  "column": "PAADM_ViewablebyEpCareProv",
+  "type": "varchar(18)",
+  "conf": 45,
+  "null_rate": 4.520677579247478e-05,
+  "samples": [
+   "N"
+  ],
+  "error": null
+ }
+}

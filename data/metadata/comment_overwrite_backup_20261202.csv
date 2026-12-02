@@ -1,0 +1,2667 @@
+﻿分类,表名,列名,原注释_库内执行前,新注释_SQL,原挂起清单
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_admdr,PBI_AdmDr,就诊ID,N
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_code,PBI_Code,指标代码,N
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_desc,PBI_Desc,指标名称,N
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_datavalue,PBI_DataValue,指标数据值,N
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_dateflag,PBI_DateFlag,日期标志（全YGYYDate）,N
+互联网医院,ods_his_dhcwlpatbaseinfor,pbi_standardvalue,PBI_StandardValue,指标标准值 (ALL NULL),N
+价表收费与项目目录,ods_his_arc_alias,alias_arcim_dr,医嘱项,医嘱项指针,N
+价表收费与项目目录,ods_his_arc_alias,alias_arcos_dr,医嘱套,医嘱套指针,N
+价表收费与项目目录,ods_his_arc_alias,alias_ordersubcat_dr,子类,子类指针,N
+价表收费与项目目录,ods_his_arc_alias,alias_dateto,止日期,止日期 (ALL NULL),N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_childsub,Childsub,Childsub (ALL NULL),N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_dateto,Date To,Date To（全2020-01-09） (Almost NULL),N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_instype_dr,Des Ref InsType,Des Ref InsType (ALL NULL)指针,N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_auxinstype_dr,Des Ref AuxInsType,Des Ref AuxInsType (ALL NULL)指针,N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_billsub_dr,Des Ref Bill Sub,Des Ref Bill Sub (ALL NULL)指针,N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_hl7sendingapp,HL7SendingApp,HL7SendingApp (ALL NULL),N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_hl7sendingfacility,HL7SendingFacility,HL7SendingFacility (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_inceptflag,JK_inceptflag,JK_inceptflag (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_inceptdate,JK_inceptdate,JK_inceptdate (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_incepttime,JK_incepttime,JK_incepttime (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_inceptuser,JK_inceptuser,JK_inceptuser (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_flag,JK_Flag,JK_Flag（全Single）,N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_abortdepno,Abort Deposit NO Segment,Abort Deposit NO Segment (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_normalinvno,Normal Invoice NO Segment,Normal Invoice NO Segment (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_strikeinvno,Strike Invoice NO Segment,Strike Invoice NO Segment (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_abortinvno,Abort Invoice NO Segment,Abort Invoice NO Segment (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_ipreceive_dr,JK_IPReceive_DR,JK_IPReceive_DR指针,N
+价表收费与项目目录,ods_his_dhc_patbilldetails,pbd_tari_dr,收费项目,收费项目指针,N
+价表收费与项目目录,ods_his_dhc_patbilldetails,pbd_discperc,折扣率,折扣率 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_patbilldetails,pbd_payorshare,记账数,记账数（全0.0000）,N
+价表收费与项目目录,ods_his_dhc_patbilldetails,pbd_execdept_dr,计费归属科室,计费归属科室 (ALL NULL)指针,N
+价表收费与项目目录,ods_his_dhc_patbillorder,pbo_payorshare,病人记账部分,病人记账部分（全0）,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_adm_dr,病人本次住院的就诊RowId,病人本次住院的就诊RowId指针,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_patinstype_dr,计费时病人的保险分类.,计费时病人的保险分类.指针,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_patadmtype_dr,病人类型,病人类型 (Almost NULL)指针（全6）,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_payorshare,本次费用记账额,本次费用记账额（全0）,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_originalbill_dr,原单号（在结账后发生红冲时）,原单号（在结账后发生红冲时）指针,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_adm_dr,指向pa_adm,指向pa_adm指针,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_rcpt_dr,指向ar_receipts,指向ar_receipts指针,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_bank,银行,银行 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_cardno,信用卡号,信用卡号 (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_company,支付单位,支付单位 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_deposit_dr,押金类型，指向arc_deptype为空时代表非押金,押金类型，指向arc_deptype为空时代表非押金指针（全1）,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_deliverdate,转交日期,转交日期 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_delivertime,转交时间,转交时间（全1970-01-01 00:00:01）,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_receivedate,接收日期,接收日期 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_receivetime,接收时间,接收时间 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_receiveuser,接收人,接收人 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_confirmuser,核销人,核销人 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_confirmdate,核销日期,核销日期 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_confirmtime,核销时间,核销时间 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_confirmflag,核销标志,核销标志 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_deliverflag,转交标志,转交标志 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_title,标题,标题 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_jk_dr,Dhc_userjk,Dhc_userjk指针,N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_comment1,备用1,备用1 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_sfprintdetail,prt_comment2,备用2,备用2 (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_EndDate,价格有效日期,价格有效日期 (Almost NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_LimitedPrice,病人最高记账限价,病人最高记账限价 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_PayorRate,病人记账比例,病人记账比例 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_DiscRate,病人折扣比例,病人折扣比例 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_PatInsType,病人保险类型  PAC_AdmReason,病人保险类型  PAC_AdmReason（全1）,N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_AlterPrice1,辅助价格,辅助价格 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_AlterPrice2,辅助价格,辅助价格 (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_RowId,医嘱费用关联表,主键,N
+价表收费与项目目录,ods_his_dhc_taritemprice,TP_RowId,价格表RowId,主键,N
+价表收费与项目目录,ods_his_dhc_jfuserjk,jk_hospital_dr,JK_Hospital_DR,医院指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+价表收费与项目目录,ods_his_arc_itemexternalcodes,ext_ctloc_dr,Des Ref CTLOC_DR,地点指针→ods_his_ct_loc.ctloc_rowid,N
+价表收费与项目目录,ods_his_arc_alias,alias_generic_dr,通用名,通用名 (ALL NULL)指针,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_ARCIM_DR,医嘱指针   ARC_ItmMast,医嘱项目指针,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_Tariff_DR,费用项目指针  DHC_TarItem,费用项目指针,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_StartDate,关联有效日期,关联生效开始日期,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_EndDate,关联有效日期,关联生效结束日期,N
+价表收费与项目目录,ods_his_dhc_taracctcate,tarac_code,代码,会计分类代码,N
+价表收费与项目目录,ods_his_dhc_taracctcate,tarac_desc,描述,会计分类描述,N
+价表收费与项目目录,ods_his_dhc_taracctcate,tarac_tartac_dr,指向大类,会计大类指针,N
+价表收费与项目目录,ods_his_dhc_tarcate,TARC_Code,代码,收费大类代码,N
+价表收费与项目目录,ods_his_dhc_tarcate,TARC_Desc,描述,收费大类描述,N
+价表收费与项目目录,ods_his_dhc_taric,tartic_code,代码,住院大类代码,N
+价表收费与项目目录,ods_his_dhc_taric,tartic_desc,描述,住院大类描述,N
+价表收费与项目目录,ods_his_dhc_tarinpatcate,taric_code,Inpatient Tariff Category Code,住院分类代码,N
+价表收费与项目目录,ods_his_dhc_tarinpatcate,taric_desc,Inpatient Tariff Category Desc,住院分类描述,N
+价表收费与项目目录,ods_his_dhc_tarinpatcate,taric_tartic_dr,TARIC_TARTIC_DR,住院大类指针,N
+价表收费与项目目录,ods_his_dhc_taritemalias,TIA_TARI_DR,收费项目,收费项目指针,N
+价表收费与项目目录,ods_his_dhc_tarmrcate,tarmc_code,Tariff MR Category Code,病案分类代码,N
+价表收费与项目目录,ods_his_dhc_tarmrcate,tarmc_desc,Tariff MR Category Desc,病案分类描述,N
+价表收费与项目目录,ods_his_dhc_tarmrcate,tarmc_tartmc_dr,DHC_TarMC,病案大类指针,N
+价表收费与项目目录,ods_his_dhc_taroc,tartoc_code,TARTOC_Code,门诊大类代码,N
+价表收费与项目目录,ods_his_dhc_taroc,tartoc_desc,TARTOC_Desc,门诊大类描述,N
+价表收费与项目目录,ods_his_dhc_taroutpatcate,taroc_code,Outpatient Tariff Category Code,门诊分类代码,N
+价表收费与项目目录,ods_his_dhc_taroutpatcate,taroc_desc,Outpatient Tariff Category Desc,门诊分类描述,N
+价表收费与项目目录,ods_his_dhc_taroutpatcate,taroc_tartoc_dr,DHC_TarOC ReferencE,门诊大类指针,N
+价表收费与项目目录,ods_his_dhc_tarsubcate,TARSC_Code,代码,收费子类代码,N
+价表收费与项目目录,ods_his_dhc_tarsubcate,TARSC_Desc,描述,收费子类描述,N
+价表收费与项目目录,ods_his_dhc_tarsubcate,TARSC_TARC_DR,指向大类,收费大类指针,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_Inst_DR,医嘱用法指针  PHC_Instruc,医嘱用法 (ALL NULL)指针,N
+价表收费与项目目录,ods_his_dhc_orderlinktar,OLT_Priority_DR,医嘱优先级指针  OEC_Priority,医嘱优先级 (ALL NULL)指针,N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_disctype,"折扣类型(内部类型: 病人折扣,项目折扣)",折扣类型（内部类型：病人折扣，项目折扣） (ALL NULL),N
+价表收费与项目目录,ods_his_dhc_patientbill,pb_billtype,"本次计费类型(门诊,住院,体检,急诊)",本次计费类型（门诊，住院，体检，急诊） (ALL NULL),N
+价表收费与项目目录,ods_his_tarmrcate,tarmc_code,Tariff MR Category Code,病案分类代码 (ALL NULL),N
+价表收费与项目目录,ods_his_tarmrcate,tarmc_desc,Tariff MR Category Desc,病案分类描述 (ALL NULL),N
+价表收费与项目目录,ods_his_tarmrcate,tarmc_tartmc_dr,DHC_TarMC,病案大类 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_ieprice,P_RowID,医嘱项,主键,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_RowID,医嘱项,主键,N
+体检(PE),ods_his_dhc_pe_advancepayment,AP_Hospital_DR,院区,医院指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_paymode_dr,支付方式,支付方式指针→ods_his_ct_paymode.CTPM_RowId,N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_hospital_dr,院区,医院指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+体检(PE),ods_his_dhc_pe_gadm,GADM_RowId,团体ADM,主键,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_RowId,团体ADM,主键,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_Hospital_DR,院区,医院指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+体检(PE),ods_his_dhc_pe_express,E_Sex,性别,适用性别,N
+体检(PE),ods_his_dhc_pe_express,E_AgeRange,年龄范围,适用年龄区间,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Sex,性别,适用性别,N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_AgeMin,年龄下限,年龄下限（全0） (Almost NULL),N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_AgeMax,年龄上限,年龄上限（全100） (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_DOB,生日,出生日期,N
+体检(PE),ods_his_dhc_pe_admrecordmanager,arm_date,日期,操作日期,N
+体检(PE),ods_his_dhc_pe_admrecordmanager,arm_time,时间,操作时间,N
+体检(PE),ods_his_dhc_pe_admrecordmanager,arm_user,操作员,操作人ID,N
+体检(PE),ods_his_dhc_pe_advancepayment,AP_RegNo,登记号,登记号（姓名）,N
+体检(PE),ods_his_dhc_pe_advancepayment,AP_UpdateUser_DR,建卡人,建卡人指针,N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_updateuser_dr,操作员,操作员指针,N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_report_dr,日结ID,日结 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_rpdate,日结日期,日结日期 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_rptime,日结时间,日结时间 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_apamountchange,apac_rpuser,日结人,日结人 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_apstatuschange,apsc_status,类型,档案状态,N
+体检(PE),ods_his_dhc_pe_apstatuschange,apsc_updatedate,修改日期,更新日期,N
+体检(PE),ods_his_dhc_pe_apstatuschange,apsc_updatetime,修改时间,更新时间,N
+体检(PE),ods_his_dhc_pe_apstatuschange,apsc_updateuser_dr,操作员,更新人指针,N
+体检(PE),ods_his_dhc_pe_apstatuschange,apsc_remark,备注,备注（全新建卡）,N
+体检(PE),ods_his_dhc_pe_conclusion,C_Code,代码,结论编码,N
+体检(PE),ods_his_dhc_pe_conclusion,C_Desc,描述,结论名称,N
+体检(PE),ods_his_dhc_pe_conclusion,C_Active,激活,是否启用,N
+体检(PE),ods_his_dhc_pe_conclusion,C_ExpInfo,扩展信息,异常信息,N
+体检(PE),ods_his_dhc_pe_conclusion,C_Severity,严重级别,严重程度,N
+体检(PE),ods_his_dhc_pe_crmorder,crmo_oeori_dr,体检大项,医嘱来源指针,N
+体检(PE),ods_his_dhc_pe_crmorder,crmo_crmori,CRM大项,客户关系来源,N
+体检(PE),ods_his_dhc_pe_crmorder,crmo_billstatus,状态,账单状态,N
+体检(PE),ods_his_dhc_pe_diagnosticcriteria,DC_Code,代码,诊断标准编码,N
+体检(PE),ods_his_dhc_pe_diagnosticcriteria,DC_Desc,描述,诊断标准名称,N
+体检(PE),ods_his_dhc_pe_diagnosticcriteria,DC_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_edalias,EDA_ED_DR,建议,诊断项目指针,N
+体检(PE),ods_his_dhc_pe_edclass,EDC_Code,代码,分级代码（全1级）,N
+体检(PE),ods_his_dhc_pe_edclass,EDC_Desc,描述,分级描述（全前驱病变）,N
+体检(PE),ods_his_dhc_pe_editem,EDI_ItemMast_ID,检查项目,项目主数据ID（全11548||1）,N
+体检(PE),ods_his_dhc_pe_editem,EDI_NeedFlag,必填,必检标志（全N）,N
+体检(PE),ods_his_dhc_pe_editem,EDI_SetsFlag,是否套餐的标志,套餐标志（全N）,N
+体检(PE),ods_his_dhc_pe_editem,EDI_OMETypeDR,检查种类,职业暴露类型指针（全1）,N
+体检(PE),ods_his_dhc_pe_editem,EDI_Active,激活,是否启用（全N）,N
+体检(PE),ods_his_dhc_pe_edkey,EDK_Desc,描述,部位描述,N
+体检(PE),ods_his_dhc_pe_endanger,ED_Code,代码,危害因素编码,N
+体检(PE),ods_his_dhc_pe_endanger,ED_Desc,描述,危害因素名称,N
+体检(PE),ods_his_dhc_pe_endanger,ED_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_endanger,ED_EDTypeDR,危害分类,危害类型指针,N
+体检(PE),ods_his_dhc_pe_endanger,ED_ExpInfo,扩展信息,异常信息,N
+体检(PE),ods_his_dhc_pe_endanger,ED_Remark,备注,备注（全测试）,N
+体检(PE),ods_his_dhc_pe_endangertype,EDT_Code,代码,危害类型编码,N
+体检(PE),ods_his_dhc_pe_endangertype,EDT_Desc,描述,危害类型名称,N
+体检(PE),ods_his_dhc_pe_endangertype,EDT_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_UserUpdate_DR,用户,更新人 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_DateUpdate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_CommonIllness,是否常见病,是否常见疾病,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_Code,编号,诊断编码,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_Station_DR,站点,体检科室指针,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_HighRisk,高危,是否高危,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_Sort,序号,排序号,N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_StationLocID,科室,科室地点ID (Almost NULL),N
+体检(PE),ods_his_dhc_pe_expertdiagnosis,ED_Detail,内容,诊断详解与建议,N
+体检(PE),ods_his_dhc_pe_express,E_Type,类型,表达式类型（全ED）,N
+体检(PE),ods_his_dhc_pe_express,E_SourceID,建议,来源项目ID,N
+体检(PE),ods_his_dhc_pe_express,E_ItemDR,细项,体检项目指针,N
+体检(PE),ods_his_dhc_pe_express,E_Operator,运算符,比较运算符,N
+体检(PE),ods_his_dhc_pe_express,E_Relation,关系,逻辑关系,N
+体检(PE),ods_his_dhc_pe_express,E_NoBloodFlag,非血标志,免抽血标志,N
+体检(PE),ods_his_dhc_pe_gadm,GADM_GBI_DR,团体客户RowId,团体客户指针,N
+体检(PE),ods_his_dhc_pe_gadm,GADM_CRMGADM,对应预约的团体ADM号,对应预约团体ADM号,N
+体检(PE),ods_his_dhc_pe_gadm,GADM_DelegateADM_DR,团体代表ADM,团体代表ADM指针,N
+体检(PE),ods_his_dhc_pe_gadm,GADM_AddOrdItemAmount,允许加项金额,允许加项金额（全600.00） (Almost NULL),N
+体检(PE),ods_his_dhc_pe_gadm,GADM_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_gadmrecordmanager,grm_user,操作员,操作人ID,N
+体检(PE),ods_his_dhc_pe_gadmrecordmanager,grm_date,日期,操作日期,N
+体检(PE),ods_his_dhc_pe_gadmrecordmanager,grm_time,时间,操作时间,N
+体检(PE),ods_his_dhc_pe_gbaseinfo,GBI_Desc,描述,单位名称,N
+体检(PE),ods_his_dhc_pe_gbaseinfo,GBI_Linkman1,联系人,联系人1,N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_updatedate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_updateuser_dr,用户,更新人指针,N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_updatetime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_audituser_dr,审核人,审核人指针,N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_paadm,就诊号,体检档案ID,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_ED_DR,诊断,诊断指针,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_SSD_DR,诊断,诊断 (Almost NULL)指针（复合）,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_ReportPrint,报告打印标志,报告打印标志（全Y）,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_UpdateUser_DR,更新人,更新人指针,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_ed_dr,诊断,总检诊断指针,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_ssd_dr,诊断,分科诊断 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_updateuser_dr,更新人,修改人指针,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_updatedate,日期,修改日期,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_updatetime,时间,修改时间,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_gentype,诊断来源,生成类型,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_advice,建议,健康指导建议,N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_sort,序号,排序号,N
+体检(PE),ods_his_dhc_pe_gsresult,gsr_ssr_dr,科室阳性体征,分科结果指针,N
+体检(PE),ods_his_dhc_pe_gsresult,gsr_updateuser_dr,更新人,更新人指针,N
+体检(PE),ods_his_dhc_pe_gsresult,gsr_updatedate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_gsresult,gsr_updatetime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_gteam,GT_CRMTeam,CRM分组号,CRM分组号（复合）,N
+体检(PE),ods_his_dhc_pe_gteam,GT_AddOrdItemAmount,允许加项金额,允许加项金额 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_gteam,GT_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_gteam,GT_parref,团体ADM,父记录ID（团体ADM）,N
+体检(PE),ods_his_dhc_pe_iadm,IADM_PAADM_DR,Medtrak的ADM号,MedTrak ADM指针,N
+体检(PE),ods_his_dhc_pe_iadm,IADM_GADM_DR,对应团体的ADM,对应团体ADM指针,N
+体检(PE),ods_his_dhc_pe_iadm,IADM_GTeam_DR,对应组ADM,对应组ADM指针（复合）,N
+体检(PE),ods_his_dhc_pe_iadm,IADM_CRMADM,对应预约个人的ADM号,对应预约个人ADM号,N
+体检(PE),ods_his_dhc_pe_iadm,IADM_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_idrelate,IDR_ED_DR,诊断,诊断指针,N
+体检(PE),ods_his_dhc_pe_idrelate,IDR_ILLS_DR,疾病标准,疾病标准指针,N
+体检(PE),ods_his_dhc_pe_ieprice,P_BeginDate,开始时间,生效开始日期,N
+体检(PE),ods_his_dhc_pe_ieprice,P_EndDate,结束时间,生效结束日期,N
+体检(PE),ods_his_dhc_pe_ieprice,P_Loc_DR,科室,体检地点指针,N
+体检(PE),ods_his_dhc_pe_ieprice,P_SetsFlag,套餐标志,套餐标志（全N）,N
+体检(PE),ods_his_dhc_pe_ieprice,P_CreateUser_DR,创建人,创建人指针,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_CostFeeMin,消费下限,成本费用下限,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_CostFeeMax,消费上限,成本费用上限（全0）,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_BeginDate,开始时间,生效开始日期,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_EndDate,结束时间,生效结束日期,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_Loc_DR,科室,体检地点指针,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_GroupFlag,团体标志,分组标志（全N）,N
+体检(PE),ods_his_dhc_pe_iesenditem,SI_CreateUser_DR,创建人,创建人指针,N
+体检(PE),ods_his_dhc_pe_illnessstandard,ILLS_Code,编号,疾病编码,N
+体检(PE),ods_his_dhc_pe_illnessstandard,ILLS_Desc,疾病描述,疾病名称,N
+体检(PE),ods_his_dhc_pe_illnessstandard,ILLS_Detail,疾病建议,疾病解释与建议,N
+体检(PE),ods_his_dhc_pe_illnessstandard,ILLS_UserUpdate_DR,用户,更新人 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_industry,I_Code,代码,行业编码,N
+体检(PE),ods_his_dhc_pe_industry,I_Desc,描述,行业名称,N
+体检(PE),ods_his_dhc_pe_industry,I_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_INV_DR,发票表ID,发票指针,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_USER_DR,打印发票人,打印发票人指针,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_ReportFlag,是否日结的标志,是否日结标志（全Y）,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_Report_DR,日结ID,日结指针,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_INSUFlag,医保标志,医保标志（全N）,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_Invoice_DR,门诊发票ID,门诊发票指针,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_INVType,发票类型,发票类型（全N）,N
+体检(PE),ods_his_dhc_pe_invfocusprt,IFP_RPUser,日结人,日结人指针,N
+体检(PE),ods_his_dhc_pe_invprt,prt_pb_dr,账单表,账单指针,N
+体检(PE),ods_his_dhc_pe_invprt,prt_deposit,预交金,预交金（全0.0000）,N
+体检(PE),ods_his_dhc_pe_itemdetailrecord,idr_oeori_dr,医嘱ID,医嘱来源指针,N
+体检(PE),ods_his_dhc_pe_itemdetailrecord,idr_type,类型,操作类型,N
+体检(PE),ods_his_dhc_pe_itemdetailrecord,idr_date,发生日期,操作日期,N
+体检(PE),ods_his_dhc_pe_itemdetailrecord,idr_time,发生时间,操作时间,N
+体检(PE),ods_his_dhc_pe_itemdetailrecord,idr_user_dr,操作员,操作人指针,N
+体检(PE),ods_his_dhc_pe_itemextend,IE_ARCIM_DR,医嘱项,收费项目指针,N
+体检(PE),ods_his_dhc_pe_itemextend,IE_CreateUser_DR,创建人,创建人指针,N
+体检(PE),ods_his_dhc_pe_modifydaterecord,MDR_PreIADM_DR,预约记录ID,个人体检指针,N
+体检(PE),ods_his_dhc_pe_modifydaterecord,MDR_CheckDate,体检日期,检查日期,N
+体检(PE),ods_his_dhc_pe_modifydaterecord,MDR_UpdateDate,修改日期,改期日期,N
+体检(PE),ods_his_dhc_pe_modifydaterecord,MDR_UpdateUser_DR,修改人,更新人指针,N
+体检(PE),ods_his_dhc_pe_modifydaterecord,MDR_NetPreRecord_DR,网上预约记录ID,网络预约指针,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_SourceDR,数据源,来源记录ID,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_SourceType,数据源类型,来源类型（全IBaseInfo）,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_UserDR,修改人,操作人指针,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_Date,修改日期,操作日期,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_Time,修改时间,操作时间,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_OldInfo,修改前的内容,修改前信息,N
+体检(PE),ods_his_dhc_pe_modifyrecord,MR_NewInfo,修改后的内容,修改后信息,N
+体检(PE),ods_his_dhc_pe_netitemtype,NIT_UseFlag,使用标志,使用标志（全Y）,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_HisSetsID,His套餐ID,HIS套餐ID,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Desc,套餐描述,套餐名称,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Price,价格,套餐价格,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_VIPLevel,VIP等级描述,VIP等级,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Remak,备注,备注 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Sort,序号,排序号,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_LocID,科室ID,体检地点ID,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_GIFlag,团体标志,网络标识（全I）,N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Active,激活,是否启用,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_RegNo,His登记号,HIS登记号,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_Sex_DR,性别,性别指针,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_Sets_DR,套餐,套餐指针,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_UpdateUser_DR,更新人,更新人指针,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_PreIADM,体检预约ID,体检预约指针,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_PayFlag,预约方式,预约方式标志,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_LevelDesc,套餐类型描述,套餐类型描述（全普通）,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_TelphoneNo,电话,联系电话,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_PreWay,预约途径,预约途径（全WeChat）,N
+体检(PE),ods_his_dhc_pe_newmessagetemplet,NMT_Templet,模板内容,短信模板内容,N
+体检(PE),ods_his_dhc_pe_newmessagetemplet,NMT_Active,是否使用标志,是否启用,N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_CreateUser_DR,创建人,创建人指针,N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_Relate_DR,关联ID,关联ID指针（全0）,N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_Status,短信状态,短信状态（全0）,N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_TextVal,文本值,文本判断值,N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_Unit,单位,单位 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_Min,下限,下限 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_Max,上限,上限 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_NatureValue,是否正常值,性质判断值,N
+体检(PE),ods_his_dhc_pe_odstandard,ODS_Template,模版,模板,N
+体检(PE),ods_his_dhc_pe_omeillness,IT_Code,代码,疾病编码,N
+体检(PE),ods_his_dhc_pe_omeillness,IT_Desc,描述,疾病名称,N
+体检(PE),ods_his_dhc_pe_omeillness,IT_Active,激活,是否启用,N
+体检(PE),ods_his_dhc_pe_omeillness,IT_ConclusionDR,结论分类,结论指针,N
+体检(PE),ods_his_dhc_pe_ometype,OMET_Code,代码,类型编码,N
+体检(PE),ods_his_dhc_pe_ometype,OMET_Desc,描述,类型名称,N
+体检(PE),ods_his_dhc_pe_ometype,OMET_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_ometype,OMET_Remark,备注,备注（全测试）,N
+体检(PE),ods_his_dhc_pe_orderdetail,OD_Expression,表达式,表达式 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_orderdetail,OD_Explain,说明,说明 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_orderdetail,OD_Code,编号,项目编号,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_ARCIM_DR,大项RowId,收费项目指针,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_OD_DR,细项RowId,医嘱指针,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_Sequence,顺序号,排序号,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_Required,是否必填项,必选标志,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_Parent_DR,大类指针,父级指针,N
+体检(PE),ods_his_dhc_pe_orderdetailrelate,ODR_Cascade,层次,级联标志（全1） (Almost NULL),N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_OrdSets_DR,医嘱套,套餐指针,N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_Break,可否拆分,是否拆分,N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_Sex_DR,性别,性别指针,N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_Price,套餐定价,价格,N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_Deit,是否有早餐,是否删除,N
+体检(PE),ods_his_dhc_pe_papbrelate,papb_pa_dr,审核表,患者指针,N
+体检(PE),ods_his_dhc_pe_papbrelate,papb_pb_dr,收费表,账单指针,N
+体检(PE),ods_his_dhc_pe_papbrelate,papb_pbtype,费用状态,账单类型,N
+体检(PE),ods_his_dhc_pe_papbrelate,papb_updatedate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_papbrelate,papb_updatetime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_positiverecord,P_Code,代码,阳性项编码,N
+体检(PE),ods_his_dhc_pe_positiverecord,P_Name,描述,阳性项名称,N
+体检(PE),ods_his_dhc_pe_positiverecord,P_MSequence,男性顺序,男性排序号,N
+体检(PE),ods_his_dhc_pe_positiverecord,P_FSequence,女性顺序,女性排序号,N
+体检(PE),ods_his_dhc_pe_positiverecord,PR_Type,类型,记录类型,N
+体检(PE),ods_his_dhc_pe_positiverecord,PR_User_DR,用户,操作人指针,N
+体检(PE),ods_his_dhc_pe_preaudit,PA_CRMADM,CRMADM,CRM ADM号,N
+体检(PE),ods_his_dhc_pe_preaudit,PA_GIADM,到达后ADM,到达后ADM号,N
+体检(PE),ods_his_dhc_pe_preaudit,PA_AuditUser_DR,审核人,审核人 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_preaudit,PA_AuditDate,审核日期,审核日期 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_AuditTime,审核时间,审核时间 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_CancelUser_DR,取消审核人,取消审核人 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_preaudit,PA_CancelDate,取消审核日期,取消审核日期 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_CancelTime,取消审核时间,取消审核时间 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_CRMTeam,分组ID,分组ID（复合）,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_PGBI_DR,预团体客户RowId,预团体客户指针,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_BookDateBegin,预约体检日期开始,预约体检开始日期,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_BookDateEnd,预约体检日期结束,预约体检结束日期,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_AddOrdItemAmount,允许加项金额,允许加项金额 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_DepCode_DR,体检科室,体检科室指针（全88）,N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Desc,描述,单位名称,N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Tel2,联系电话2,联系电话2 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Linkman2,联系人2,联系人2 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_BookDateBegin,预约日期开始,预约开始日期,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_BookDateEnd,预约日期结束,预约结束日期,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_AddOrdItemAmount,允许加项金额,允许加项金额 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_UpdateUser_DR,操作员,操作员指针,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_ParRef,团体ADM,父记录ID（团体ADM）,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_OrderSets_DR,医嘱套,套餐指针,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_UpdateUser_DR,操作员,更新人指针,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_FactAmount,项目销售金额,实际金额,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_AccountAmount,应收金额,记账金额,N
+体检(PE),ods_his_dhc_pe_pregtordent,PGTOE_ParRef,团体分组RowId,父级引用,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_ItmMast_DR,医嘱,医嘱指针（复合）,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_OrdEnt_DR,关联的医嘱套,医嘱套 (Almost NULL)指针（复合）,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_UpdateUser_DR,操作员,操作员指针,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_PAudit_DR,指向审核表,审核指针,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_ItemRecLoc_DR,接收科室,接收科室指针,N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_ParRef,团体分组RowId,父记录ID（复合）,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_PIBI_DR,预登记个人基本信息号,预登记个人信息指针,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_PGADM_DR,对应团体的ADM,对应团体ADM指针,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_PGTeam_DR,对应组ADM,对应组ADM指针（复合）,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_BookDateBegin,预约体检日期开始,预约开始日期,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_BookDateEnd,预约体检日期结束,预约结束日期,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_BookTime,预约体检时间,预约时间,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_AddPhcItemLimit,加药金额限制,加药金额限制（全N）,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_UpdateUser_DR,更新人,更新人指针,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_Type,体检类型—职务,体检类型 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_DepCode_DR,就诊科室,就诊科室指针,N
+体检(PE),ods_his_dhc_pe_preiadmreplace,PR_PreIADM_DR,预约记录ID,个人体检指针,N
+体检(PE),ods_his_dhc_pe_preiadmreplace,PR_OldIBI_DR,修改前基本信息ID,原体检人指针,N
+体检(PE),ods_his_dhc_pe_preiadmreplace,PR_NewIBI_DR,修改后基本信息ID,新体检人指针,N
+体检(PE),ods_his_dhc_pe_preiadmreplace,PR_User_DR,更新人,操作人指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Sex_DR,性别,性别指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_PatType_DR,受检人类型,受检人类型指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Company,公司,公司（实为地址）,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Nation_DR,民族,民族 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Married_DR,婚姻状况,婚姻状况指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_OrderSets_DR,医嘱套,套餐指针,N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_GTOE_DR,团体分组医嘱套,团检医嘱 (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_UpdateUser_DR,操作员,更新人指针,N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_FactAmount,项目销售金额,实际金额 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_preiordent,PIOE_AccountAmount,应收金额,记账金额,N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_FactAmount,项目销售金额,实际金额,N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_PAudit_DR,指向审核表,审核指针,N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_UpdateUser_DR,操作员,更新人指针,N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_itmmast_dr,医嘱,医嘱指针（复合）,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_ordent_dr,关联的医嘱套,医嘱套 (Almost NULL)指针（复合）,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_gtoi_dr,团体分组项目,团体分组项目指针（复合）,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_updateuser_dr,操作员,操作员指针,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_updatedate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_updatetime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_itemrecloc_dr,接收科室,接收科室指针,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_FactAmount,项目销售金额,实际金额,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_PAudit_DR,指向审核表,审核指针,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_UpdateUser_DR,操作员,更新人指针,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_premanager,PM_Date,日期,预约日期,N
+体检(PE),ods_his_dhc_pe_premanager,PM_GADM_DR,团体ID,团检 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_premanager,PM_Loc_DR,体检科室,体检地点指针（全88）,N
+体检(PE),ods_his_dhc_pe_premanager,PM_VIPLevel,等级,VIP等级,N
+体检(PE),ods_his_dhc_pe_premanager,PM_UpdateDate,最后修改日期,更新日期,N
+体检(PE),ods_his_dhc_pe_premanager,PM_UpdateTime,最后修改时间,更新时间,N
+体检(PE),ods_his_dhc_pe_premanager,PM_UpdateUser_DR,最后修改人,更新人指针,N
+体检(PE),ods_his_dhc_pe_premanager,PM_Num_Male,男性人数,预约男性人数,N
+体检(PE),ods_his_dhc_pe_premanager,PM_Num_Female,女性人数,预约女性人数,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_Loc_DR,体检科室,体检地点指针（全88）,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_WeekNum,周几,周次,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_VIPLevel,等级,VIP等级,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_UpdateDate,最后修改日期,更新日期,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_UpdateTime,最后修改时间,更新时间,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_UpdateUser_DR,最后修改人,更新人指针（全12314）,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_Num_Male,男性人数,预约男性人数（全150）,N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_Num_Female,女性人数,预约女性人数（全150）,N
+体检(PE),ods_his_dhc_pe_pretimemanager,PTM_EndTime,日期,结束时间,N
+体检(PE),ods_his_dhc_pe_pretimemanager,PTM_Num_Male,男性人数,预约男性人数,N
+体检(PE),ods_his_dhc_pe_pretimemanager,PTM_Num_Female,女性人数,预约女性人数,N
+体检(PE),ods_his_dhc_pe_pretimetemplate,PTT_Num_Male,男性数量,预约男性人数,N
+体检(PE),ods_his_dhc_pe_pretimetemplate,PTT_Num_Female,女性数量,预约女性人数,N
+体检(PE),ods_his_dhc_pe_protectivemeasures,PM_Code,代码,防护措施编码,N
+体检(PE),ods_his_dhc_pe_protectivemeasures,PM_Desc,描述,防护措施名称,N
+体检(PE),ods_his_dhc_pe_protectivemeasures,PM_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_qmtype,QMT_Code,代码,质量问题编码,N
+体检(PE),ods_his_dhc_pe_qmtype,QMT_Desc,描述,质量问题名称,N
+体检(PE),ods_his_dhc_pe_qmtype,QMT_ActiveFlag,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhc_pe_qmtype,QMT_Remark,备注,备注（全无）,N
+体检(PE),ods_his_dhc_pe_qmtype,QMT_ExpStr,扩展信息,异常结构标识,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_PAADM_DR,就诊号,就诊指针,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_Type_DR,错误类型,错误类型指针,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_ErrUser_DR,错误人,错误人指针,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_CreateUser_DR,发现错误人,发现错误人指针,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_UpdateUser_DR,发现错误人,更新人指针,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_UpdateDate,发现错误日期,更新日期,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_UpdateTime,发现错误时间,更新时间,N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_Order_DR,医嘱ID,医嘱指针（复合）,N
+体检(PE),ods_his_dhc_pe_report,RPT_IADM_DR,个人ADM,个人ADM指针,N
+体检(PE),ods_his_dhc_pe_report,RPT_AduitUser_DR,审核人,审核人指针,N
+体检(PE),ods_his_dhc_pe_report,RPT_PrintUser_DR,打印人,打印人指针,N
+体检(PE),ods_his_dhc_pe_report,RPT_SendUser_DR,发送人,发送人指针,N
+体检(PE),ods_his_dhc_pe_report,RPT_GADM_DR,团体ADM,团体ADM (Almost NULL)指针,N
+体检(PE),ods_his_dhc_pe_report,RPT_CompleteUser_DR,完成者,完成者指针,N
+体检(PE),ods_his_dhc_pe_reportexportpdf,REP_PAADMID,就诊ID,就诊ID指针,N
+体检(PE),ods_his_dhc_pe_reportexportpdf,REP_AuditUser_DR,报告审核人,报告审核人指针,N
+体检(PE),ods_his_dhc_pe_reportexportpdf,REP_CancelUser_DR,取消审核人,取消审核人指针,N
+体检(PE),ods_his_dhc_pe_reportprintrecords,RPR_PrintUser_DR,打印人,打印人指针,N
+体检(PE),ods_his_dhc_pe_result,rlt_adm_dr,体检人员ADM,体检人员ADM指针,N
+体检(PE),ods_his_dhc_pe_result,rlt_arcim_dr,大项,大项指针（复合）,N
+体检(PE),ods_his_dhc_pe_result,rlt_od_dr,细项,细项指针（复合）,N
+体检(PE),ods_his_dhc_pe_result,rlt_result,结果,检查结果,N
+体检(PE),ods_his_dhc_pe_result,rlt_user_dr,检查医师,检查医师指针,N
+体检(PE),ods_his_dhc_pe_result,rlt_updatedate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_result,rlt_oeori_dr,医嘱项,医嘱项指针（复合）,N
+体检(PE),ods_his_dhc_pe_result,rlt_updatetime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_result,rlt_recorduser_dr,保存医生,保存医生指针,N
+体检(PE),ods_his_dhc_pe_room,ID,ID,记录ID（复合）,N
+体检(PE),ods_his_dhc_pe_room,R_Code,代码,科室编码,N
+体检(PE),ods_his_dhc_pe_room,R_Desc,描述,科室名称,N
+体检(PE),ods_his_dhc_pe_room,R_Station_DR,站点ID,站点指针,N
+体检(PE),ods_his_dhc_pe_room,R_Remark,备注,备注（全 ）,N
+体检(PE),ods_his_dhc_pe_room,R_Minute,时间,时间（分钟）,N
+体检(PE),ods_his_dhc_pe_room,R_ActiveFlag,激活标志,激活标志（全Y）,N
+体检(PE),ods_his_dhc_pe_room,R_ShowNum,显示人数,显示人数（全3）,N
+体检(PE),ods_his_dhc_pe_room,R_BindFlag,是否绑定,绑定标志（全N）,N
+体检(PE),ods_his_dhc_pe_ssdiagnosis,SSD_ED_DR,诊断,总检诊断指针,N
+体检(PE),ods_his_dhc_pe_ssdiagnosis,SSD_UpdateUser_DR,更新人,更新人指针,N
+体检(PE),ods_his_dhc_pe_ssdiagnosis,SSD_Submit,提交,是否提交（全N）,N
+体检(PE),ods_his_dhc_pe_ssdiagnosis,SSD_Advice,建议,健康指导建议,N
+体检(PE),ods_his_dhc_pe_ssresult,SSR_RLT_DR,细项,结果类型指针,N
+体检(PE),ods_his_dhc_pe_ssresult,SSR_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_ssresult,SSR_UpdateTime,时间,更新时间,N
+体检(PE),ods_his_dhc_pe_ssresult,SSR_Submit,提交,是否提交 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_station,st_code,编码,科室编码,N
+体检(PE),ods_his_dhc_pe_station,st_desc,描述,科室名称,N
+体检(PE),ods_his_dhc_pe_station,st_place,站点所在位置,科室位置,N
+体检(PE),ods_his_dhc_pe_station,st_sequence,总检顺序,排序号,N
+体检(PE),ods_his_dhc_pe_station,st_active,激活,是否启用,N
+体检(PE),ods_his_dhc_pe_station,st_autoaudit,自动审核,自动审核标志,N
+体检(PE),ods_his_dhc_pe_station,st_layouttype,界面类型,布局类型,N
+体检(PE),ods_his_dhc_pe_station,st_reportsequence,报告顺序,报告排序号,N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_ARCIM_DR,医嘱,收费项目指针,N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_Diet,就餐标志,是否餐前,N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_ARCOS_DR,医嘱套,套餐 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_AutoReturn,自动回传结果,自动回传标志,N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_Sort,医生顺序,排序号 (Almost NULL),N
+体检(PE),ods_his_dhc_pe_stationsummarize,SS_ST_DR,站点,科室指针,N
+体检(PE),ods_his_dhc_pe_stationsummarize,SS_UpdateDate,日期,更新日期,N
+体检(PE),ods_his_dhc_pe_stationsummarize,SS_UpdateUser_DR,用户,更新人指针,N
+体检(PE),ods_his_dhc_pe_stationsummarize,SS_Status,状态,审核状态,N
+体检(PE),ods_his_dhc_pe_worktype,WT_Code,代码,工种编码,N
+体检(PE),ods_his_dhc_pe_worktype,WT_Desc,描述,工种名称,N
+体检(PE),ods_his_dhc_pe_worktype,WT_Active,激活,是否启用（全Y）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRUserDR,日报人,操作人指针（全12244）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRDate,日报日期,记账日期（全2020-11-17）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRTime,日报时间,记账时间（全1970-01-01 11:34:33）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRPreAmount,余额,期初金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRAddAmount,存入金额,增加金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRLesAmount,消费金额,减少金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMROutAmount,退存钱,支出金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRCurAmount,当前金额,期末金额（全1181766.44）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRMoveOutAmount,转出金额,转出金额（全0.04）,N
+体检(PE),ods_his_dhcpecardmonthreport,CMRMoveInAmount,转入金额,转入金额（全0.04）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDAPDR,预交金主表ID,体检档案指针,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDPreAmount,上次余额,期初金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDAddAmount,预存金额,增加金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDLesAmount,消费金额,减少金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDBackAmount,消费退回,退卡金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDOutAmount,退存钱,注销金额（全0）,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDCurAmount,当前余额,期末金额,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDMoveOutAmount,转出,转出金额,N
+体检(PE),ods_his_dhcpecardmonthreportdetail,CMRDMoveInAmount,转入,转入金额,N
+体检(PE),ods_his_dhcpenetsetsitemtype,NSIT_ItemTypeID,项目分类,项目分类ID,N
+体检(PE),ods_his_dhcperoomroomplace,ID,ID,记录ID,N
+体检(PE),ods_his_dhc_pe_advancepayment,AP_PassWord,密码,密码 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_crmorder,crmo_addorditem,费用类别,加项 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_crmorder,crmo_factamount,项目销售金额,实际金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_diagnosticcriteria,DC_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_diagnosticcriteria,DC_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_editem,EDI_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_editem,EDI_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_endangertype,EDT_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_endangertype,EDT_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gadm,GADM_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gadm,GADM_GReportSend,团体报告发送,团体报告发送 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gadm,GADM_IReportSend,个人报告发送,个人报告发送 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gbaseinfo,GBI_Address,地址,地址 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gbaseinfo,GBI_PostalCode,邮政编码,邮政编码 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_generalsummarize,gs_summarize,结论,总结 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gsdiagnosis,GSD_DiagnoseConclusion,结果,诊断结论 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gsdmodifiedrecords,gsdmr_diagnoseconclusion,结论,诊断结论 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gsresult,gsr_remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gteam,GT_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_gteam,GT_UpdateUser_DR,操作员,操作员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_gteam,GT_UpdateDate,日期,更新日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_iadm,IADM_AddOrdItemAmount,允许加项金额,允许加项金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_iadm,IADM_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_iadm,IADM_IReportSend,个人报告发送,个人报告发送 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_iadm,IADM_Diet,饮食,饮食 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_iadm,IADM_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_industry,I_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_industry,I_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Note1,备用1,备注1 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_netordsets,NOS_Note2,备用2,备注2 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_netpreitemrecord,NPIR_item_DR,项目ID,项目 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_netprerecord,NPR_Oevaluation_DR,调查问卷记录ID,调查问卷记录 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_SendDate,发送日期,发送日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_SendTime,发送时间,发送时间 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_SendUser_DR,发送人,发送人 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_Bid,接口登录名,接口登录名 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_newsendmessage,NSM_SmsID,短信ID,短信ID (ALL NULL),N
+体检(PE),ods_his_dhc_pe_omeillness,IT_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_omeillness,IT_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ometype,OMET_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_Loc,科室,地点 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_DateBegin,开始日期,开始日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ordsetsex,OSE_DateEnd,结束日期,结束日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_ContractNo,合同编号,合同编号 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preaudit,PA_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_PEDeskClerk_DR,预约接待人员,预约接待人员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_DelayDate,延迟日期,延迟日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_Sales_DR,业务员,业务员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_pregadm,PGADM_Contract_DR,合同ID,合同 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Address,地址,地址 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Postalcode,邮政编码,邮政编码 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Bank,业务银行,开户银行 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Account,帐号,银行账号 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Email,Email,电子邮件 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_FAX,传真,传真 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregbaseinfo,PGBI_Rebate,折扣率,折扣率 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_PEDeskClerk_DR,预约接待人员,预约接待人员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_pregteam,PGT_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pregtorditem,PGTOI_ARCOS_DR,医嘱套,医嘱套 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_PEDeskClerk_DR,预约接待人员,预约接待人员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_AddPhcItemAmount,允许加药金额,允许加药金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_DelayDate,延迟日期,延迟日期 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiadm,PIADM_Sales_DR,业务员,业务员 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Vocation,职业,职业 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Postalcode,邮编,邮政编码 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Email,电子邮件,电子邮件 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preibaseinfo,PIBI_Blood_DR,血型,血型 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_AddOrdItem,套餐费用类别,加项标志 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_PrivilegeMode,优惠形式,优惠方式 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiordentfee,PIOEF_Privilege,优惠内容,优惠金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_arcos_dr,医嘱套,医嘱套 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_addorditem,项目费用类别,项目费用类别 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_privilegemode,优惠形式,优惠形式 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_privilege,优惠内容,优惠内容 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditem,pioi_paudit_dr,指向审核表,审核 (ALL NULL)指针,N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_AddOrdItem,项目费用类别,加项标志 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_PrivilegeMode,优惠形式,优惠方式 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_preiorditemfee,PIOIF_Privilege,优惠内容,优惠金额 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_premanager,PM_Num,人数,预约人数 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pretemplate,PT_Num,人数,预约人数 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pretimemanager,PTM_Num,人数,预约人数 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_pretimetemplate,PTT_Num,数量,预约人数 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_protectivemeasures,PM_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_protectivemeasures,PM_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_qualitymanager,QM_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_report,RPT_PrintFormat,打印格式,打印格式 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_report,RPT_AduitTime,审核时间,审核时间 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_result,rlt_advice,建议,建议 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_result,rlt_templatedesc,模版描述,模板描述 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_room,R_Diet,就餐标志,就餐标志 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_room,R_PEType,体检类型,体检类型 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ssdiagnosis,SSD_DiagnoseConclusion,科室结果,诊断结论 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_ssresult,SSR_Remark,科室备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_stationorder,STORD_Notice,注意事项,注意事项 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_stationsummarize,SS_Summarize,小结,科室小结 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_worktype,WT_ExpInfo,扩展信息,异常信息 (ALL NULL),N
+体检(PE),ods_his_dhc_pe_worktype,WT_Remark,备注,备注 (ALL NULL),N
+体检(PE),ods_his_dhcpecardmonthreport,CMRBackAmount,消费退回,退款金额 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cclasslevel,CL_Code,代码,分级编码,N
+健康管理(HMC),ods_his_dhc_hm_cclasslevel,CL_Desc,描述,分级描述,N
+健康管理(HMC),ods_his_dhc_hm_cclasslevel,CL_ExpandCode,扩展,扩展编码,N
+健康管理(HMC),ods_his_dhc_hm_ccodetable,CT_Default,默认,是否默认,N
+健康管理(HMC),ods_his_dhc_hm_ccodetable,CT_ExpandCode,扩展,扩展编码,N
+健康管理(HMC),ods_his_dhc_hm_cevaluationdetail,ED_Active,激活标识,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cevaluationdetail,ED_Desc,描述,评估项描述,N
+健康管理(HMC),ods_his_dhc_hm_cevaluationdetail,ED_Sex,性别限定,性别限定（全N）,N
+健康管理(HMC),ods_his_dhc_hm_cexpression,EType,类型,类型编码,N
+健康管理(HMC),ods_his_dhc_hm_chumanclass,HC_Code,代码,分类编码,N
+健康管理(HMC),ods_his_dhc_hm_chumanclass,HC_Desc,描述,分类描述,N
+健康管理(HMC),ods_his_dhc_hm_chumanclass,HC_ExpandCode,扩展,扩展编码,N
+健康管理(HMC),ods_his_dhc_hm_cmagazine,MActive,激活,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cmagazine,MCode,编码,杂志编码,N
+健康管理(HMC),ods_his_dhc_hm_cmedicalstandards,MSActive,激活,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicalstandards,MSCode,代码,编码（全01）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicalstandards,MSDesc,描述,描述（全血压高）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicalstandards,MSNatureValue,是否正常值,是否正常值（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicalstandards,MSRemark,备注,备注阈值（全80）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicaltips,MTActive,激活,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cmedicaltips,MTCode,代码,编码,N
+健康管理(HMC),ods_his_dhc_hm_cplainness,P_Code,代码,编码,N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Active,激活标识,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Class,级别,选项级别,N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Default,默认值,是否默认值,N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Desc,描述,选项描述,N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Sex,性别限定,性别限定（全N）,N
+健康管理(HMC),ods_his_dhc_hm_cquestionnaire,Q_Active,激活,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cquestionnaire,Q_Code,编码,问卷编码,N
+健康管理(HMC),ods_his_dhc_hm_cquestionnaire,Q_Desc,描述,问卷描述,N
+健康管理(HMC),ods_his_dhc_hm_cquestionnaire,Q_Type,类型,问卷类型（全HM）,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Active,激活标识,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Code,编码,问题编码,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Desc,描述,问题描述,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_ElementNum,一行显示数量,单行显示数量,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_LinkCode,关联体检结果,关联体检结果编码,N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Required,是否必填项,是否必填,N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCActive,激活,激活标志（全Y）,N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCCode,编码,服务级别编码,N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCDesc,描述,服务级别描述,N
+健康管理(HMC),ods_his_dhc_hm_csetting,STable,表名,配置表名,N
+健康管理(HMC),ods_his_dhc_hm_csetting,S_Code,编码,配置编码,N
+健康管理(HMC),ods_his_dhc_hm_csetting,S_Remark,备注,配置项描述,N
+健康管理(HMC),ods_his_dhc_hm_csetting,S_Value,值,配置值,N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICServiceClassDR,服务级别,服务级别ID,N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICode,编码,人员编码,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QAddUserDR,添加人,添加人ID,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QCEducationDR,学历,学历ID（全12）,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QCMaritalDR,婚姻状况,婚姻状况ID（全3）,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QOBaseInfoDR,患者,患者档案ID,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QPostCode,邮编,邮编（全100010）,N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QCServiceClassDR,服务级别,服务级别ID,N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQAddUserDR,添加人,添加人ID,N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQCHumanClassDR,人员分类,人员分类ID (Almost NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQCQuestionnaireDR,问卷,问卷ID,N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQSubmitUserType,问卷提交人类型,问卷提交人类型（全U）,N
+健康管理(HMC),ods_his_dhchmcalias,AType,类型,类型编码,N
+健康管理(HMC),ods_his_dhchmcalias,AValue,拼音,拼音别名,N
+健康管理(HMC),ods_his_dhchmcquestionsubject,QS_Code,编码,主题编码,N
+健康管理(HMC),ods_his_dhchmcquestionsubject,QS_Desc,描述,主题描述,N
+健康管理(HMC),ods_his_dhchmoqevaluation,QECEvaluationDetailDR,评估内容,评估内容ID,N
+健康管理(HMC),ods_his_dhchmoqevaluation,QEResult,结果,评估结果,N
+健康管理(HMC),ods_his_dhchmoqmedicaltips,QMTCMedicalTipsDR,健康提示,健康提示ID,N
+健康管理(HMC),ods_his_dhchmoqmedicaltips,QMTUpdateUsr,更新人,更新人ID（全507）,N
+健康管理(HMC),ods_his_dhc_hm_cclasslevel,CL_Remark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_ccodetable,CT_Remark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cevaluationdetail,ED_Note,备用,备用 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cevaluationdetail,ED_Unit,单位,单位 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_chumanclass,HC_Remark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cmedicaltips,MTDetail,提示内容,提示内容 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cplainness,P_ExpandCode,扩展,扩展编码 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cplainness,P_Remark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cqdoptions,QDO_Note,备用,备用 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Note,备用字段,备用字段 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_Remark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cquestionsdetail,QD_NoteType,类型,备注类型 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCPrice,建议价格,建议价格 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCRemark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_cserviceclass,SCMonths,随访间隔时间,随访间隔月数 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIAddUserDR,录入人,录入人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIAddress,联系地址,联系地址 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICEducationDR,学历,学历ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICMaritalDR,婚否,婚姻状况ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICNationDR,民族,民族ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICOccupationDR,职业,职业ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICUserGroupDR,无原则分组,用户分组ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICUserTypeDR,人员类别,人员类别ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICity,居住城市,居住城市 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BICompany,公司,所属公司 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIDocDR,责任医生,责任医生ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIEmail,电子邮箱,电子邮箱 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIHMDR,健康管理师,健康管理师ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIHospWebsite,网点,网点ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIIDCard,身份证号,身份证号 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIInputCode,输入码,输入码 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BILocDR,所在科室,所在科室ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIMobilePhone,手机,手机号 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIPassWord,密码,密码 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIPostCode,邮编,邮编 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BIRemark,预留字段,预留备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_obaseinfo,BITel,电话,联系电话 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QCOccupationDR,职业,职业ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QDocDR,责任医生,责任医生ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QHMDR,健康管理师,健康管理师ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oevaluationrecord,QRemark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQESubmitDate,评估提交日期,评估提交日期 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQESubmitTime,评估提交时间,评估提交时间 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQESubmitUserDR,评估提交人,评估提交人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQPrintDate,打印日期,打印日期 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQPrintTime,打印时间,打印时间 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQPrintUserDR,打印人,打印人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQRemark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQSubmitDate,问卷提交日期,问卷提交日期 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQSubmitTime,问卷提交时间,问卷提交时间 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQSubmitUserDR,问卷提交人,问卷提交人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQTipsSubmitDate,提示提交日期,提示提交日期 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQTipsSubmitTime,提示提交时间,提示提交时间 (ALL NULL),N
+健康管理(HMC),ods_his_dhc_hm_oqequestion,QEQTipsSubmitUserDR,提示提交人,提示提交人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqevaluation,QERemark,备注,备注 (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqevaluation,QEUpdateDate,更新日期,更新日期 (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqevaluation,QEUpdateTime,更新时间,更新时间 (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqevaluation,QEUpdateUsr,更新人,更新人ID (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqmedicaltips,QMTDetail,提示内容,提示内容 (ALL NULL),N
+健康管理(HMC),ods_his_dhchmoqmedicaltips,QMTRemark,备注,备注 (ALL NULL),N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_adm_dr,病人本次住院的就诊RowId,就诊指针,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_admdate,病人入院日期,入院日期,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_dischargedate,病人出院日期,出院日期,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_patinstype_dr,计费时病人的保险分类.,保险分类指针,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_patadmtype_dr,病人类型,病人类型 (Almost NULL)指针,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_datefrom,本次计费的日期范围,计费日期范围起,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_dateto,本次计费的日期范围,计费日期范围止,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_totalamount,本次计费的总额,计费总额,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_discamount,本次计费的折扣额,折扣额,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_payorshare,本次费用记账额,记账额（全0）,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_patientshare,本次费用病人自付额,病人自付额,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_amounttopay,病人应当支付额,病人应支付额,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_payedflag,"计费状态(Paid,Bill)",计费状态,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_originalbill_dr,原单号（在结账后发生红冲时）,原账单指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Abnormal,皮试结果,皮试结果 (Almost NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Action_DR,皮试备注,皮试动作 (Almost NULL)指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_AdmLoc_DR,就诊科室,就诊科室指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Anaest_DR,手术ID,手术麻醉指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_BBExtCode,费别,费别代码,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_CoverMainIns,医保标识(住院),医保覆盖标志（住院）,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_DepProcNotes,备注,科室执行备注,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Doctor_DR,开医嘱医生,开医嘱医生指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_DRGOrder,诊断分类指针,诊断分类编码 (Almost NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Durat_DR,疗程,疗程指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_EndDate,预停日期,预停日期 (Almost NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_EndTime,预停时间,预停时间 (Almost NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Instr_DR,用法,用法指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_ItemStat_DR,医嘱状态,医嘱状态指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_ItmMast_DR,医嘱项指针,医嘱项目指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_OEORI_DR,关联医嘱,关联医嘱指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_OrdDept_DR,下医嘱科室,下医嘱科室指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_PHFreq_DR,频率,频率指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_PhSpecInstr,草药用法,草药特殊用法 (Almost NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Priority_DR,医嘱类型,优先级指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_RecDep_DR,接受科室,接受科室指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Unit_DR,单次剂量单位,单次剂量单位指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_UserDepartment_DR,医嘱录入科室,医嘱录入科室指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_XCTCP_DR,停止医生,停止医生指针,N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_OEORD_ParRef,父表,医嘱父表引用,N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_disctype,"折扣类型(内部类型: 病人折扣,项目折扣)",折扣类型 (ALL NULL),N
+全量宽表(OLAP),ods_his_full_dhc_patientbill,pb_billtype,"本次计费类型(门诊,住院,体检,急诊)",计费类型 (ALL NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_FillerNo,滚医嘱来源信息,滚医嘱来源信息 (ALL NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_ItemGroup,组号,组号 (ALL NULL),N
+全量宽表(OLAP),ods_his_full_oe_orditem,OEORI_Lab1,微生物标本来源关联,微生物标本来源关联 (ALL NULL),N
+公共码表与机构,ods_his_ct_city,ctcit_rowid,标识号,主键,N
+公共码表与机构,ods_his_ct_confac,ctcf_rowid,Rowid,主键,N
+公共码表与机构,ods_his_ct_zip,CTZIP_RowId,标识号,主键,N
+公共码表与机构,ods_his_ct_confac,ctcf_fruom_dr,“从”单位,源单位指针→ods_his_ct_uom.ctuom_rowid,N
+公共码表与机构,ods_his_ct_confac,ctcf_touom_dr,“到”单位,目标单位指针→ods_his_ct_uom.ctuom_rowid,N
+公共码表与机构,ods_his_ct_city,ctcit_desc,城市描述,城市名称,N
+公共码表与机构,ods_his_ct_city,ctcit_province_dr,指向所在省市表CT_Province的Row ID,省市指针,N
+公共码表与机构,ods_his_ct_community,ctcmunt_code,Code,社区代码 (ALL NULL),N
+公共码表与机构,ods_his_ct_community,ctcmunt_desc,Description,社区名称 (ALL NULL),N
+公共码表与机构,ods_his_ct_community,ctcmunt_nationalcode,NationalCode 上一级行政划分,国家代码 (ALL NULL),N
+公共码表与机构,ods_his_ct_community,ctcmunt_activeflag,ActiveFlag,启用标志 (ALL NULL),N
+公共码表与机构,ods_his_ct_confac,ctcf_factor,换算因子,单位换算因子,N
+公共码表与机构,ods_his_ct_confac,ctcf_activeflag,活动标志,启用标志,N
+公共码表与机构,ods_his_ct_locationlist,ll_code,Code,地点列表代码 (ALL NULL),N
+公共码表与机构,ods_his_ct_locationlist,ll_desc,Description,地点列表名称 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_code,Report Code,报表代码 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_name,Report Name,报表名称 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_mod_dr,Des Ref to CT_Modules,报表模块 (ALL NULL)指针,N
+公共码表与机构,ods_his_ct_report,rp_remarks,Remarks,报表备注 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_programname,Program Name,程序名称 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_crystalreportname,Crystal Report Name,水晶报表名称 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_promptforparameters,Prompt For Parameters,提示参数 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_printpreview,Print Preview,打印预览 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_objectreference,ActiveX Object Reference,对象引用 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p1conversion,P1 Conversion,参数1转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p2conversion,P2 Conversion,参数2转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p3conversion,P3 Conversion,参数3转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p4conversion,P4 Conversion,参数4转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p5conversion,P5 Conversion,参数5转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p6conversion,P6 Conversion,参数6转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p7conversion,P7 Conversion,参数7转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_p8conversion,P8 Conversion,参数8转换 (ALL NULL),N
+公共码表与机构,ods_his_ct_report,rp_rowid1,CTRPT Row ID,报表行ID (ALL NULL),N
+公共码表与机构,ods_his_ct_socialstatus,ss_code,代码,社保状态代码,N
+公共码表与机构,ods_his_ct_socialstatus,ss_desc,描述,社保状态名称,N
+公共码表与机构,ods_his_ct_zip,CTZIP_Code,邮编代码,邮政编码,N
+公共码表与机构,ods_his_ct_zip,CTZIP_Desc,邮编描述,邮编地区名称,N
+公共码表与机构,ods_his_ct_zip,CTZIP_Region_DR,指向区域表CT_Regiona的Row ID,区域指针（全1）,N
+公共码表与机构,ods_his_ct_zip,CTZIP_Province_DR,指向所在省市表CT_Province的Row ID,省市指针,N
+公共码表与机构,ods_his_ct_zip,CTZIP_CITY_DR,指向城市表CT_City的Row ID,城市指针,N
+公共码表与机构,ods_his_ct_zip,CTZIP_CITYAREA_DR,指向城市区域表CT_CityArea的Row ID,城市区域指针,N
+公共码表与机构,ods_his_ct_zip,CTZIP_CityAreaDesc,城市所在地区描述,城市区域描述,N
+公共码表与机构,ods_his_ct_city,ctcit_fiscalprefix,前缀,财政前缀 (ALL NULL),N
+公共码表与机构,ods_his_ct_zip,CTZIP_HCA_DR,指向健康监护区域CT_HealthCareArea表的Row ID,健康监护区域 (ALL NULL)指针,Y
+公共码表与机构,ods_his_ct_zip,CTZIP_Complement,补充说明,补充说明 (ALL NULL),Y
+公共码表与机构,ods_his_ct_zip,CTZIP_Type,邮编类别,邮编类别 (ALL NULL),Y
+公共码表与机构,ods_his_ct_zip,CTZIP_Active,是否为默认值,默认标志 (ALL NULL),Y
+公共码表与机构,ods_his_ct_zip,CTZIP_Remark,备注,备注 (ALL NULL),Y
+医保,ods_his_insu_dataportlist,parid,User.INSUDataUL指针,父级交易日志指针（关联ods_his_insu_dataportlist.indpl_rowid）,N
+医保,ods_his_insu_dataportlist,indpl_opttime,上传日期,上传时间,N
+医保,ods_his_insu_dataportlist,inpul_inputdata,入参,入参报文,N
+医保,ods_his_insu_dataportlist,inpul_outputdata,出参,出参报文,N
+医保,ods_his_insu_diagnosis,indis_bzxmbm,INDIS_bzxmbm,保障项目编码（全CQA）,N
+医保,ods_his_insu_diagnosis,indis_bzbm,INDIS_bzbm,病种编码,N
+医保,ods_his_insu_diagnosis,indis_bzmc,INDIS_bzmc,病种名称,N
+医保,ods_his_insu_diagnosis,indis_srrj,INDIS_srrj,收入数据字典编码,N
+医保,ods_his_insu_diagnosis,indis_jcbzbz,INDIS_jcbzbz,基础病种标志,N
+医保,ods_his_insu_diagnosis,indis_subcate,INDIS_SubCate,子类别,N
+医保,ods_his_insu_diagnosis,indis_date,INDIS_Date,记录日期,N
+医保,ods_his_insu_diagnosis,indis_time,INDIS_Time,记录时间,N
+医保,ods_his_insu_diagnosis,indis_activedate,INDIS_ActiveDate,生效日期,N
+医保,ods_his_insu_diagnosis,indis_unique,INDIS_Unique,唯一标识,N
+医保,ods_his_insu_diagnosis,indis_xstring01,INDIS_XString01,扩展字符串01,N
+医保,ods_his_insu_diagnosis,indis_xstring02,INDIS_XString02,扩展字符串02 (Almost NULL),N
+医保,ods_his_insu_diagnosis,indis_xstring03,INDIS_XString03,扩展字符串03 (Almost NULL),N
+医保,ods_his_insu_diagnosis,indis_xstring05,INDIS_XString05,扩展字符串05,N
+医保,ods_his_insu_diagnosis,indis_xstring06,INDIS_XString06,扩展字符串06（全##）,N
+医保,ods_his_insu_diagnosis,indis_xstring07,INDIS_XString07,扩展字符串07（全#）,N
+医保,ods_his_insu_diagnosis,indis_xstring08,INDIS_XString08,扩展字符串08（中医证候）,N
+医保,ods_his_insu_diagnosis,indis_xstring09,INDIS_XString09,扩展字符串09（中医证候）,N
+医保,ods_his_insu_dicdata,indid_diccode,代码,字典代码,N
+医保,ods_his_insu_dicdata,indid_dicdesc,名称,字典名称,N
+医保,ods_his_insu_divide,inpay_admdr,指向PAADM的指针User.PAAdm,就诊指针，关联 ods_his_pa_adm.PAADM_RowID,N
+医保,ods_his_insu_divide,inpay_adminfodr,指针User.INSUAdmInfo,医保登记信息指针（关联ods_his_insu_adminfo.inadm_rowid）,N
+医保,ods_his_insu_divide,inpay_dhcpbldr,指向DHC_PatientBill的指针,患者账单指针（关联ods_his_dhc_patientbill.pb_rowid）,N
+医保,ods_his_insu_divide,inpay_dhcinvprtdr,Dhc_InvPrt的指针,发票打印指针（关联ods_his_dhc_invprt.prt_rowid）,N
+医保,ods_his_insu_divide,inpay_insudividedr,被冲销的指针,被冲销结算指针（关联ods_his_insu_divide.inpay_rowid）,N
+医保,ods_his_insu_divide,inpay_bckbcs,本次看病次数(即视同住院次数),本次看病次数（视同住院次数）（全0）,N
+医保,ods_his_insu_dividesub,indis_dividedr,INSUDivide指针,医保结算主表指针（关联ods_his_insu_divide.inpay_rowid）,N
+医保,ods_his_insu_dividesub,indis_arcimdr,医嘱项指针,医嘱项，关联 ods_his_arc_itmmast.arcim_rowid,N
+医保,ods_his_insu_dividesub,indis_taritmdr,收费项目指针,收费项目指针（关联ods_his_dhc_taritem.tari_rowid）,N
+医保,ods_his_insu_dividesub,indis_insuitmdr,对应的医保项目指针,医保项目指针（关联ods_his_insu_taritems.intim_rowid）,N
+医保,ods_his_insu_dividesub,indis_oeori_dr,对应的OE_OrdItem指针,医嘱明细，关联 ods_his_oe_orditem.OEORI_RowId,N
+医保,ods_his_insu_dividesub,indis_pb_dr,对应的DHC_Patientbill指针,患者账单指针（关联ods_his_dhc_patientbill.pb_rowid）,N
+医保,ods_his_insu_dividesub,indis_pbd_dr,对应的DHC_PatBillDetails指针,账单明细指针（关联ods_his_dhc_patbilldetails.pbd_rowid）,N
+医保,ods_his_insu_dividesub,indis_fund,统筹支付,统筹支付金额（全0）,N
+医保,ods_his_insu_dividesub,indis_self,个人自付部分,个人自付金额,N
+医保,ods_his_insu_dividesub,indis_userdr,上传时间,上传用户，关联 ods_his_ss_user.SSUSR_RowId,N
+医保,ods_his_insu_dividesub,indis_insuflag,是否医保标志,医保标志,N
+医保,ods_his_insu_dividesub,indis_demo1,预留,预留字段1,N
+医保,ods_his_insu_dividesub,indis_demo2,预留,预留字段2,N
+医保,ods_his_insu_dividesub,indis_demo3,预留,预留字段3,N
+医保,ods_his_insu_dividesub,indis_demo4,预留,预留字段4,N
+医保,ods_his_insu_dividesub,indis_demo5,预留,预留字段5,N
+医保,ods_his_insu_icdcontrast,inict_his_dr,INICT_His_Dr,HIS诊断，关联 ods_his_mrc_icddx.MRCID_RowId,N
+医保,ods_his_insu_icdcontrast,inict_hiscode,INICT_HisCode,HIS ICD编码,N
+医保,ods_his_insu_icdcontrast,inict_hisdesc,INICT_HisDesc,HIS诊断名称,N
+医保,ods_his_insu_icdcontrast,inict_insu_dr,INICT_Insu_Dr,医保诊断指针（关联ods_his_insu_diagnosis.indis_rowid）,N
+医保,ods_his_insu_icdcontrast,inict_insucode,INICT_InsuCode,医保ICD编码,N
+医保,ods_his_insu_icdcontrast,inict_insudesc,INICT_InsuDesc,医保诊断名称,N
+医保,ods_his_insu_icdcontrast,inict_dictype,INICT_DicType,字典类型,N
+医保,ods_his_insu_icdcontrast,inict_activedate,INICT_ActiveDate,生效日期,N
+医保,ods_his_insu_icdcontrast,inict_user_dr,INICT_User_Dr,用户，关联 ods_his_ss_user.SSUSR_RowId,N
+医保,ods_his_insu_icdcontrast,inict_date,INICT_Date,记录日期,N
+医保,ods_his_insu_icdcontrast,inict_time,INICT_Time,记录时间,N
+医保,ods_his_insu_icdcontrast,inict_xstring01,INICT_XString01,扩展字符串01（测试数据） (ALL NULL),N
+医保,ods_his_insu_icdcontrast,inict_xstring02,INICT_XString02,扩展字符串02（全1） (Almost NULL),N
+医保,ods_his_insu_diagnosis,indis_srrj2,INDIS_srrj2,收入数据字典编码2 (ALL NULL),N
+医保,ods_his_insu_diagnosis,indis_cate,INDIS_Cate,类别 (ALL NULL),N
+医保,ods_his_insu_diagnosis,indis_user_dr,INDIS_User_Dr,用户 (ALL NULL)，关联 ods_his_ss_user.SSUSR_RowId,N
+医保,ods_his_insu_diagnosis,indis_addip,INDIS_ADDIP,附加IP (ALL NULL),N
+医保,ods_his_insu_diagnosis,indis_xstring04,INDIS_XString04,扩展字符串04 (ALL NULL),N
+医保,ods_his_insu_diagnosis,indis_xstring10,INDIS_XString10,扩展字符串10（全#）,N
+医保,ods_his_insu_icdcontrast,inict_addip,INICT_ADDIP,附加IP (ALL NULL),N
+医保,ods_his_insu_icdcontrast,inict_unique,INICT_Unique,唯一标识 (ALL NULL),N
+医保,ods_his_insu_icdcontrast,inict_xstring03,INICT_XString03,扩展字符串03 (ALL NULL),N
+医保,ods_his_insu_icdcontrast,inict_xstring04,INICT_XString04,扩展字符串04 (ALL NULL),N
+医保,ods_his_insu_icdcontrast,inict_xstring05,INICT_XString05,扩展字符串05 (ALL NULL),N
+医嘱,ods_his_oe_ordexec,oeore_rowid,主键ID,主键,N
+医嘱,ods_his_oec_orderstatus,OSTAT_RowId,RowID,主键,N
+医嘱,ods_his_oe_ordexec,oeore_ctuom_dr,单位,单位 (Almost NULL)指针→ods_his_ct_uom.ctuom_rowid,N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_oeore_dr,主表指针,医嘱执行主表指针,N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_oeore_date,医嘱明细,医嘱执行日期,N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_ssuser_dr,执行用户,执行用户指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_OEORI_Dr,表oe_orditem的指针,医嘱项指针,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestCtcp_Dr,置皮试结果人,皮试结果登记人指针→ods_his_ct_careprov.ctpcp_rowid,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestDate,置皮试结果日期,皮试结果日期,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestTime,置皮试结果时间,皮试结果时间,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_PAALG_Dr,过敏表指针,过敏记录 (Almost NULL)指针→ods_his_pa_allergy.alg_rowid,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_RefundAuditUser_Dr,退费审核用户,退费审核用户指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_RefundReason,退费审核原因,退费原因,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_RefAuditLoc_DR,退费审核科室,退费审核科室指针→ods_his_ct_loc.ctloc_rowid,N
+医嘱,ods_his_dhc_userfavitems,fav_type,项目类型,项目类型（全ARCOS）,N
+医嘱,ods_his_dhc_userfavitems,fav_user_dr,用户,用户指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_userfavitems,fav_dep_dr,使用科室,使用科室指针,N
+医嘱,ods_his_oe_ordexec,oeore_oeori_parref,医嘱明细,医嘱明细引用,N
+医嘱,ods_his_oe_ordexec,oeore_childsub,New Key,子序号,N
+医嘱,ods_his_oe_ordexec,oeore_order_status_dr,医嘱执行状态 16,医嘱执行状态指针,N
+医嘱,ods_his_oe_ordexec,oeore_billed,账单状态 6,账单状态,N
+医嘱,ods_his_oe_ordexec,oeore_xdate,注销日期 12,注销日期,N
+医嘱,ods_his_oe_ordexec,oeore_xtime,注销时间 14,注销时间,N
+医嘱,ods_his_oe_ordexec,oeore_exstdate,要求执行日期 1,要求执行日期,N
+医嘱,ods_his_oe_ordexec,oeore_exsttime,要求执行时间 2,要求执行时间,N
+医嘱,ods_his_oe_ordexec,oeore_phqtyord,数量,医嘱数量,N
+医嘱,ods_his_oec_ordercategory,orcat_code,代码,医嘱类别代码,N
+医嘱,ods_his_oec_ordercategory,orcat_desc,描述,医嘱类别描述,N
+医嘱,ods_his_oec_ordercategory,orcat_repeatinorder,重复医嘱,是否允许重复医嘱（全N）,N
+医嘱,ods_his_oec_orderstatus,OSTAT_Code,代码,订单状态代码,N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_printed,打印标志,打印标志 (ALL NULL),N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_printuser_dr,打印用户,打印用户 (ALL NULL)指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_printdate,打印日期,打印日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_ordexec,dhcore_printtime,打印日期,打印时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DisconUser_Dr,停止医嘱处理人,停止医嘱处理人 (ALL NULL)指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DisconDate,停止医嘱处理日期,停止医嘱日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DisconTime,停止医嘱处理时间,停止医嘱时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_MedAuditUser_Dr,领药审核人,领药审核人 (ALL NULL)指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_MedAuditDate,领药审核日期,领药审核日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_MedAuditTime,领药审核时间,领药审核时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DispTimeList,发药时间列表,发药时间列表 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestAuditCtcp_Dr,皮试结果审核人,皮试审核人 (ALL NULL)指针→ods_his_ct_careprov.ctpcp_rowid,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestAuditDate,皮试结果审核日期,皮试审核日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_SkinTestAuditTime,皮试结果审核时间,皮试审核时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_LISReport_DR,接收第三方报告状态,第三方报告状态 (ALL NULL)指针,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_Approved,记账/医保审核状态,记账/医保审核状态 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedUser_dr,记账/医保审核人,记账/医保审核人 (ALL NULL)指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedDate,记账/医保审核日期,记账审核日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedTime,记账/医保审核时间,记账审核时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedPercent,记账审核比例,记账审核比例 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedLimit,记账审核限额,记账审核限额 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApprovedFlag,记账审核类型,记账审核类型 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ApproveType,医保需审类型,医保需审类型 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ConfirmFlag,财务审核标志,财务审核标志 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ConfirmDate,财务审核日期,财务审核日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ConfirmTime,财务审核时间,财务审核时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_ConfirmUser,财务审核人,财务审核人 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_Paadm_dr,就诊,就诊 (ALL NULL)指针→ods_his_pa_adm.PAADM_RowID,N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DoctorConfirmFlag,科室审核标志,科室审核标志 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DoctorConfirmDate,科室审核日期,科室审核日期 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DoctorConfirmTime,科室审核时间,科室审核时间 (ALL NULL),N
+医嘱,ods_his_dhc_oe_orditem,DHCORI_DoctorConfirmUser_Dr,科室审核人,科室审核人 (ALL NULL)指针→ods_his_ss_user.SSUSR_RowId,N
+医嘱,ods_his_dhc_userfavitems,fav_other,其他使用,其他用途 (ALL NULL),N
+医嘱,ods_his_dhc_userfavitems,fav_contraltype,使用类型,使用类型 (ALL NULL),N
+医嘱,ods_his_oec_ordercategory,orcat_orderseqno,医嘱顺序号,医嘱顺序号 (ALL NULL),N
+医嘱,ods_his_oec_ordercategory,orcat_iconname,Icon Name,图标名称 (ALL NULL),N
+医嘱,ods_his_oec_ordercategory,orcat_iconpriority,Icon Priority,图标优先级 (ALL NULL),N
+医技检查(RIS),ods_his_dhcexaborough,exabarrivesttmin,报到开始提前分钟数,报到开始提前分钟数（全30）,N
+医技检查(RIS),ods_his_dhcexaborough,exabregenquenoflag,报到重写生成序号,报到重写序号标志,N
+医技检查(RIS),ods_his_dhcexaborough,exabarriveendmin,报到截至提前分钟数,报到截至提前分钟数 (ALL NULL),N
+医技检查(RIS),ods_his_dhcexaborough,exabqueprtspacenor,队列优先病人间隔普通病人,队列优先病人间隔普通病人 (ALL NULL),N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_formrec_dr,\t表单填写id\t\t,表单填写指针,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_reptype_dr,\t报告类型id\t\t,报告类型指针,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repstaus_dr,\t报告状态ID\t\t\t,报告状态指针,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repdate,\t报告日期,报告日期,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_reptime,\t报告时间,报告时间,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repuser_dr,\t上报人,上报人指针,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_reploc_dr,\t上报科室,上报科室指针,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repimpflag,\t重点标记,重点标记,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patid,\t患者ID(登记号),患者登记号,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_adm,\t就诊id,就诊ID,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patname,\t患者姓名,患者姓名,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patsex,\t患者性别,患者性别,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patage,\t患者年龄,患者年龄,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_admno,\t病案号,病案号,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patdiag,\t病人诊断,病人诊断,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_hospadmdate,\t入院日期,入院日期,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_occurdate,\t发生日期,发生日期,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_occurtime,\t发生时间,发生时间,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_occurloc,\t发生科室,发生科室ID,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repusertitle,\t填报人职称,填报人职称,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repuseworyears,\t填报人工作年限,填报人工作年限,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repsubtype,\t报告类型子类描述,报告类型子类,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_auditdate,\t审批日期,审批日期,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_audittime,\t审批时间,审批时间,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_replevel,\t不良事件级别,不良事件级别,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repinjsev,\t伤害严重度,伤害严重度,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_admtype,\t就诊形式,就诊形式,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_patbedno,\t床号,床号,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_hospadmtime,\t入院时间,入院时间,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repstaus,\t报告状态,报告状态,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_evaldate,压疮高风险评估日期,压疮评估日期,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_evaltime,压疮高风险评估,压疮评估时间,N
+医疗质量与不良事件,ods_his_dhc_advmaster,adv_repward_dr,病区ID,病区指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_papmi_dr,来诊病人 PCL_PAPMI_Dr,患者指针→ods_his_pa_patmas.PAPMI_RowId,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_reg_dr,急诊登记 PCL_Reg_Dr,急诊登记指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_creator_dr,分诊护士 PCL_Creator_Dr,分诊护士指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_createdate,分诊日期 PCL_CreateDate,分诊日期,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_createtime,分诊时间 PCL_CreateTime,分诊时间,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_reclevel,推荐分级 PCL_RecLevel,推荐分级,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_nurselevel,护士分级 PCL_NurseLevel,护士分级,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_nurrea_dr,护士分级原因 PCL_NurRea_Dr,分级原因指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_area,去向分区 PCL_Area,去向分区,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_loc_dr,分诊科室 PCL_Loc_Dr,分诊科室指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_againflag,重返标识 PCL_AgainFlag,重返标志,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_batchflag,成批就诊 PCL_BatchFlag,成批就诊标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_his_dr,既往史 PCL_His_Dr,既往史指针（全2）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_sou_dr,病人来源 PCL_Sou_Dr,病人来源指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_admway_dr,来诊方式 PCL_AdmWay_Dr,来诊方式指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_aw_dr,意识状态 PCL_Aw_Dr,意识状态指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_screenflag,筛查 PCL_ScreenFlag,筛查标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_hisdrug,用药情况 PCL_HisDrug,用药情况（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_material,辅助物 PCL_Material,辅助物（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_symdesc,症状描述 PCL_SymDesc,症状描述,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_combflag,复合伤 PCL_CombFlag,复合伤标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_ecgflag,ECG PCL_ECGFlag,心电图标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_poisonflag,中毒 PCL_PoisonFlag,中毒标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_oxygenflag,吸氧 PCL_OxygenFlag,吸氧标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_pataskflag,请假 PCL_PatAskFlag,请假标志（全N）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_other,其它 PCL_Other,其他,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_pattype_dr,特殊人群ID PCL_PatType_Dr,特殊人群 (Almost NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_toloc_dr,指向科室ID PCL_ToLoc_Dr,目标科室指针（全0）,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_ward_dr,抢救病区,抢救病区指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_notes,备注 PCL_Notes,备注,N
+急诊与会诊,ods_his_dhc_empatchkadm,pca_chk_dr,预检表 PCA_Chk_Dr,预检表指针,N
+急诊与会诊,ods_his_dhc_empatchkadm,pca_adm_dr,时间 PCA_Adm_Dr,就诊指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_batchnum,成批就诊人数 PCL_BatchNum,成批就诊人数 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_hisdrugdesc,用药情况描述 PCL_HisDrugDesc,用药情况描述 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_materialdesc,辅助物描述 PCL_MaterialDesc,辅助物描述 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_sign_dr,生命体征 PCL_Sign_Dr,生命体征 (ALL NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_sym_dr,症状表 PCL_Sym_Dr,症状 (ALL NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_painflag,疼痛 PCL_PainFlag,疼痛标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_painlev,疼痛分级 PCL_PainLev,疼痛分级 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_painrange,疼痛范围 PCL_PainRange,疼痛范围 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_paindate,疼痛日期 PCL_PainDate,疼痛日期 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_paintime,疼痛时间 PCL_PainTime,疼痛时间 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_adm_dr,就诊ID PCL_Adm_Dr,就诊 (ALL NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_wound,伤口：,伤口 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_part,部位,部位 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_partners_dr,陪送人员ID PCL_Partners_Dr,陪送人员 (ALL NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_partnersinfo,陪送人员备注 PCL_PartnersInfo,陪送人员备注 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_seqno,序列号,序列号 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_gcsflag,格拉斯哥,格拉斯哥评分标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_aisflag,创伤评分,创伤评分标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_mutipleflag,多发伤,多发伤标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_tootherhosp,转院名称,转院名称 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_grouphurt_dr,群伤管理ID  PCL_GroupHurt_Dr,群伤管理 (ALL NULL)指针,N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_diagflag,诊断证明 PCL_DiagFlag,诊断证明标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_dieflag,死亡证明 PCL_DieFlag,死亡证明标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_obeyord,遵医嘱,遵医嘱 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_fallflag,坠跌评分 PCL_FallFlag,坠跌评分标志 (ALL NULL),N
+急诊与会诊,ods_his_dhc_empatchecklev,pcl_conemflag,方便急诊 PCL_ConEmFlag,方便急诊标志 (ALL NULL),N
+患者建档与就诊,ods_his_pac_ward,ward_roomdr,房间,房间 (ALL NULL)指针→ods_his_pac_room.room_rowid,Y
+患者建档与就诊,ods_his_pac_bloodtype,bldt_rowid,标识号,主键,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_paadm_dr,PAAdm Reference,就诊指针，关联 ods_his_pa_adm.PAADM_RowID,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_visitstatus,AVS_VisitStatus,就诊状态,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_date,AVS_Date,状态日期,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_time,AVS_Time,状态时间,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_user_dr,AVS_User_DR,操作人指针→ods_his_ss_user.SSUSR_RowId,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_location,AVS_Location,地点,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_createdate,AVS_CreateDate,创建日期,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_createtime,AVS_CreateTime,创建时间,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_createuser,AVS_CreateUser,创建人,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_ward_dr,AVS_Ward_Dr,病区指针→ods_his_pac_ward.ward_rowid,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_code,DHC VisitStatus Code,就诊状态代码,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_desc,DHC VisitStatus Description,就诊状态描述,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_episodetype,Admission Type of VisitStatue,就诊类型（全E）,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_episodestatus,Episode Visitor Status,就诊状态值（全1）,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_datefrom,PVS_DateFrom,生效日期,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_doctoraccess,PVS_DoctorAccess,医生访问,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_nurseaccess,PVS_NurseAccess,护士访问,N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_previsitstat_dr,PVS_PreVisitStat_Dr,前置就诊状态指针,N
+患者建档与就诊,ods_his_dhc_patlisttype,dhc_pattypecolorcode,标签背景色,标签颜色代码,N
+患者建档与就诊,ods_his_dhc_patlisttype,dhc_pattypecolordesc,标签背景色,标签颜色描述,N
+患者建档与就诊,ods_his_dhc_specpat,dhcsp_type_dr,类型,类型指针,N
+患者建档与就诊,ods_his_dhc_specpat,dhcsp_createuser_dr,创建人,创建人指针→ods_his_ss_user.SSUSR_RowId,N
+患者建档与就诊,ods_his_dhc_specpat,dhcsp_updateuser_dr,更新人,更新人指针→ods_his_ss_user.SSUSR_RowId,N
+患者建档与就诊,ods_his_pac_bloodtype,bldt_code,病人血型代码,血型代码,N
+患者建档与就诊,ods_his_pac_bloodtype,bldt_desc,病人血型描述,血型描述,N
+患者建档与就诊,ods_his_pac_ward,ward_code,代码,病区代码,N
+患者建档与就诊,ods_his_pac_ward,ward_desc,描述,病区名称,N
+患者建档与就诊,ods_his_pac_ward,ward_singleroom,单一房间,单一房间（全N）,N
+患者建档与就诊,ods_his_pac_ward,ward_locationdr,在科室表RowID,科室地点指针→ods_his_ct_loc.ctloc_rowid,N
+患者建档与就诊,ods_his_dhc_admvisitstatus,avs_note,AVS_Note,备注 (ALL NULL),N
+患者建档与就诊,ods_his_dhc_pacvisitstatus,pvs_dateto,PVS_DateTo,截止日期 (ALL NULL),N
+患者建档与就诊,ods_his_dhc_patlisttype,dhc_pattypeexeccode,控制点执行代码,控制点执行代码 (ALL NULL),N
+患者建档与就诊,ods_his_dhc_specpat,dhcsp_no,登记号,登记号 (ALL NULL),N
+成本核算与绩效,ods_his_dhc_mripdetail,ipde_rowid,Row id,主键,N
+成本核算与绩效,ods_his_dhc_workload,workload_papmi_dr,PA_PatMas,患者指针→ods_his_pa_patmas.PAPMI_RowId,N
+成本核算与绩效,ods_his_hrp_workload,workload_papmi_dr,PA_PatMas,患者指针→ods_his_pa_patmas.PAPMI_RowId,N
+成本核算与绩效,ods_his_dhc_mripdetail,ipde_paadm_dr,病人ID,患者就诊指针,N
+成本核算与绩效,ods_his_dhc_mripdetail,ipde_type,类型,明细类型,N
+成本核算与绩效,ods_his_dhc_mripdetail,ipde_mripday_dr,DHCMRIPDAY表ID,住院日指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_recdep_dr,执行科室CT_Loc,执行科室指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_itemord_dr,医嘱项,医嘱项指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_resdep_dr,病人科室CT_Loc,病人科室指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_statdate,插入数据日期,插入日期,N
+成本核算与绩效,ods_his_dhc_workload,workload_itemcat_dr,医嘱子类,医嘱子类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_billgrp_dr,帐单大类ARC_BillGrp,账单大类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_billsub_dr,帐单子类ARC_BillSub,账单子类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_paadm_dr,Pa_adm,就诊指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_quantity,医嘱数量,数量,N
+成本核算与绩效,ods_his_dhc_workload,workload_resdoc_dr,下医嘱医生CT_CareProv,下医嘱医生指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_arpbl_dr,帐单号DHC_PatientBill,账单指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_oeori_dr,医嘱OE_OrdItem,医嘱源指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_taritem_dr,收费项目DHC_TarItem,收费项目指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_patdep_dr,下医嘱科室CT_Loc,下医嘱科室指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_patward_dr,病人病区CT_Loc,病人病区指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_patdoc_dr,病人医生CT_CareProv,病人医生指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_tarac_dr,会计分类DHC_TarAcctCate,会计分类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_tarec_dr,核算分类DHC_TarEMCCate,核算分类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_taric_dr,住院分类DHC_TarInpatCate,住院分类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_tarmc_dr,病案分类DHC_TarMRCate,病案分类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_tarout_dr,门诊分类DHC_TarOutpatCate,门诊分类指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_tarsc_dr,DHC_TarSubCate,收费子类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_recdep_dr,执行科室CT_Loc,执行科室指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_itemord_dr,医嘱项,医嘱项指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_resdep_dr,病人科室CT_Loc,病人科室指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_statdate,插入数据日期,插入日期,N
+成本核算与绩效,ods_his_hrp_workload,workload_itemcat_dr,医嘱子类,医嘱子类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_billgrp_dr,帐单大类ARC_BillGrp,账单大类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_billsub_dr,帐单子类ARC_BillSub,账单子类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_paadm_dr,Pa_adm,就诊指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_quantity,医嘱数量,数量,N
+成本核算与绩效,ods_his_hrp_workload,workload_resdoc_dr,下医嘱医生CT_CareProv,下医嘱医生指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_arpbl_dr,帐单号DHC_PatientBill,账单指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_oeori_dr,医嘱OE_OrdItem,医嘱源指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_taritem_dr,收费项目DHC_TarItem,收费项目指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_patdep_dr,下医嘱科室CT_Loc,下医嘱科室指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_patward_dr,病人病区CT_Loc,病人病区指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_patdoc_dr,病人医生CT_CareProv,病人医生指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_tarac_dr,会计分类DHC_TarAcctCate,会计分类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_tarec_dr,核算分类DHC_TarEMCCate,核算分类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_taric_dr,住院分类DHC_TarInpatCate,住院分类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_tarmc_dr,病案分类DHC_TarMRCate,病案分类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_tarout_dr,门诊分类DHC_TarOutpatCate,门诊分类指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_tarsc_dr,DHC_TarSubCate,收费子类指针,N
+成本核算与绩效,ods_his_lbl_ks_income,adm_type,就诊类型,就诊类型（全E）,N
+成本核算与绩效,ods_his_lbl_ks_income,tar_ac_name,收费项目会计费用大类名称,会计费用大类名称,N
+成本核算与绩效,ods_his_lbl_ks_income,yyyy,年,年（全2023）,N
+成本核算与绩效,ods_his_qzfs_ks_income,tar_ac_name,收费项目会计费用大类名称,会计费用大类名称,N
+成本核算与绩效,ods_his_qzfs_ks_income,yyyy,年,年（全2023）,N
+成本核算与绩效,ods_his_qzfs_ksz_income,tar_ac_name,收费项目会计费用大类名称,会计费用大类名称,N
+成本核算与绩效,ods_his_qzfs_ksz_income,yyyy,年,年（全2023）,N
+成本核算与绩效,ods_his_dhc_workload,workload_recdoc_dr,执行医生CT_CareProv,执行医生 (ALL NULL)指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_casheri_dr,SS_User,住院收费员 (ALL NULL)指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_cashero_dr,SS_User,门诊收费员 (ALL NULL)指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_holddep_dr,CT_Loc,挂起科室 (ALL NULL)指针,N
+成本核算与绩效,ods_his_dhc_workload,workload_holddoc_dr,CT_CareProv,挂起医生 (ALL NULL)指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_recdoc_dr,执行医生CT_CareProv,执行医生 (ALL NULL)指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_casheri_dr,SS_User,住院收费员 (ALL NULL)指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_cashero_dr,SS_User,门诊收费员 (ALL NULL)指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_holddep_dr,CT_Loc,挂起科室 (ALL NULL)指针,N
+成本核算与绩效,ods_his_hrp_workload,workload_holddoc_dr,CT_CareProv,挂起医生 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_adm_dr,OPA_Adm_Dr,就诊指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patdept_dr,OPA_PatDept_Dr,患者科室指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_anaest_dr,OPA_Anaest_Dr,麻醉医生指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_oproom_dr,OPA_OpRoom_Dr,手术室指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_seq,OPA_Seq,台次序号,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_startdate,OPA_StartDate,排程开始日期,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_enddate,OPA_EndDate,排程结束日期,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_starttime,OPA_StartTime,排程开始时间,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_endtime,OPA_EndTime,排程结束时间,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_appctcp_dr,OPA_AppCtcp_Dr,申请科室指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_appdate,OPA_AppDate,申请日期,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_apptime,OPA_AppTime,申请时间,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_status,OPA_Status,排程状态,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_collectedstatus,OPA_CollectedStatus,采集状态（全N）,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_bloodtype_dr,OPA_BloodType_Dr,血型指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_isolated,OPA_Isolated,隔离标志 (Almost NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_ward_dr,OPA_Ward_Dr,病区指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_prepareblood,OPA_PrepareBlood,备血标志 (Almost NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_useselfblood,OPA_UseSelfBlood,使用自体血标志 (Almost NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_excirculation,OPA_ExCirculation,体外循环标志（全N） (Almost NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_estioperduration,OPA_EstiOperDuration,预计手术时长,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_apploc_dr,OPA_AppLoc_Dr,申请地点指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patstatus,OPA_PatStatus,患者状态 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_auditstatus,OPA_AuditStatus,审核状态 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_arrangeuser_dr,OPA_ArrangeUser_Dr,排程人 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_arrangedate,OPA_ArrangeDate,排程日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_arrangetime,OPA_ArrangeTime,排程时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_memo,OPA_Memo,备注 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_oplevel_dr,OPA_OpLevel_Dr,手术级别 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_anaeffect,OPA_AnaEffect,麻醉效果 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_miniinvasive,OPA_MiniInvasive,微创标志 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patheight,OPA_PatHeight,患者身高 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patweight,OPA_PatWeight,患者体重 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_rhbloodtype,OPA_RHBloodType,Rh血型 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preandrug,OPA_PreAnDrug,麻醉前用药 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_instrument_dr,OPA_Instrument_Dr,手术器械 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_addinstrument,OPA_AddInstrument,追加器械 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_returnreason_dr,OPA_ReturnReason_Dr,退回原因 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_prediscussdate,OPA_PreDiscussDate,术前讨论日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_transfermeans,OPA_TransferMeans,转运方式 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_needscrubnurse,OPA_NeedScrubNurse,需洗手护士 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_seqnote,OPA_SeqNote,台次说明 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_opdocnote,OPA_OpDocNote,手术医生说明 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_andocnote,OPA_AnDocNote,麻醉医生说明 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_needanaesthetist,OPA_NeedAnaesthetist,需麻醉医师 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_psychosis,OPA_Psychosis,精神疾病 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_unplanedoperation,OPA_UnPlanedOperation,非计划手术 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacubed_dr,OPA_PacuBed_Dr,PACU床位 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_anadoctorordered,OPA_AnaDoctorOrdered,麻醉医生已安排 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_ananurseordered,OPA_AnaNurseOrdered,麻醉护士已安排 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_opnurseordered,OPA_OpNurseOrdered,手术护士已安排 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_scrubnursenote,OPA_ScrubNurseNote,洗手护士备注 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_circulnursenote,OPA_CirculNurseNote,巡回护士备注 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_medinfect,OPA_MedInfect,院内感染情况 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_navigation,OPA_Navigation,手术导航 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_freezingslice,OPA_FreezingSlice,冰冻切片 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pathologsection,OPA_PathologSection,病理切片 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_docarrivetime,OPA_DocArriveTime,医生到达时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_operdelaynote,OPA_OperDelayNote,手术延误说明 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paillness,OPA_PAIllness,术前评估-疾病 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panervoussystem,OPA_PANervousSystem,术前评估-神经系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panervsystemother,OPA_PANervSystemOther,术前评估-神经系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_parespsystem,OPA_PARespSystem,术前评估-呼吸系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pasmokefreq,OPA_PASmokeFreq,术前评估-吸烟频率 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pasmokeduration,OPA_PASmokeDuration,术前评估-吸烟年限 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_parespsystemother,OPA_PARespSystemOther,术前评估-呼吸系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacirculatorysystem,OPA_PACirculatorySystem,术前评估-循环系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacardiacrhythm,OPA_PACardiacRhythm,术前评估-心律 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pahypertension,OPA_PAHypertension,术前评估-高血压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacirculsystemother,OPA_PACirculSystemOther,术前评估-循环系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paendocrinesystem,OPA_PAEndocrineSystem,术前评估-内分泌系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_painsulin,OPA_PAInsulin,术前评估-胰岛素使用 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paaldosterone,OPA_PAAldosterone,术前评估-醛固酮 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pahypothyroid,OPA_PAHypothyroid,术前评估-甲状腺功能减退 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paendosystemother,OPA_PAEndoSystemOther,术前评估-内分泌系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamouth,OPA_PAMouth,术前评估-口腔 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patongue,OPA_PATongue,术前评估-舌 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pajaw,OPA_PAJaw,术前评估-颌 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamouthother,OPA_PAMouthOther,术前评估-口腔其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papharynx,OPA_PAPharynx,术前评估-咽部 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patonsilhyper,OPA_PATonsilHyper,术前评估-扁桃体肥大 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papharynxother,OPA_PAPharynxOther,术前评估-咽部其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paneck,OPA_PANeck,术前评估-颈部 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paneckother,OPA_PANeckOther,术前评估-颈部其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paskin,OPA_PASkin,术前评估-皮肤 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paskinother,OPA_PASkinOther,术前评估-皮肤其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panose,OPA_PANose,术前评估-鼻 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panoseother,OPA_PANoseOther,术前评估-鼻其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamuscularsystem,OPA_PAMuscularSystem,术前评估-肌肉系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamuscularsystemother,OPA_PAMuscularSystemOther,术前评估-肌肉系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_padigestivesystem,OPA_PADigestiveSystem,术前评估-消化系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paliver,OPA_PALiver,术前评估-肝 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paspleen,OPA_PASpleen,术前评估-脾 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_padigestsystemother,OPA_PADigestSystemOther,术前评估-消化系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabonesystem,OPA_PABoneSystem,术前评估-骨骼系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabonesystemother,OPA_PABoneSystemOther,术前评估-骨骼系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabloodsystem,OPA_PABloodSystem,术前评估-血液系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabloodsystemother,OPA_PABloodSystemOther,术前评估-血液系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pagenitalsystem,OPA_PAGenitalSystem,术前评估-生殖系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pagenitalsystemother,OPA_PAGenitalSystemOther,术前评估-生殖系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paurinarysystem,OPA_PAUrinarySystem,术前评估-泌尿系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paurinarysystemother,OPA_PAUrinarySystemOther,术前评估-泌尿系统其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paothersystem,OPA_PAOtherSystem,术前评估-其他系统 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paothersystemother,OPA_PAOtherSystemOther,术前评估-其他系统补充 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papreanop,OPA_PAPreAnop,术前评估-既往麻醉手术 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papreanopother,OPA_PAPreAnopOther,术前评估-既往麻醉手术其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papreallergy,OPA_PAPreAllergy,术前评估-过敏史 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papreallergyother,OPA_PAPreAllergyOther,术前评估-过敏史其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurdrug,OPA_PACurDrug,术前评估-当前用药 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurdrugother,OPA_PACurDrugOther,术前评估-当前用药其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pafamily,OPA_PAFamily,术前评估-家族史 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pafamilyother,OPA_PAFamilyOther,术前评估-家族史其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pasocial,OPA_PASocial,术前评估-社会史 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pasocialother,OPA_PASocialOther,术前评估-社会史其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurcondition,OPA_PACurCondition,术前评估-当前状况 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurconditionother,OPA_PACurConditionOther,术前评估-当前状况其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paphyexam,OPA_PAPhyExam,术前评估-体格检查 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paheartrate,OPA_PAHeartRate,术前评估-心率 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patemp,OPA_PATemp,术前评估-体温 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabpsystolic,OPA_PABPSystolic,术前评估-收缩压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pabpdiastolic,OPA_PABPDiastolic,术前评估-舒张压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paresprate,OPA_PARespRate,术前评估-呼吸频率 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paconsciousness,OPA_PAConsciousness,术前评估-意识 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamouthopen,OPA_PAMouthOpen,术前评估-张口度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamallampaticlass,OPA_PAMallampatiClass,术前评估-马氏评分 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pathyromentaldistance,OPA_PAThyromentalDistance,术前评估-甲颏距离 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pateeth,OPA_PATeeth,术前评估-牙齿 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pateethdetail,OPA_PATeethDetail,术前评估-牙齿明细 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paheadneck,OPA_PAHeadNeck,术前评估-头颈部 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paneckforwardflexangle,OPA_PANeckForwardFlexAngle,术前评估-颈部前屈角度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paneckbackflexangle,OPA_PANeckBackFlexAngle,术前评估-颈部后伸角度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_parespiration,OPA_PARespiration,术前评估-呼吸 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacardiovascular,OPA_PACardiovascular,术前评估-心血管 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_palung,OPA_PALung,术前评估-肺 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panerve,OPA_PANerve,术前评估-神经 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paupperlimb,OPA_PAUpperLimb,术前评估-上肢 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_palowerlimb,OPA_PALowerLimb,术前评估-下肢 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paallen,OPA_PAAllen,术前评估-Allen试验 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paperipheralvein,OPA_PAPeripheralVein,术前评估-外周静脉 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paspine,OPA_PASpine,术前评估-脊柱 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paorganother,OPA_PAOrganOther,术前评估-器官其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paphyexamother,OPA_PAPhyExamOther,术前评估-体格检查其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paresptractclass,OPA_PARespTractClass,术前评估-气道分级 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_padyspneaclass,OPA_PADyspneaClass,术前评估-呼吸困难分级 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paintubatdiffcult,OPA_PAIntubatDiffcult,术前评估-插管困难 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_panyha,OPA_PANYHA,术前评估-纽约心脏病协会分级 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paanaclass,OPA_PAAnaClass,术前评估-麻醉分级 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paanaesttype,OPA_PAAnaestType,术前评估-麻醉类型 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pamonitoritem,OPA_PAMonitorItem,术前评估-监测项目 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paanaspecificapply,OPA_PAAnaSpecificApply,术前评估-麻醉特殊申请 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paplan,OPA_PAPlan,术前评估-麻醉计划 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_padiffcultprevent,OPA_PADiffcultPrevent,术前评估-困难预防 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paexam,OPA_PAExam,术前评估-检查 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paekg,OPA_PAEKG,术前评估-心电图 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacardiaccatheter,OPA_PACardiacCatheter,术前评估-心导管 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paechocardiogram,OPA_PAEchocardiogram,术前评估-超声心动图 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paxray,OPA_PAXRay,术前评估-X线 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pact,OPA_PACT,术前评估-CT (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paultrsonic,OPA_PAUltrsonic,术前评估-超声 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pavascularultrasonic,OPA_PAVascularUltrasonic,术前评估-血管超声 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paangiography,OPA_PAAngiography,术前评估-血管造影 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_papulmonaryfunctest,OPA_PAPulmonaryFuncTest,术前评估-肺功能检查 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_paexamother,OPA_PAExamOther,术前评估-检查其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patest,OPA_PATest,术前评估-化验 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestother,OPA_PATestOther,术前评估-化验其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestwbc,OPA_PATestWBC,术前评估-白细胞 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestrbc,OPA_PATestRBC,术前评估-红细胞 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthb,OPA_PATestHB,术前评估-血红蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthct,OPA_PATestHCT,术前评估-红细胞压积 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestplt,OPA_PATestPLT,术前评估-血小板 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestalt,OPA_PATestALT,术前评估-谷丙转氨酶 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestast,OPA_PATestAST,术前评估-谷草转氨酶 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesttp,OPA_PATestTP,术前评估-总蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestalb,OPA_PATestALB,术前评估-白蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesttbil,OPA_PATestTBIL,术前评估-总胆红素 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestalp,OPA_PATestALP,术前评估-碱性磷酸酶 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestglu,OPA_PATestGLU,术前评估-血糖 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestcrea,OPA_PATestCREA,术前评估-肌酐 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestbun,OPA_PATestBUN,术前评估-尿素氮 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestua,OPA_PATestUA,术前评估-尿酸 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestchol,OPA_PATestCHOL,术前评估-总胆固醇 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesttg,OPA_PATestTG,术前评估-甘油三酯 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthdlc,OPA_PATestHDLC,术前评估-高密度脂蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestldlc,OPA_PATestLDLC,术前评估-低密度脂蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestldh,OPA_PATestLDH,术前评估-乳酸脱氢酶 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestckmb,OPA_PATestCKMB,术前评估-肌酸激酶同工酶 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestlac,OPA_PATestLAC,术前评估-乳酸 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestk,OPA_PATestK,术前评估-血钾 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestna,OPA_PATestNa,术前评估-血钠 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestca,OPA_PATestCa,术前评估-血钙 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestcl,OPA_PATestCl,术前评估-血氯 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthbsag,OPA_PATestHBsAg,术前评估-乙肝表面抗原 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthbsab,OPA_PATestHBsAb,术前评估-乙肝表面抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthbeag,OPA_PATestHBeAg,术前评估-乙肝e抗原 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthbeab,OPA_PATestHBeAb,术前评估-乙肝e抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthbcab,OPA_PATestHBcAb,术前评估-乙肝核心抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthcvab,OPA_PATestHCVAb,术前评估-丙肝抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthivab,OPA_PATestHivAb,术前评估-艾滋抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesttpab,OPA_PATestTPAb,术前评估-梅毒抗体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestpt,OPA_PATestPT,术前评估-凝血酶原时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestpta,OPA_PATestPTA,术前评估-凝血酶原活动度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestptr,OPA_PATestPTR,术前评估-凝血酶原比值 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestinr,OPA_PATestINR,术前评估-国际标准化比值 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestaptt,OPA_PATestAPTT,术前评估-活化部分凝血活酶时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestfib,OPA_PATestFIB,术前评估-纤维蛋白原 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestddimer,OPA_PATestDDimer,术前评估-D二聚体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestfdp,OPA_PATestFDP,术前评估-纤维蛋白降解产物 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesturineglu,OPA_PATestUrineGLU,术前评估-尿糖 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesturineket,OPA_PATestUrineKET,术前评估-尿酮体 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesturinenpro,OPA_PATestUrineNPRO,术前评估-尿蛋白 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesturineph,OPA_PATestUrinePH,术前评估-尿pH (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesturineery,OPA_PATestUrineERY,术前评估-尿红细胞 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestph,OPA_PATestPH,术前评估-血pH (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestpco2,OPA_PATestPCO2,术前评估-二氧化碳分压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestpo2,OPA_PATestPO2,术前评估-氧分压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patesthco3,OPA_PATestHCO3,术前评估-碳酸氢根 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestbe,OPA_PATestBE,术前评估-碱剩余 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_patestso2,OPA_PATestSO2,术前评估-血氧饱和度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_analgesiaplan,OPA_AnalgesiaPlan,镇痛计划 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanavisit,OPA_PreAnaVisit,麻醉前访视 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanavisitother,OPA_PreAnaVisitOther,麻醉前访视其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_postanasum,OPA_PostAnaSum,麻醉后总结 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_postanasumother,OPA_PostAnaSumOther,麻醉后总结其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_postanavisit,OPA_PostAnaVisit,麻醉后访视 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_postanavisitother,OPA_PostAnaVisitOther,麻醉后访视其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_extubationdone,OPA_ExtubationDone,已拔管 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_extubindicate,OPA_ExtubIndicate,拔管指征 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_analgesia,OPA_Analgesia,镇痛 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_analgesiaother,OPA_AnalgesiaOther,镇痛其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_analgesiaestimate,OPA_AnalgesiaEstimate,镇痛评估 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuinadmission,OPA_PACUInAdmission,PACU入室 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuscoredetail,OPA_PACUScoreDetail,PACU评分明细 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuscoreval,OPA_PACUScoreVal,PACU评分值 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuvasscoredetail,OPA_PACUVasScoreDetail,PACU VAS评分明细 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuvasscoreval,OPA_PACUVasScoreVal,PACU VAS评分值 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuindate,OPA_PACUInDate,PACU入室日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuintime,OPA_PACUInTime,PACU入室时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuoutdate,OPA_PACUOutDate,PACU出室日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuouttime,OPA_PACUOutTime,PACU出室时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuduration,OPA_PACUDuration,PACU停留时长 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacudischctcp_dr,OPA_PACUDischCtcp_DR,PACU出室科室 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacunurse_dr,OPA_PACUNurse_Dr,PACU护士 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuconsciousness,OPA_PACUConsciousness,PACU意识 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurespiration,OPA_PACURespiration,PACU呼吸 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuextremitymove,OPA_PACUExtremityMove,PACU肢体活动 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuhemodynamics,OPA_PACUHemodynamics,PACU血流动力学 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuoxygensaturation,OPA_PACUOxygenSaturation,PACU血氧饱和度 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacurenal,OPA_PACURenal,PACU肾功能 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacunerve,OPA_PACUNerve,PACU神经 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacunausea,OPA_PACUNausea,PACU恶心 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuvomiting,OPA_PACUVomiting,PACU呕吐 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacutemperature,OPA_PACUTemperature,PACU体温 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacunote,OPA_PACUNote,PACU备注 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_pacuother,OPA_PACUOther,PACU其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_painfect,OPA_PAInfect,麻醉相关感染 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_painfectdispose,OPA_PAInfectDispose,感染处置 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_selfintroduce,OPA_SelfIntroduce,患者自述 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preoperpatteaching,OPA_PreOperPatTeaching,术前宣教 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_psychologicrelease,OPA_PsychologicRelease,心理疏导 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanadrug,OPA_PreAnaDrug,麻醉前用药情况 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_ansheetprintaudit,OPA_AnSheetPrintAudit,麻醉单打印审核 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_ansheeteditaudit,OPA_AnSheetEditAudit,麻醉单编辑审核 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_opersiteskin,OPA_OperSiteSkin,手术部位皮肤 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanavisitctcp_dr,OPA_PreAnaVisitCtcp_Dr,麻醉前访视科室 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanavisitdate,OPA_PreAnaVisitDate,麻醉前访视日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_preanavisittime,OPA_PreAnaVisitTime,麻醉前访视时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_opnurseordereddate,OPA_OpNurseOrderedDate,手术护士安排日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_opnurseorderedtime,OPA_OpNurseOrderedTime,手术护士安排时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_totalin,OPA_TotalIn,总入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_infusedelectrolyte,OPA_InfusedElectrolyte,电解质入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_infusednutrition,OPA_InfusedNutrition,营养入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_infusedsyntheticcolloids,OPA_InfusedSyntheticColloids,人工胶体入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_infusedtherapy,OPA_InfusedTherapy,治疗用药入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_infusedblood,OPA_InfusedBlood,血液入量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_allogeneicblood,OPA_AllogeneicBlood,异体血量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_autologousblood,OPA_AutologousBlood,自体血量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_salvagedblood,OPA_SalvagedBlood,回收血量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_redcells,OPA_RedCells,红细胞量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_plasma,OPA_Plasma,血浆量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_platelets,OPA_Platelets,血小板量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_coagulationfactor,OPA_CoagulationFactor,凝血因子量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_totalout,OPA_TotalOut,总出量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_urine,OPA_Urine,尿量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_lossblood,OPA_LossBlood,失血量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_drainage,OPA_Drainage,引流量 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_inareatemperature,OPA_InAreaTemperature,入室体温 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_inareabpsystolic,OPA_InAreaBPSystolic,入室收缩压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_inareabpdiastolic,OPA_InAreaBPDiastolic,入室舒张压 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_inareaheartrate,OPA_InAreaHeartRate,入室心率 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_inarearesprate,OPA_InAreaRespRate,入室呼吸频率 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_surgeonloc_dr,OPA_SurgeonLoc_Dr,手术地点 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_updatedate,OPA_UpdateDate,更新日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_updatetime,OPA_UpdateTime,更新时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careflush,OPA_CareFlush,护理冲管 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careflushother,OPA_CareFlushOther,护理冲管其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careplugger,OPA_CarePlugger,护理堵管 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_carepluggersite,OPA_CarePluggerSite,护理堵管部位 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careopervitalsign,OPA_CareOperVitalSign,护理术中生命体征 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careoperrecord,OPA_CareOperRecord,护理术中记录 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careoperrecordspecial,OPA_CareOperRecordSpecial,护理术中特殊记录 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careoperrecorddispose,OPA_CareOperRecordDispose,护理术中记录处置 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_careoperrecordother,OPA_CareOperRecordOther,护理术中记录其他 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countpreoperscrub_dr,OPA_CountPreOperScrub_Dr,术前洗手护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countpreopercircul_dr,OPA_CountPreOperCircul_Dr,术前巡回护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countpreoperdate,OPA_CountPreOperDate,术前计数日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countpreopertime,OPA_CountPreOperTime,术前计数时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countaddscrub_dr,OPA_CountAddScrub_Dr,追加洗手护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countaddcircul_dr,OPA_CountAddCircul_Dr,追加巡回护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countadddate,OPA_CountAddDate,追加计数日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countaddtime,OPA_CountAddTime,追加计数时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countunsewscrub_dr,OPA_CountUnSewScrub_Dr,未缝合洗手护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countunsewcircul_dr,OPA_CountUnSewCircul_Dr,未缝合巡回护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countunsewdate,OPA_CountUnSewDate,未缝合计数日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countunsewtime,OPA_CountUnSewTime,未缝合计数时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countsewedscrub_dr,OPA_CountSewedScrub_Dr,已缝合洗手护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countsewedcircul_dr,OPA_CountSewedCircul_Dr,已缝合巡回护士计数 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countseweddate,OPA_CountSewedDate,已缝合计数日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countsewedtime,OPA_CountSewedTime,已缝合计数时间 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countcorrect,OPA_CountCorrect,计数正确 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countnote,OPA_CountNote,计数备注 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countauditctcp_dr,OPA_CountAuditCTCP_Dr,计数审核科室 (ALL NULL)指针,N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countauditdate,OPA_CountAuditDate,计数审核日期 (ALL NULL),N
+手术麻醉,ods_his_dhc_an_oparrange,opa_countaudittime,OPA_CountAuditTime,计数审核时间 (ALL NULL),N
+挂号预约,ods_his_dhc_cardref,cf_accno_dr,帐户代码外键,账户指针,N
+挂号预约,ods_his_dhc_cardref,cf_idcardno,身份证号码,身份证号,N
+挂号预约,ods_his_dhc_cardref,cf_user_dr,发卡人,发卡人指针,N
+挂号预约,ods_his_dhc_cardref,cf_datefrom,Date,生效日期,N
+挂号预约,ods_his_dhcqueue,QueCompDr,叫号状态,叫号状态 (Almost NULL)指针,N
+挂号预约,ods_his_dhcqueue,QueDocDr,呼叫医生,呼叫医生指针,N
+挂号预约,ods_his_dhcqueue,QueMarkDr,号别,号别指针,N
+挂号预约,ods_his_dhcqueue,QuePersonId,病人指针,患者ID,N
+挂号预约,ods_his_dhcqueue,QueStateDr,排队状态,排队状态指针,N
+挂号预约,ods_his_dhcworkregreport,wr_admdep_dr,所挂科室,所挂科室指针,N
+挂号预约,ods_his_dhcworkregreport,wr_admdoc_dr,挂号医生,挂号医生指针,N
+挂号预约,ods_his_dhcworkregreport,wr_admreason_dr,病人类型,病人类型指针,N
+挂号预约,ods_his_dhcworkregreport,wr_countflag,挂号次数,挂号次数（全1）,N
+挂号预约,ods_his_dhcworkregreport,wr_flag1,预约标志,预约标志（全0）,N
+挂号预约,ods_his_dhcworkregreport,wr_paadm_dr,PA_Adm_rowid,就诊记录指针,N
+挂号预约,ods_his_dhcworkregreport,wr_regtype_dr,挂号类别,挂号类别指针（全0）,N
+挂号预约,ods_his_dhcworkregreport,wr_reguser,挂号员,挂号员指针,N
+挂号预约,ods_his_dhcworkregreport,wr_sqinv_dr,DHC_Sqinv_rowid,发票指针,N
+挂号预约,ods_his_dhcworkregreport,wr_statdate,记录插入表日期,记录插入日期,N
+挂号预约,ods_his_dhcworkregreport,wr_stattime,记录插入表时间,记录插入时间,N
+挂号预约,ods_his_dhc_cardref,cf_securityno,卡的安全号码,安全号码 (ALL NULL),N
+挂号预约,ods_his_dhc_cardref,cf_dateto,Date,截止日期 (ALL NULL),N
+挂号预约,ods_his_dhc_cardref,cf_cancleuser_dr,SS_User,取消人 (ALL NULL)指针,N
+挂号预约,ods_his_dhcworkregreport,wr_aamtratio,提成金额（科室）,提成金额（科室） (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_abook,实际病历本费用,实际病历本费用 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admaddress,地址,地址 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admage,年龄,年龄 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admcity,城市,城市 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admcityarea,区域,区域 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admreadm,初复诊,初复诊 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_admsource_dr,病人来源,病人来源 (ALL NULL)指针,N
+挂号预约,ods_his_dhcworkregreport,wr_appfee,预约费用,预约费用 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_appmethod,预约方式,预约方式 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_docamtratio,医生提成,医生提成 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_flag3,打折标志,打折标志 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_flag4,按号打折标志,按号打折标志 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_flag5,按金额打折标志,按金额打折标志 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_handdate,上交日期,上交日期 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_holidayserver,节假日,节假日 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_medicarefee,医保卡挂号费用,医保卡挂号费用 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_status,状态,状态 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_text1,预留字段1,预留字段1 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_text2,预留字段2,预留字段2 (ALL NULL),N
+挂号预约,ods_his_dhcworkregreport,wr_rowid,Rowid,主键,N
+挂号预约,ods_his_dhc_cardref,cf_papmi_dr,指向PA_PatMas表,患者主索引指针→ods_his_pa_patmas.PAPMI_RowId,N
+挂号预约,ods_his_dhcworkregreport,wr_papmi_dr,病人papmi,患者主索引指针→ods_his_pa_patmas.PAPMI_RowId,N
+数据治理标准,ods_his_data_governance_standard,id,主键id,记录ID,N
+数据治理标准,ods_his_data_governance_standard,category_id,所属目录id,所属目录ID,N
+数据治理标准,ods_his_data_governance_standard,data_type,数据类型 1-数字，2-字符串，3-日期，4-小数,数据类型 (Almost NULL),N
+数据治理标准,ods_his_data_governance_standard,data_length,长度,长度 (Almost NULL),N
+数据治理标准,ods_his_data_governance_standard,data_precision,精度（小数位数）,精度（小数位数）（全0） (Almost NULL),N
+数据治理标准,ods_his_data_governance_standard,nullable,是否可为空 0-否 1-是,是否可为空（全0） (Almost NULL),N
+数据治理标准,ods_his_data_governance_standard,standard_code_id,标准码表id,标准码表ID（全2） (Almost NULL),N
+数据治理标准,ods_his_data_governance_standard,type,1-标准字段 2-标准码表,标准类型,N
+数据治理标准,ods_his_data_governance_standard,project_id,项目（租户）id,项目（租户）ID,N
+数据治理标准,ods_his_data_governance_standard,status,0-已下线 1-已上线,上线状态（全1）,N
+数据治理标准,ods_his_data_governance_standard,deleted,删除标识  0：正常   1：已删除,删除标识,N
+数据治理标准,ods_his_data_governance_standard_category,id,主键id,记录ID,N
+数据治理标准,ods_his_data_governance_standard_category,type,0-普通目录 1-标准字段目录 2-标准码表目录,目录类型,N
+数据治理标准,ods_his_data_governance_standard_category,parent_id,父级id（顶级为0）,父级ID,N
+数据治理标准,ods_his_data_governance_standard_category,note,描述,描述（全）（无数据）,N
+数据治理标准,ods_his_data_governance_standard_category,project_id,项目(租户)id,项目（租户）ID,N
+数据治理标准,ods_his_data_governance_standard_category,deleted,删除标识  0：正常   1：已删除,删除标识,N
+数据治理标准,ods_his_data_governance_standard_category,creator,创建者,创建者（全10000）,N
+数据治理标准,ods_his_data_governance_standard_category,updater,更新者,更新者（全10000）,N
+数据治理标准,ods_his_data_governance_standard_code,id,主键id,记录ID,N
+数据治理标准,ods_his_data_governance_standard_code,standard_id,标准码表id,标准码表ID,N
+数据治理标准,ods_his_data_governance_standard_code,data_id,码表数据的id,码表数据ID,N
+数据治理标准,ods_his_data_governance_standard_code,data_name,码表数据的name,码表数据名称,N
+数据治理标准,ods_his_data_governance_standard_code,project_id,项目（租户）id,项目（租户）ID,N
+数据治理标准,ods_his_data_governance_standard_code,deleted,删除标识  0：正常   1：已删除,删除标识,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,id,主键id,记录ID,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,ori_standard_code_id,原始标准码表id,原始标准码表ID,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,map_standard_code_id,映射标准码表id,映射标准码表ID,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,project_id,项目（租户）id,项目（租户）ID（全10010）,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,version,版本号,版本号（全0）,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,deleted,删除标识  0：正常   1：已删除,删除标识（全0）,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,creator,创建者,创建者（全10000）,N
+数据治理标准,ods_his_data_governance_standard_code_mapping,updater,更新者,更新者（全10000）,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_labno,Labno,检验号,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_date,Date,日期,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_time,Time,时间,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_userdr,UserDR,用户指针,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_adm,Adm,就诊指针,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_comment,Comment,备注,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_status,Status,状态,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_type,Type,类型,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_result,Result,结果,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_oeorditemid,DPRP_OEOrdItemID,医嘱项指针,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_lisexamrowid,DPRP_LisExamRowid  检验传过来的id,LIS检验ID,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_otherinfo,DPRP_OtherInfo,其他信息,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_alredysendtimes,DPRP_AlredySendTimes 已发送消息次数,已发送消息次数,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_parref,DHC_AntCVReport Parent Reference,父记录指针（复合）,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_date,DPRT_Date,日期,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_time,DPRT_Time,时间,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_userid,DPRT_UserID,用户指针,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_nameofnotice,DPRT_NameOfNotice,通知人,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_linkphoneno,DPRT_LinkPhoneNo,联系电话,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_comment,DPRT_Comment,备注,N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_sendstatus,DPRT_SendStatus,发送状态,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_order,Order,医嘱序号 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_entrydate,EntryDate,录入日期 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_entrytime,EntryTime,录入时间 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_entryuserdr,EntryUserDR,录入人 (ALL NULL)指针,N
+检验(LIS),ods_his_dhc_antcvreport,dprp_labortory,Labortory,实验室 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_labphone,LabPhone,实验室电话 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_recivedt,ReceiveDT,接收时间 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreport,dprp_username,DPRP_UserName,用户名 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_order,DPRT_Order,医嘱序号 (ALL NULL),N
+检验(LIS),ods_his_dhc_antcvreporttrans,dprt_timeofnotice,DPRT_TimeOfNotice,通知时间 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_rowid,Row id,主键,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfzh,MR_SFZH,身份证号,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ylfffs,MR_YLFFFS,医疗付费方式,N
+电子病历与病案,ods_his_dhcmrinfo,mr_jkkh,MR_JKKH,健康卡号,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zycs,MR_ZYCS,住院次数,N
+电子病历与病案,ods_his_dhcmrinfo,mr_bah,MR_BAH,病案号,N
+电子病历与病案,ods_his_dhcmrinfo,mr_adm,MR_ADM,入院就诊记录指针,N
+电子病历与病案,ods_his_dhcmrinfo,mr_papmidr,MR_PAPMIDR,患者主索引指针,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xm,MR_XM,姓名,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xb,MR_XB,性别,N
+电子病历与病案,ods_his_dhcmrinfo,mr_csrq,MR_CSRQ,出生日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_nn,MR_NN,年龄,N
+电子病历与病案,ods_his_dhcmrinfo,mr_gj,MR_GJ,国籍,N
+电子病历与病案,ods_his_dhcmrinfo,mr_bzzsnn,MR_BZZSNN,不足整岁年龄（天/月）,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xsecstz,MR_XSECSTZ,新生儿出生体重 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_xserytz,MR_XSERYTZ,新生儿入院体重,N
+电子病历与病案,ods_his_dhcmrinfo,mr_csd,MR_CSD,出生地,N
+电子病历与病案,ods_his_dhcmrinfo,mr_jg,MR_JG,籍贯,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mz,MR_MZ,民族,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zy,MR_ZY,职业,N
+电子病历与病案,ods_his_dhcmrinfo,mr_hy,MR_HY,婚姻状况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xzz,MR_XZZ,现住址,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xzzdh,MR_XZZDH,现住址电话,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xzzyb,MR_XZZYB,现住址邮编,N
+电子病历与病案,ods_his_dhcmrinfo,mr_hkdz,MR_HKDZ,户口地址,N
+电子病历与病案,ods_his_dhcmrinfo,mr_hkyb,MR_HKYB,户口邮编,N
+电子病历与病案,ods_his_dhcmrinfo,mr_gzdwdh,MR_GZDWDH,工作单位电话,N
+电子病历与病案,ods_his_dhcmrinfo,mr_gzdwyb,MR_GZDWYB,工作单位邮编,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lxrxm,MR_LXRXM,联系人姓名,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lxrgx,MR_LXRGX,联系人关系,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lxrdh,MR_LXRDH,联系人电话,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rytj,MR_RYTJ,入院途径,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ryrq,MR_RYRQ,入院日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rykb,MR_RYKB,入院科别,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rybf,MR_RYBF,入院病房,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zkkb,MR_ZKKB,转科科别,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyrq,MR_CYRQ,出院日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cykb,MR_CYKB,出院科别,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cybf,MR_CYBF,出院病房,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sjzyts,MR_SJZYTS,实际住院天数,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mjzzdmc,MR_MJZZDMC,门(急)诊诊断疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mjzzdjbbm,MR_MJZZDJBBM,门(急)诊诊断名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rybq,MR_RYBQ,入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lyfs,MR_LYFS,离院方式,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lyfsyljsjgmc,MR_LYFSYLJSJGMC,转院医疗机构名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ryzd,MR_RYZD,入院诊断疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ryhqzrq,MR_RYHQZRQ,入院后确诊日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyzyzd,MR_CYZYZD,出院主要诊断疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyzyzdmc,MR_CYZYZDMC,出院主要诊断名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyzyzdrybq,MR_CYZYZDRYBQ,出院主要诊断入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd1,MR_CYQTZD1,出院其他诊断1疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc1,MR_CYQTZDMC1,出院其他诊断1名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq1,MR_CYQTZDRYBQ1,出院其他诊断1入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd2,MR_CYQTZD2,出院其他诊断2疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc2,MR_CYQTZDMC2,出院其他诊断2名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq2,MR_CYQTZDRYBQ2,出院其他诊断2入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd3,MR_CYQTZD3,出院其他诊断3疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc3,MR_CYQTZDMC3,出院其他诊断3名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq3,MR_CYQTZDRYBQ3,出院其他诊断3入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd4,MR_CYQTZD4,出院其他诊断4疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc4,MR_CYQTZDMC4,出院其他诊断4名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq4,MR_CYQTZDRYBQ4,出院其他诊断4入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd5,MR_CYQTZD5,出院其他诊断5疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc5,MR_CYQTZDMC5,出院其他诊断5名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq5,MR_CYQTZDRYBQ5,出院其他诊断5入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd6,MR_CYQTZD6,出院其他诊断6疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc6,MR_CYQTZDMC6,出院其他诊断6名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq6,MR_CYQTZDRYBQ6,出院其他诊断6入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd7,MR_CYQTZD7,出院其他诊断7疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc7,MR_CYQTZDMC7,出院其他诊断7名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq7,MR_CYQTZDRYBQ7,出院其他诊断7入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd8,MR_CYQTZD8,出院其他诊断8疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc8,MR_CYQTZDMC8,出院其他诊断8名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq8,MR_CYQTZDRYBQ8,出院其他诊断8入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd9,MR_CYQTZD9,出院其他诊断9疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc9,MR_CYQTZDMC9,出院其他诊断9名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq9,MR_CYQTZDRYBQ9,出院其他诊断9入院病情 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd10,MR_CYQTZD10,出院其他诊断10疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc10,MR_CYQTZDMC10,出院其他诊断10名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq10,MR_CYQTZDRYBQ10,出院其他诊断10入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd11,MR_CYQTZD11,出院其他诊断11疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc11,MR_CYQTZDMC11,出院其他诊断11名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq11,MR_CYQTZDRYBQ11,出院其他诊断11入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd12,MR_CYQTZD12,出院其他诊断12疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc12,MR_CYQTZDMC12,出院其他诊断12名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq12,MR_CYQTZDRYBQ12,出院其他诊断12入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd13,MR_CYQTZD13,出院其他诊断13疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc13,MR_CYQTZDMC13,出院其他诊断13名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq13,MR_CYQTZDRYBQ13,出院其他诊断13入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd14,MR_CYQTZD14,出院其他诊断14疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc14,MR_CYQTZDMC14,出院其他诊断14名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq14,MR_CYQTZDRYBQ14,出院其他诊断14入院病情,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzd15,MR_CYQTZD15,出院其他诊断15疾病编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdmc15,MR_CYQTZDMC15,出院其他诊断15名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdrybq15,MR_CYQTZDRYBQ15,出院其他诊断15入院病情 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm1,MR_SSBM1,手术编码1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb1,MR_SSJB1,手术级别1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq1,MR_SSRQ1,手术日期1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc1,MR_SSMC1,手术名称1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys1,MR_SSCZYS1,手术主刀医生1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz1,MR_SSIZ1,手术第一助手1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz1,MR_SSIIZ1,手术第二助手1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs1,MR_SSMZFS1,手术麻醉方式1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj1,MR_SSQKYHDJ1,手术切口愈合等级1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys1,MR_SSMZYS1,手术麻醉医生1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq1,MR_SSSFZQ1,手术或操作标志1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm2,MR_SSBM2,手术编码2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb2,MR_SSJB2,手术级别2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq2,MR_SSRQ2,手术日期2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc2,MR_SSMC2,手术名称2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys2,MR_SSCZYS2,手术主刀医生2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz2,MR_SSIZ2,手术第一助手2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz2,MR_SSIIZ2,手术第二助手2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs2,MR_SSMZFS2,手术麻醉方式2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj2,MR_SSQKYHDJ2,手术切口愈合等级2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys2,MR_SSMZYS2,手术麻醉医生2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq2,MR_SSSFZQ2,手术或操作标志2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm3,MR_SSBM3,手术编码3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb3,MR_SSJB3,手术级别3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq3,MR_SSRQ3,手术日期3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc3,MR_SSMC3,手术名称3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys3,MR_SSCZYS3,手术主刀医生3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz3,MR_SSIZ3,手术第一助手3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz3,MR_SSIIZ3,手术第二助手3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs3,MR_SSMZFS3,手术麻醉方式3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj3,MR_SSQKYHDJ3,手术切口愈合等级3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys3,MR_SSMZYS3,手术麻醉医生3,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq3,MR_SSSFZQ3,手术或操作标志3 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm4,MR_SSBM4,手术编码4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb4,MR_SSJB4,手术级别4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq4,MR_SSRQ4,手术日期4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc4,MR_SSMC4,手术名称4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys4,MR_SSCZYS4,手术主刀医生4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz4,MR_SSIZ4,手术第一助手4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz4,MR_SSIIZ4,手术第二助手4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs4,MR_SSMZFS4,手术麻醉方式4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj4,MR_SSQKYHDJ4,手术切口愈合等级4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq4,MR_SSSFZQ4,手术或操作标志4,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys4,MR_SSMZYS4,手术麻醉医生4 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm5,MR_SSBM5,手术编码5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb5,MR_SSJB5,手术级别5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq5,MR_SSRQ5,手术日期5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc5,MR_SSMC5,手术名称5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys5,MR_SSCZYS5,手术主刀医生5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz5,MR_SSIZ5,手术第一助手5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz5,MR_SSIIZ5,手术第二助手5 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs5,MR_SSMZFS5,手术麻醉方式5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj5,MR_SSQKYHDJ5,手术切口愈合等级5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys5,MR_SSMZYS5,手术麻醉医生5,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq5,MR_SSSFZQ5,手术或操作标志5 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm6,MR_SSBM6,手术编码6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb6,MR_SSJB6,手术级别6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq6,MR_SSRQ6,手术日期6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc6,MR_SSMC6,手术名称6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys6,MR_SSCZYS6,手术主刀医生6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz6,MR_SSIZ6,手术第一助手6 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz6,MR_SSIIZ6,手术第二助手6 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs6,MR_SSMZFS6,手术麻醉方式6 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj6,MR_SSQKYHDJ6,手术切口愈合等级6,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys6,MR_SSMZYS6,手术麻醉医生6 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq6,MR_SSSFZQ6,手术或操作标志6 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm7,MR_SSBM7,手术编码7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb7,MR_SSJB7,手术级别7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq7,MR_SSRQ7,手术日期7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc7,MR_SSMC7,手术名称7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys7,MR_SSCZYS7,手术主刀医生7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz7,MR_SSIZ7,手术第一助手7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz7,MR_SSIIZ7,手术第二助手7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs7,MR_SSMZFS7,手术麻醉方式7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj7,MR_SSQKYHDJ7,手术切口愈合等级7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys7,MR_SSMZYS7,手术麻醉医生7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq7,MR_SSSFZQ7,手术或操作标志7 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm8,MR_SSBM8,手术编码8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb8,MR_SSJB8,手术级别8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq8,MR_SSRQ8,手术日期8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc8,MR_SSMC8,手术名称8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys8,MR_SSCZYS8,手术主刀医生8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz8,MR_SSIZ8,手术第一助手8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz8,MR_SSIIZ8,手术第二助手8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs8,MR_SSMZFS8,手术麻醉方式8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj8,MR_SSQKYHDJ8,手术切口愈合等级8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys8,MR_SSMZYS8,手术麻醉医生8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq8,MR_SSSFZQ8,手术或操作标志8 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm9,MR_SSBM9,手术编码9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb9,MR_SSJB9,手术级别9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq9,MR_SSRQ9,手术日期9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc9,MR_SSMC9,手术名称9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys9,MR_SSCZYS9,手术主刀医生9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz9,MR_SSIZ9,手术第一助手9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz9,MR_SSIIZ9,手术第二助手9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs9,MR_SSMZFS9,手术麻醉方式9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj9,MR_SSQKYHDJ9,手术切口愈合等级9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys9,MR_SSMZYS9,手术麻醉医生9 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq9,MR_SSSFZQ9,手术或操作标志9 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbm10,MR_SSBM10,手术编码10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssjb10,MR_SSJB10,手术级别10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssrq10,MR_SSRQ10,手术日期10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmc10,MR_SSMC10,手术名称10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssczys10,MR_SSCZYS10,手术主刀医生10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiz10,MR_SSIZ10,手术第一助手10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssiiz10,MR_SSIIZ10,手术第二助手10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzfs10,MR_SSMZFS10,手术麻醉方式10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssqkyhdj10,MR_SSQKYHDJ10,手术切口愈合等级10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssmzys10,MR_SSMZYS10,手术麻醉医生10 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sssfzq10,MR_SSSFZQ10,手术或操作标志10 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_qjcs,MR_QJCS,抢救次数 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_qjcgcs,MR_QJCGCS,抢救成功次数 (Almost NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_zyzff,MR_ZYZFF,住院总费用,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zfje,MR_ZFJE,自付金额,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ybylfwf,MR_YBYLFWF,一般医疗服务费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ybylczf,MR_YBYLCZF,一般医疗操作费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_hlf,MR_HLF,护理费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_qtfy,MR_QTFY,其他费用,N
+电子病历与病案,ods_his_dhcmrinfo,mr_blzdf,MR_BLZDF,病理诊断费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_syszdf,MR_SYSZDF,实验室诊断费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_yxxzdf,MR_YXXZDF,影像学诊断费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lczdxmf,MR_LCZDXMF,临床诊断项目费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_fsszlxmf,MR_FSSZLXMF,非手术治疗项目费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lcwlzlf,MR_LCWLZLF,临床物理治疗费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sszlf,MR_SSZLF,手术治疗费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mzf,MR_MZF,麻醉费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssf,MR_SSF,手术费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_kff,MR_KFF,康复费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zyzlf,MR_ZYZLF,中医治疗费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xyf,MR_XYF,西药费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_kjywfy,MR_KJYWFY,抗菌药物费用,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zchengyf,MR_ZCHENGYF,中成药费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zcaoyf,MR_ZCAOYF,中草药费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xf,MR_XF,输血费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_bdblzpf,MR_BDBLZPF,白蛋白类制品费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_qdblzpf,MR_QDBLZPF,球蛋白类制品费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_jcyycxyyclf,MR_JCYYCXYYCLF,检查用一次性医用材料费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zlyycxyyclf,MR_ZLYYCXYYCLF,治疗用一次性医用材料费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssyycxyyclf,MR_SSYYCXYYCLF,手术用一次性医用材料费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_qtf,MR_QTF,其他费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sszddwbys,MR_SSZDDWBYS,损伤中毒外部原因,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sszddjbbm,MR_SSZDDJBBM,损伤中毒外部原因编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_blzd,MR_BLZD,病理诊断名称,N
+电子病历与病案,ods_his_dhcmrinfo,mr_blzdbm,MR_BLZDBM,病理诊断编码,N
+电子病历与病案,ods_his_dhcmrinfo,mr_blh,MR_BLH,病理号,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ywgmbz,MR_YWGMBZ,药物过敏标志,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ywgmw,MR_YWGMW,过敏药物,N
+电子病历与病案,ods_his_dhcmrinfo,mr_swhzsj,MR_SWHZSJ,死亡患者死亡时间,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xx,MR_XX,ABO血型,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rh,MR_RH,Rh血型,N
+电子病历与病案,ods_his_dhcmrinfo,mr_kzr,MR_KZR,科主任,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zrys,MR_ZRYS,主任医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zzys,MR_ZZYS,主治医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zyys,MR_ZYYS,住院医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_jxys,MR_JXYS,进修医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xxys,MR_XXYS,实习医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_bmy,MR_BMY,编码员,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zkys,MR_ZKYS,质控医师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zkhs,MR_ZKHS,质控护士,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zkrq,MR_ZKRQ,质控日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mrdate,MR_MRDate,病案日期,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zzyjh,MR_ZZYJH,再住院计划,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zzymd,MR_ZZYMD,再住院目的,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryqhmsjt,MR_LNSSRYQHMSJT,离院...全身...天数1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryqhmsjs,MR_LNSSRYQHMSJS,离院...全身...数1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryqhmsjf,MR_LNSSRYQHMSJF,离院...全身...费1,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryhhmsjt,MR_LNSSRYHHMSJT,离院...全身...天数2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryhhmsjs,MR_LNSSRYHHMSJS,离院...全身...数2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lnssryhhmsjf,MR_LNSSRYHHMSJF,离院...全身...费2,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsykss,MR_SFSYKSS,是否使用抗菌药,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sflhsykss,MR_SFLHSYKSS,是否联合使用抗菌药,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsz,MR_SFSZ,是否死亡,N
+电子病历与病案,ods_his_dhcmrinfo,mr_wzbrqjbz,MR_WZBRQJBZ,危重病人抢救标志,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsx,MR_SFSX,是否...,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sxfy,MR_SXFY,手术费用,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsy,MR_SFSY,是否...,N
+电子病历与病案,ods_his_dhcmrinfo,mr_syfy,MR_SYFY,...费用,N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbfz,MR_SSBFZ,手术并发症,N
+电子病历与病案,ods_his_dhcmrinfo,mr_mzryzdfhqk,MR_MZRYZDFHQK,门诊与入院诊断符合情况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_rycyzdfhqk,MR_RYCYZDFHQK,入院与出院诊断符合情况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_sqshzdfhqk,MR_SQSHZDFHQK,术前与术后诊断符合情况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lcblzdfhqk,MR_LCBLZDFHQK,临床与病理诊断符合情况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_fsblzdfhqk,MR_FSBLZDFHQK,放射与病理诊断符合情况,N
+电子病历与病案,ods_his_dhcmrinfo,mr_lxyzlzpf,MR_LXYZLZPF,良性治疗制品费,N
+电子病历与病案,ods_his_dhcmrinfo,mr_xbyzlzpf,MR_XBYZLZPF,西医治疗制品费（全0）,N
+电子病历与病案,ods_his_dhcmripday,mrip_date,日期,统计日期,N
+电子病历与病案,ods_his_dhcmripday,mrip_tkzrrs,他科转入,他科转入人数,N
+电子病历与病案,ods_his_dhcmripday,mrip_tyrs,退院人数,退院人数 (Almost NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_swrs,死亡人数,死亡人数 (Almost NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_xyrs,现有（留院）人数,留院人数,N
+电子病历与病案,ods_his_extraitem,eicode,代码（标准编码）,标准编码,N
+电子病历与病案,ods_his_extraitem,eitype,类型（数值N、文本T、字典D、是否B）,类型,N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_Code,代码,证候编码,N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_Desc,名称,证候名称,N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_CTLOC_DR,科室,科室 (Almost NULL)指针,N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_DateFrom,开始日期,开始日期 (Almost NULL),N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_ActiveInActive,有效标志,有效标志（全Y）,N
+电子病历与病案,ods_his_mrc_diagnosstatus,DSTAT_Code,代码,状态编码,N
+电子病历与病案,ods_his_mrc_diagnosstatus,DSTAT_Desc,描述,状态名称,N
+电子病历与病案,ods_his_templatevesion_convert,templateid,病历模板id,病历模板ID（全38）,N
+电子病历与病案,ods_his_templatevesion_convert,templateversion,病历模板版本号,模板版本号（全67）,N
+电子病历与病案,ods_his_volstatus,vsbatchnumber,操作批次（年月日+流水号）,操作批次号,N
+电子病历与病案,ods_his_volstatus,vscategory,（作废）分类(纸张病历1、电子病历2),病历分类（全1）,N
+电子病历与病案,ods_his_volstatus,vsupdodate,撤销日期,撤销日期 (Almost NULL),N
+电子病历与病案,ods_his_volstatus,vsupdoopera,撤销动作(作废U、回置B、修正R),撤销动作 (Almost NULL),N
+电子病历与病案,ods_his_volstatus,vsupdoreason,撤销原因,撤销原因 (Almost NULL),N
+电子病历与病案,ods_his_volstatus,vsupdotime,撤销时间,撤销时间 (Almost NULL),N
+电子病历与病案,ods_his_volstatus,vsupdouser,撤销人,撤销人 (Almost NULL)指针,N
+电子病历与病案,ods_his_volstatus,vsuserfrom,操作员（SS_User.ID）,操作员指针（关联ods_his_sys_user.rowid，文本存储）,N
+电子病历与病案,ods_his_dhcmrinfo,mr_zyh,MR_ZYH,住院号 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_gzdwdz,MR_GZDWDZ,工作单位地址 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_lxrdz,MR_LXRDZ,联系人地址 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ryzdrybq,MR_RYZDRYBQ,入院诊断入院病情 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyzyzdzljg,MR_CYZYZDZLJG,出院主要诊断治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg1,MR_CYQTZDZLJG1,出院其他诊断1治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg2,MR_CYQTZDZLJG2,出院其他诊断2治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg3,MR_CYQTZDZLJG3,出院其他诊断3治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg4,MR_CYQTZDZLJG4,出院其他诊断4治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg5,MR_CYQTZDZLJG5,出院其他诊断5治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg6,MR_CYQTZDZLJG6,出院其他诊断6治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg7,MR_CYQTZDZLJG7,出院其他诊断7治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg8,MR_CYQTZDZLJG8,出院其他诊断8治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg9,MR_CYQTZDZLJG9,出院其他诊断9治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg10,MR_CYQTZDZLJG10,出院其他诊断10治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg11,MR_CYQTZDZLJG11,出院其他诊断11治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg12,MR_CYQTZDZLJG12,出院其他诊断12治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg13,MR_CYQTZDZLJG13,出院其他诊断13治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg14,MR_CYQTZDZLJG14,出院其他诊断14治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cyqtzdzljg15,MR_CYQTZDZLJG15,出院其他诊断15治疗结果 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yygrmcbm,MR_YYGRMCBM,医院感染疾病编码 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yygrzdmc,MR_YYGRZDMC,医院感染诊断名称 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yygrzdqk,MR_YYGRZDQK,医院感染诊断情况 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_zrhs,MR_ZRHS,主任护师,N
+电子病历与病案,ods_his_dhcmrinfo,mr_bazl,MR_BAZL,病案质量 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sftbzzzy,MR_SFTBZZZY,是否同步...住院 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_bafx,MR_BAFX,病案分页 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsszzjh,MR_SFSSZZJH,是否...住院计划 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_jhsjrrqsj,MR_JHSJRRQSJ,计划...日期 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_jhstcrqsj,MR_JHSTCRQSJ,计划...日期 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfdbzgl,MR_SFDBZGL,是否...管理 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfsslcljgl,MR_SFSSLCLJGL,是否...管理 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfssdgl,MR_SFSSDGL,是否...管理 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sykssyw,MR_SYKSSYW,使用抗菌药药物 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_lhsykssyw,MR_LHSYKSSYW,联合抗菌药药物 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfxjpybbsj,MR_SFXJPYBBSJ,是否... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sffdcrb,MR_SFFDCRB,是否... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_zlfq,MR_ZLFQ,治疗分期 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_xseapf,MR_XSEAPF,新生儿... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_hxb,MR_HXB,红细胞 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_xxb,MR_XXB,白细胞 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_xj,MR_XJ,血象 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_qx,MR_QX,全血 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sffsrc,MR_SFFSRC,付费方式... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sffsylsg,MR_SFFSYLSG,付费... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sffsylcc,MR_SFFSYLCC,付费... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_szsjn,MR_SZSJN,死亡时间... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_szsjy,MR_SZSJY,死亡时间... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_szsjz,MR_SZSJZ,死亡时间... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_tshlts,MR_TSHLTS,特殊护理天数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yjhlts,MR_YJHLTS,一级护理天数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ejhlts,MR_EJHLTS,二级护理天数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sjhlts,MR_SJHLTS,三级护理天数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfcfsss,MR_SFCFSSS,是否...手术 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_xsecs,MR_XSECS,新生儿... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_cfcs,MR_CFCS,处方... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yycusw,MR_YYCUSW,医院... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssywyl,MR_SSYWYL,手术... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yyxqx,MR_YYXQX,医院... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_yyxywccls,MR_YYXYWCCLS,医院...材料 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_byxjc,MR_BYXJC,病原学检查 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbfzmc,MR_SSBFZMC,手术并发症名称 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_swsffszwssqn,MR_SWSFFSZWSSQN,...卫生...情况 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sfynfsddhzcsj,MR_SFYNFSDDHZCSJ,是否... (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_shcd,MR_SHCD,审核程度 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_ssbdslblzdfh,MR_SSBDSLBLZDFH,手术...病理诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_sexzlsqshzdfh,MR_SEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_gexzlsqshzdfh,MR_GEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_fexzlsqshzdfh,MR_FEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_wexzlsqshzdfh,MR_WEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_zcexzlsqshzdfh,MR_ZCEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmrinfo,mr_jcexzlsqshzdfh,MR_JCEXZLSQSHZDFH,...术前术后诊断符合 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_bednum,实际床数,实际床数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_creatuser,创建人,创建人 (ALL NULL)指针,N
+电子病历与病案,ods_his_dhcmripday,mrip_loc_dr,病人科室,科室指针,N
+电子病历与病案,ods_his_dhcmripday,mrip_yydm,年,年度月代码 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_phrs,陪护人数,陪护人数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_bwrs,病危人数,病危人数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_qjrs,抢救人数,抢救人数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_subloc_dr,科室子组,科室子组 (ALL NULL)指针,N
+电子病历与病案,ods_his_dhcmripday,mrip_gdbednum,固定床数,固定床数 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_knzr,科内转入,科内转入 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_knzc,科内转出,科内转出 (ALL NULL),N
+电子病历与病案,ods_his_dhcmripday,mrip_qnjc,期内加床,期内加床 (ALL NULL),N
+电子病历与病案,ods_his_extraitem,eicode2,"代码2（标准编码,对应字典ID存储代码）",标准编码2 (ALL NULL),N
+电子病历与病案,ods_his_extraitem,eiresume,备注,备注 (ALL NULL),N
+电子病历与病案,ods_his_mrc_diagnossignsymptom,DSYM_DateTo,截止日期,截止日期 (ALL NULL),N
+电子病历与病案,ods_his_volstatus,vslnkoperadr,关联号,关联操作 (ALL NULL)指针,N
+电子病历与病案,ods_his_volstatus,vsrequestdr,（作废）申请单,申请单 (ALL NULL)指针,N
+电子病历与病案,ods_his_volstatus,vsresume,备注信息,备注信息 (ALL NULL),N
+电子病历与病案,ods_his_volstatus,vsuserto,验证用户（SS_User.ID）,验证用户 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_do_no,Delivery Order No,送货单号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_overalldiscount,Overall Discount,整单折扣 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_backup2,INGR_Backup2,备用字段2 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_backup3,INGR_Backup3,备用字段3 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_gdrec_dr,Pointer to IN_GdRec,入库单 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ssusr_treasurer_dr,INGR_SSUSR_Treasurer_DR,财务复核人 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_payallowuser,INGR_PayAllowUser,付款审批人 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_payallowdate,INGR_PayAllowDate,付款审批日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_payallowtime,INGR_PayAllowTime,付款审批时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_sourceoffund,INGR_SourceOfFund,资金来源 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_purchdate,INGR_PurchDate,采购日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_purchtime,INGR_PurchTime,采购时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_treasuredate,INGR_TreasureDate,财务复核日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_treasuretime,INGR_TreasureTime,财务复核时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_red,INGR_Red - 红冲标志,红冲标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_gr_red,INGR_GR_Red - 被红冲的入库单,被红冲入库单 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_inistrf_dr,INGR_INIsTrf_DR - 根据出库单生成入库单,关联移库单 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_approvalno,流水单号(付款审批),流水单号(付款审批) (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_completedate,INGR_CompleteDate完成日期,完成日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_stkcat_dr,INGR_StkCat_DR库存分类,库存分类 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_carrier_dr,Des Ref to Carrier,配送商 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ssusr_receive_dr,INGR_SSUSR_Receive_DR  入库单制单记录接收人带到自动生成的库存转移制单,接收人 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_deliveryman,供应商送货联系人,供应商送货联系人 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_hdcmingdid,医共体主院入库单id,医共体主院入库单id (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_psvendor_dr,INGR_PSVendor_DR 货主,货主 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_bnetamt,Base Net Amount,基础净额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_childsub,INGRI Childsub,子序号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_disc,Discount Rate,折扣率 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_grossamt,Gross Amount,含税金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_handchargeshare,Share of Handling Charges,手续费分摊额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_incgr_dr,Des Ref to INC_GdRecType,入库类别 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_netamt,Net Amount in foreign currency,外币净额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_overalldiscshare,Share of the Overall Discount,总折扣分摊额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_prevatamt,PreVATAmt,税前金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_servicetax_dr,Des Ref To Service Tax,服务税 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_unitcost,UnitCost,单位成本 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_buyer,initm_buyer,采购员 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkaudit,initm_CheckAudit,验收审核标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkpack,initm_CheckPack,验收包装标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_diff,initm_diff,验收差异 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_payno,initm_payno,付款单号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkdate,initm_checkdate,验收日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_ingri_dr,initm_INGRI_DR,入库明细 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_qualityno,initm_QualityNo,质检编号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkrepdate,initm_CheckRepDate,验收报告日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkport,initm_CheckPort,验收口岸 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_pubbl,initm_PubBL,公共批号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_taxrate,initm_TaxRate,税率 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_sterilizedbat,灭菌批号,灭菌批号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_onlineorderno,招标平台采购单号,招标平台采购单号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_onlineodermode,招标采购模式，竞价、议标,招标采购模式，竞价、议标 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_orig_dr,产地,产地 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_checkreptime,initm_CheckRepTime  验收报告时间,验收报告时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_giftrec,赠送比例,赠送比例 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_unpay,拒付价格,拒付价格 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_giftrecadd,赠送入库完成标志,赠送入库完成标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_gri_dr,initm_GRI_DR,入库记录 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_orderdetailsubid,initm_OrderDetailSubId 平台订单子表ID,平台订单子表ID (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invauditdate,initm_InvAuditDate \t发票审核日期,发票审核日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_firstinvno,initm_FirstInvNo\t第一票票号,第一票票号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invsupplydate,initm_InvSupplyDate发票提供日期,发票提供日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_coldchaintemp,冷链温度,冷链温度 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_drugpackflag,是否连包（草药小包装）,是否连包（草药小包装） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_pblevel_dr,招标级别,招标级别 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_packways_dr,包装方式,包装方式 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_qualityreport,质检报告（有/无）,质检报告（有/无） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_qualitysit,质量情况,质量情况 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_acceptresult,验收结果（合格/不合格）,验收结果（合格/不合格） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_appearshape,外观形状,外观形状 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_existlabel,标签（有/无）,标签（有/无） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_existinstr,说明书（有/无）,说明书（有/无） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_payallowuser,付款审批人,付款审批人 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_payallowdate,付款审批日期,付款审批日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_payallowtime,付款审批时间,付款审批时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_sxnodate,随行单日期,随行单日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_tdpi_dr,INGRI_TDPi_Dr  临购药品子表id,临购药品子表 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_deliverydate,INGRI_DeliveryDate 送货时间,送货日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_originalcode,INGRI_OriginalCode 追溯码,追溯码 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_checkstatus,核对标识,核对标识 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_fitexpdateflag,符合效期,符合效期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_accstandflag,依据标准,依据标准 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_qualflag,合格标识,合格标识 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_paymode_scdi_dr,付款方式,付款方式 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_hrpbatcode,INGRI_HRPBatCode,HRP 批次码 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_goodsinvostatus,INGRI_GoodsInvoStatus,货物开票状态 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_factoryno,INGRI_FactoryNo出厂编号,出厂编号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_amount,HIS_Amount,金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_confirm,HIS_Confirm,确认标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_collect,HIS_Collect,收款标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_insfootdate,HIS_INSFootDate,医保结算日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_insfoottime,HIS_INSFootTime,医保结算时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_insfootuser,HIS_INSFootUser,医保结算人 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_patsum,HIS_PatSum,患者合计金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cashnum,HIS_CashNum,现金笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cashsum,HIS_CashSum,现金合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_checknum,HIS_CheckNum,支票笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_checksum,HIS_CheckSum,支票合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_refundsum,HIS_RefundSum,退款合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_parksum,HIS_ParkSum,暂存合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_oterpaynum,HIS_OterPayNum,其他支付笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_oterpaysum,HIS_OterPaySum,其他支付合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_ybsum,HIS_YBSum  for DHC_INVPRT table,医保合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardnum,HIS_CardNum,卡支付笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardsum,HIS_CardSum,卡支付合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardybsum,HIS_CardYBSum,卡医保合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardrefnum,HIS_CardRefNum,卡退款笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardrefsum,HIS_CardRefSum,卡退款合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardybrefsum,HIS_CardYBRefSum,卡医保退款合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardcashrefsum,HIS_CardCashRefSum,卡现金退款合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardparknum,HIS_CardParkNum,卡暂存笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardparksum,HIS_CardParkSum,卡暂存合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardybparksum,HIS_CardYBParkSum,卡医保暂存合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardcashparksum,HIS_CardCashParkSum,卡现金暂存合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardparkinvinfo,HIS_CardParkINVInfo,卡暂存发票信息 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cardrefundinvinfo,HIS_CardRefundINVInfo,卡退款发票信息 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cppnum,HIS_CPPNum,CPP 支付笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cppsum,HIS_CPPSum,CPP 支付合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_gettotal,HIS_GetTotal,应收合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_givetotal,HIS_GiveTotal,实收合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_cashtotal,HIS_CashTotal,现金合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_checktotal,HIS_CheckTotal,支票合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_othertotal,HIS_OtherTotal,其他合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdgetnum,HIS_PRDGetNum,周期应收笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdgetsum,HIS_PRDGetSum,周期应收合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdparknum,HIS_PRDParkNum,周期暂存笔数 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdparksum,HIS_PRDParkSum,周期暂存合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdcashsum,HIS_PRDCashSum,周期现金合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdchecksum,HIS_PRDCheckSum,周期支票合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prdotherpaysum,HIS_PRDOtherPaySum,周期其他支付合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_accpfoot_dr,DHC_AccPFoot,收款结算 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_accpaysum,HIS_AccPaySum,应付合计 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_reportstatus,HIS_ReportStatus 报表状态,报表状态 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_normalsum,HIS_NormalSum  操作员收款钱数与红冲作废等平 不运算,收款平账金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_invtotalsum,HIS_INVTotalSum,发票合计金额 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_incomedate,HIS_IncomeDate 收入日期,收入日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_reportnote,HIS_ReportNote 报表备注,报表备注 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itm,inci_incpo_dr,Des Ref to INCPO (Stock type/ PO Type),库存类型 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_inctg_dr,Des Ref to INCTG (Stock take group),盘点组 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_ctvat_dr,Des Ref to CTVAT (des ref to get VAT),增值税 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_ctloc_dr,Des Ref to CTLOC (Main Loc/Warehouse),科室 (ALL NULL)指针→ods_his_ct_loc.ctloc_rowid,Y
+耗材物资与库存,ods_his_inc_itm,inci_minqty,Minimum Quantity (Safety stock level),最小库存数量 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_maxqty,Maximum Quantity (Limit of storage),最大库存数量 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_reordlevel,Reorder Level (EOQ),再订货点 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_reordqty,Reorder Quantity (EOQ),再订货数量 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_dirtyqty,Dirty Qty,破损数量 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_financecategory,Finance Category,财务分类 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_stercat_dr,Des Ref INC SterCat,灭菌类别 (ALL NULL)指针→ods_his_inc_sterilecategory.SCAT_RowId,Y
+耗材物资与库存,ods_his_inc_itm,inci_stockqtylastyear,Stock Qty of Prev. Year,上年库存数量 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_stockamtlastyear,Stock Amt of Prev. Year,上年库存金额 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_finalvendor_dr,Des Ref Vendor,最终供应商 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_stocklocations,Stock Locations of item,库存地点 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_wardstock,Ward Stock Replenishment Option,病区补货方式 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_barcode,BarCode,条形码 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_account_dr,Des Ref Account,会计科目 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_reportingdays,Reporting Days,上报天数 (ALL NULL),Y
+耗材物资与库存,ods_his_inc_itm,inci_account1_dr,Des Ref Account1,会计科目 (ALL NULL)指针1,Y
+耗材物资与库存,ods_his_inc_itm,inci_prefvendor_dr,Des Ref PrefVendor,首选供应商 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_packinstr_dr,Des Ref PackInstr,包装说明 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_inc_itm,inci_lightsens_dr,Des Ref LightSens,避光要求 (ALL NULL)指针,Y
+耗材物资与库存,ods_his_invupdetails,iudservicecode,电子票据服务名,电子票据服务名 (ALL NULL),N
+耗材物资与库存,ods_his_invupdetails,iudvoucherbatchcode,预交金凭证代码,预交金凭证代码 (ALL NULL),N
+耗材物资与库存,ods_his_invupdetails,iudvoucherno,预交金凭证号码,预交金凭证号码 (ALL NULL),N
+耗材物资与库存,ods_his_invupdetails,iudvoucherrandom,预交金凭证校验码,预交金凭证校验码 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_apcvm_dr,Des Ref to APCVM,供应商指针→ods_his_apc_vendor.apcvm_rowid,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ssusr_dr,Des Ref to SSUSR,经办人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_loc_dr,recive Loc DR,入库地点指针→ods_his_ct_loc.ctloc_rowid,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ssusr_purch_dr,INGR_SSUSR_Purch_DR,采购人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_reqloc_dr,INGR_ReqLoc_Dr,申请地点指针→ods_his_ct_loc.ctloc_rowid,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ssusr_accept_dr,INGR_SSUSR_Accept_DR,验收人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_ctloc_dr,Des Ref to CTLOC,库存地点指针→ods_his_ct_loc.ctloc_rowid,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_ctuom_dr,UOM,计量单位指针→ods_his_ct_uom.ctuom_rowid,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_inci_dr,initm_INCI_DR,耗材物品指针→ods_his_inc_itm.inci_rowid,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_apcvm_dr,Vendor,供应商指针→ods_his_apc_vendor.apcvm_rowid,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_ssusr_dr,USER,制单人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_ctloc_dr,INGRT_CTLOC_DR,科室指针→ods_his_ct_loc.ctloc_rowid,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_scg_dr,INGRT_SCG_DR,库存分类组指针→ods_his_dhc_stkcatgroup.scg_rowid,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_hospital_dr,HIS_Hospital_DR,医院指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+耗材物资与库存,ods_his_dhc_stkcatgrprelations,scgr_stkcat_dr,SCGR_StkCat_DR,库存分类指针→ods_his_inc_stkcat.incsc_rowid,N
+耗材物资与库存,ods_his_inc_itm,inci_ctuom_dr,Des Ref to CTUOM (Unit of Measurement),计量单位指针→ods_his_ct_uom.ctuom_rowid,N
+耗材物资与库存,ods_his_inc_itm,inci_incsc_dr,Des Ref to INCSC (Stock category),库存分类指针→ods_his_inc_stkcat.incsc_rowid,N
+耗材物资与库存,ods_his_inc_itm,inci_ctuom_purch_dr,Des Ref CTUOM (Purchasing),采购单位指针→ods_his_ct_uom.ctuom_rowid,N
+耗材物资与库存,ods_his_inc_itm,inci_ctuom_outpat_dr,门诊最小发药单位,门诊单位指针→ods_his_ct_uom.ctuom_rowid,N
+耗材物资与库存,ods_his_inc_itm,inci_ctuom_inpat_dr,住院最小发药单位,住院单位指针→ods_his_ct_uom.ctuom_rowid,N
+耗材物资与库存,ods_his_inc_itmloc,incil_ctloc_dr,Des Ref To CTLOC,科室指针→ods_his_ct_loc.ctloc_rowid,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_rowid,DHC_INGDRET Row ID,主键,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_phmnf_dr,initm_phmnf_dr,生产商指针→ods_his_dhc_manf_addioninfo.MANF_Rowid,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_no,Goods Receive Note No,入库编号,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_batchno,Batch No,批号,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_expdate,Expiry Date,失效日期,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_recqty,Receiving Quantity,接收数量,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_stkdesc,Stock Description,物品描述,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invmoney,initm_invmoney,入库金额,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invno,initm_invno,入库单号,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invdate,initm_invdate,入库日期,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_producedate,initm_produceDate,生产日期 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_speclist,具体规格SpecList,规格清单 (Almost NULL),N
+耗材物资与库存,ods_his_inc_itm,inci_code,Inventory Code,物品编码,N
+耗材物资与库存,ods_his_inc_itm,inci_desc,Inventory Description,物品名称,N
+耗材物资与库存,ods_his_invupdetails,iudpayadmtype,"票据类型(IP:住院发票，OP:门诊发票，API:集中打印发票,OT:门诊跳号发票(空白作废发票)，IT:住院跳号发票(空白作废发票))",就诊类型,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_code,Vendor Code,供应商编码,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_name,Vendor Name,供应商名称,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_addr,Address,供应商地址,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_tel,Telephone No,联系电话 (Almost NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_type,Vendor Type,供应商类型,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_ctrlacct_dr,Des Ref to APCCA(not in use),银行账号指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_rcflag,Archived Flag,作废标志（全N）,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_shname,Vendor Short Name,供应商简称,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_president,President,法定代表人,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_status,Status,供应商状态,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_lstbsdate,Last Business Date,最近业务日期,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_completed,Completed Flag,完成标志,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_date,Date Of Delivery (DO Date),入库日期,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_exrate,Exchange Rate,汇率（全1）,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_handchg,Handling Charges,手工费用（全0）,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_remarks,Remarks,备注,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_time,Time of Delivery,入库时间,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_createuser,INGR_CreateUser,创建人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_createdate,INGR_CreateDate,创建日期,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_createtime,INGR_CreateTime,创建时间,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_backup1,INGR_Backup1,备用金额,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_payallowed,INGR_PayAllowed,允许付款标志（全Y） (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_type,INGR_Type,入库类型,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_auditflag,INGR_AuditFlag,审核标志,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_stktype,INGR_StkType,库存类型,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_giftflag,INGR_GiftFlag,赠品标志,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_adjcheque,INGR_AdjCheque,调整支票标志,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_printflag,INGR_PrintFlag,打印标志（全Y） (Almost NULL),N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_oeorirecflag,INGR_OeoriRecFlag  高值医嘱补录标志,高值医嘱接收标志（全Y）,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_canpay,INGRCanPay 是否可以挂账 for HRP,是否可以挂账 for HRP（全N）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_ingr_parref,DHC_INGdRec Parent Reference,入库单父级引用,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_margin,Margin,毛利率,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_remarks,Remarks,医疗器械注册证号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_taxamount,Tax Amount,税额（全0.0000）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_realprice,initm_realprice,实际单价,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_realtotal,initm_realtotal,实际总价,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_saleprice,initm_saleprice,销售单价,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_batprice,initm_BatPrice,进货单价,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_admno,initm_AdmNo,批准文号,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_admexpdate,initm_AdmExpdate,注册证有效期,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_newsp,initm_newSp,最新售价,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_newspamt,initm_newSpAmt,最新售价金额,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_spamt,initm_SpAmt,售价金额,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invcode,initm_InvCode,入库单据编码,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_invsetdate,initm_InvSetDate,入库审核日期,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_syninvflag,initm_SynInvFlag \t平台发票同步标志,同步入库标志（全N）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_twoticketflag,两票制标志,两票制标志（全N）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_tax,Tax 单品税额,税率（全0.0000）,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_date,Return Date,退货日期,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_time,Return tIM,退货时间,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_completed,Completed Flag,完成标志,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_no,RETURN NO,退货单号,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_ssusr_audit_dr,INGRT_SSUSR_Audit_DR,审核人指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_auditdate,INGRT_AuditDate,审核日期,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_audittime,INGRT_AuditTime,审核时间,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_auditflag,INGRT_AuditFlag,审核标志（全Y）,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_stktype,INGRT_AuditFlag,库存类型,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_remarks,退货方式,备注,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_hrpflag,INGRT_HRPFlag HRP标记,HRP 同步标志（全0）,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_canpay,INGRTCanPay 是否可以挂账 for HRP,可付款标志（全N）,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_date,HIS_Date,报表日期,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_time,HIS_Time,报表时间,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_startdate,HIS_StartDate,开始日期,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_starttime,HIS_StartTime,开始时间,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_enddate,HIS_EndDate,结束日期,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_endtime,HIS_EndTime,结束时间,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_user,HIS_User,操作人编号指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_num,HIS_Num,单据数量,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_rcptno,HIS_RcptNO,票据号区间,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_refundnum,HIS_RefundNum,退库数量,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_parknum,HIS_ParkNum,入库数量,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_parkinvinfo,HIS_ParkINVInfo,入库单据号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_refundinvinfo,HIS_RefundINVInfo,退库单据号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_invroundsum,HIS_INVRoundSum,盘点金额（全0.0000）,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_reporttype,"HIS_ReportType OP, Regi, Registrator",报表类型,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_prehandinflag,HIS_PreHandinFlag 预结算标识,预交标志（全N）,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_receiveflag,HIS_ReceiveFlag,接收标志,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_peparkinv,HIS_PEParkINV,体检入库单据号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_perefundinv,HIS_PERefundINV,体检退库单据号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_peinvroundsum,HIS_PEINVRoundSum,体检盘点金额（全0.0000）,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_voidinvinfo,HIS_VoidINVInfo,作废单据号 (Almost NULL),N
+耗材物资与库存,ods_his_dhc_invprtreports,his_peinvroundintsum,HIS_PEINVRoundIntSum 体检凑整金额,体检盘点净额,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_code,SCG_Code,类组编码,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_desc,SCG_Desc,类组名称,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_type,SCG_Type,类组类型,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_catgrp_dr,SCG_CATGRP_DR,类组分类指针,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_set,"SCG_Set 2015-05-19 类组集合(M:医用材料,后勤材料,试剂,固定资产,;G:西药,中成药,草药)",类组集合,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_spreq,SCG_SpReq 维护是否需要维护售价,是否维护售价,N
+耗材物资与库存,ods_his_dhc_stkcatgroup,scg_strumodeflag,SCG_StruModeFlag 结构模式,结构模式标志,N
+耗材物资与库存,ods_his_dhc_stkcatgrprelations,scgr_scg_parref,DHC_StkCatGroup Parent Reference,类组父记录引用,N
+耗材物资与库存,ods_his_inc_itm,inci_logqty,Logical Quantity (Qty Available),逻辑库存数量（全0.0000）,N
+耗材物资与库存,ods_his_inc_itm,inci_unitcost,Unit Cost,单位成本（全0.0000）,N
+耗材物资与库存,ods_his_inc_itm,inci_notuseflag,Not Use Flag,停用标志,N
+耗材物资与库存,ods_his_inc_itm,inci_istrfflag,Issue Transfer Flag,发放标志,N
+耗材物资与库存,ods_his_inc_itm,inci_remarks,Remarks,备注,N
+耗材物资与库存,ods_his_inc_itm,inci_batchreq,Batch No Required,批次管理要求,N
+耗材物资与库存,ods_his_inc_itm,inci_expreq,Expiry Date Required,有效期管理要求,N
+耗材物资与库存,ods_his_inc_itm,inci_sterile,Sterile Flag,无菌标志（全N）,N
+耗材物资与库存,ods_his_inc_itm,inci_updatedate,Update Date,更新日期,N
+耗材物资与库存,ods_his_inc_itm,inci_updatetime,Update Time,更新时间,N
+耗材物资与库存,ods_his_inc_itm,inci_updateuser,Update User,更新人指针→ods_his_ss_user.SSUSR_RowId,N
+耗材物资与库存,ods_his_inc_itmloc,incil_inci_parref,Des Ref To INCI,物品主表指针（关联ods_his_inc_itm.inci_rowid）,N
+耗材物资与库存,ods_his_inc_itmloc,incil_childsub,INCIL Childsub (New Key),子序号,N
+耗材物资与库存,ods_his_inc_itmloc,incil_logqty,Logical Quantity,在库数量,N
+耗材物资与库存,ods_his_inc_itmloc,incil_replev,Replenish Level,补货水平,N
+耗材物资与库存,ods_his_inc_itmloc,incil_maxqty,Maximum Quantity (Limit of Storage),最大数量,N
+耗材物资与库存,ods_his_inc_itmloc,incil_minqty,Minimum Quantity,最小数量,N
+耗材物资与库存,ods_his_inc_itmloc,incil_dirtyqty,Dirty Quantity,破损数量,N
+耗材物资与库存,ods_his_inc_itmloc,incil_availqty,Available Qty,可用数量,N
+耗材物资与库存,ods_his_invupdetails,einvflg,I 正常开具 B 被冲红 S 冲红 H 已换开 A 作废,电子发票标志,N
+耗材物资与库存,ods_his_invupdetails,iudbillbatchstatus,电子票据状态(状态：1正常，2作废) 接口返回的票据状态,票据批次状态（全1）,N
+耗材物资与库存,ods_his_invupdetails,iudbillisscarlet,是否已开红票(0未开红票，1已开红票),红冲标志,N
+耗材物资与库存,ods_his_invupdetails,iudinitrowid,原交易表指针,初始rowid,N
+耗材物资与库存,ods_his_invupdetails,iudpictureurl,电子票据H5页面URL,票据图片地址,N
+耗材物资与库存,ods_his_invupdetails,iudprintflag,是否打印纸质票据(0未打印，1已打印),打印标志（全0）,N
+耗材物资与库存,ods_his_invupdetails,iudprinttype,票据模式 E-电子票据 P-纸质发票,打印类型（全E）,N
+耗材物资与库存,ods_his_invupdetails,iudratestatus,生成状态(0未生成、1已生成、2失败 ),费率状态（全0）,N
+耗材物资与库存,ods_his_invupdetails,iudstyle,票据种类 V-增值税发票 C-普票,票据样式（全C）,N
+耗材物资与库存,ods_his_invupdetails,iuduploadpathcode,申请路径代码,上传路径代码,N
+耗材物资与库存,ods_his_invupdetails,iuduplodeflag,上传标志 Y:上传成功，N:上传失败,上传标志,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_inpoi_dr,Des Ref INPOI,采购订单明细指针 ->ods_his_dhc_inpoitm.POI_RowId,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_cocode_dr,Des Ref to CTCO,公司代码 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_city_dr,Des Ref to CTCIT,城市 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_state_dr,Des Ref to CTSTT,省份 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_zip_dr,Des Ref to CTZIP,邮编 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_contperson,Contact Person,联系人（全重庆银行股份有限公司高新技术开发区开发银） (Almost NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_crlimit,Credit Limit,信用额度 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_discrate,Discount Rate,折扣率 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_discdays,Discount Days,折扣天数 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_crterm,Credit Terms,信用期限 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_category_dr,Des Ref to APCVC,供应商类别指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_cravail,Credit Available,可用信用额度 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_prevbal,Previous Month Balance,上期余额 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_curbal,Current Month Balance,本期余额 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_fwdbal,Forward Month Balance,结转余额 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_lstpodate,Last Purchase Date,最近采购日期 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_lstpaydate,Last Payment Date,最近付款日期 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_lstinvdate,Last Invoice Date,最近发票日期 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_costcent_dr,Des Ref to GLCCC,成本中心 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_acctcode_dr,Des Ref to GLCAC,会计科目 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_fax,Fax No,传真 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_grading,Grading,供应商评级 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_registration,Registration No,注册号 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_creditterm_dr,Des Ref CreditTerm,信用期限 (ALL NULL)指针,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_accountperiod,APCVM_AccountPeriod,账期 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_presidentiddate,APCVM_PresidentIDDate 法人身份证的效期,法人身份证有效期 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_cloudid,云平台供应商ID,云端标识 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_propurpcode,APCVM_ProPurPCode,采购用途代码 (ALL NULL),N
+耗材物资与库存,ods_his_apc_vendor,apcvm_cpoisonflag,APCVM_CPoisonFlag,毒性药品经营权限标志（全N）,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_ppoisonflag,APCVM_PPoisonFlag,麻醉药品经营权限标志（全N）,N
+耗材物资与库存,ods_his_apc_vendor,apcvm_secondspiritflag,APCVM_SecondSpiritFlag,第二类精神药品经营权限标志（全N）,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_ctcur_dr,Des Ref to CTCUR,币种指针（全1）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_inclb_dr,Des Ref To INCLB,入库库位指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,ingri_incib_dr,INGRI_INCIB_DR,物品库位指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_adjcheque,adj sale and change cheque,调整核对标志,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_payallowed,INGRT_PayAllowed,付款审批标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_payallowdate,INGRT_PayAllowDate,付款审批日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_prtflag,已打印标志,打印标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_payallowtime,INGRT_PayAllowTime,付款审批时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_payallowuser_dr,INGRT_PayAllowUser_DR,付款审批人 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_ssusr_purch_dr,INGRT_SSUSR_Purch_DR 退货采购审核人,采购人 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_purchdate,INGRT_PurchDate  退货采购审核日期,采购日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_purchtime,INGRT_PurchDate  退货采购审核时间,采购时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_ssusr_treasurer_dr,INGRT_SSUSR_Treasurer_DR 退货会计审核人,财务复核人 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_treasuredate,INGRT_TreasureDate  退货会计审核日期,财务复核日期 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_treasuretime,INGRT_TreasureTime  退货会计审核时间,财务复核时间 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_giftflag,赠送标志,赠品标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_sendtoscm,发送平台标志,上传供应链标志 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_coverid,"INGRT_CoverId  -封面id,pointer to DHC_INGdRec_Cover",关联ID (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_approvalno,流水单号(付款审批),审批单号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_purplancode,第三方采购平台退货单ID,采购计划编码 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_psvendor_dr,INGRT_PSVendor_DR 货主,货主 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_ingdret,ingrt_stkcat_dr,INGRT_StkCat_DR库存分类,库存分类 (ALL NULL)指针,N
+耗材物资与库存,ods_his_dhc_stkcatgrprelations,scgr_childsub,SCGR_Childsub,子项序号 (ALL NULL),N
+耗材物资与库存,ods_his_dhc_stkcatgrprelations,scgr_type,SCGR_Type,类型 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itm,inci_incca_dr,Not Used Des Ref to INCCA (Ctrl Account),财务分类编号指针（全N）,N
+耗材物资与库存,ods_his_inc_itm,inci_arcim_dr,Des Ref to ARCIM,收费项目编号指针,N
+耗材物资与库存,ods_his_inc_itm,inci_originalarcim_dr,Original ARCIM Des Ref,原收费项目编号指针,N
+耗材物资与库存,ods_his_inc_itmloc,incil_incsb_dr,Des Ref To INCSB,库位 (ALL NULL)指针（全1）,N
+耗材物资与库存,ods_his_inc_itmloc,incil_repqty,Replenish Quantity,补货数量（全0.0000）,N
+耗材物资与库存,ods_his_inc_itmloc,incil_warehouse_dr,Des Ref to CTLOC,仓库 (ALL NULL)指针,N
+耗材物资与库存,ods_his_inc_itmloc,incil_reservedqty,Reserved Qty,预留数量（全0.0000）,N
+耗材物资与库存,ods_his_inc_itmloc,incil_wardstock,Ward Stock Replenishment option,病区备货 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itmloc,incil_freestoragebin,Free Storage Bin,自由库位 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itmloc,incil_istrfflag,Issue Transfer Flag,转移标志 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itmloc,incil_datefrom,DateFrom,生效日期 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itmloc,incil_dateto,DateTo,失效日期 (ALL NULL),N
+耗材物资与库存,ods_his_inc_itmloc,incil_freezeqty,冻结数量,冻结数量 (ALL NULL),N
+耗材物资与库存,ods_his_invupdetails,iudinitdr,换票（包含电子换纸质）原发票表指向,换票（包含电子换纸质）原发票表指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_inpo_dr,Purchase Order,采购订单指针,N
+耗材物资与库存,ods_his_dhc_ingdrec,ingr_scg_dr,INGR_StkCat_DR,入库分类指针,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_sxno,import suixing dan,随行单号,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_remark,initm_Remark,关联记录编号（原字段名为Remark）,N
+耗材物资与库存,ods_his_dhc_ingdrecitm,initm_mt_dr,initm_MT_Dr,MT指针,N
+耗材物资与库存,ods_his_dhc_invprtreports,his_opreceive_dr,HIS_OPReceive_DR,门诊收款记录指针,N
+药品与药房,ods_his_dhc_phacollected,dhc_phacollect_rowid,Row ID,主键,N
+药品与药房,ods_his_phc_generic,phcge_rowid,主ID,主键,N
+药品与药房,ods_his_dhc_phareturn,phar_ssusr_dr,PHAR_SSUSR_DR,操作员指针→ods_his_ss_user.SSUSR_RowId,N
+药品与药房,ods_his_dhc_phareturnitm,phari_inci_dr,PHARI_INCI_DR,库存项目指针→ods_his_inc_itm.inci_rowid,N
+药品与药房,ods_his_phc_drgformext,PHCDF_WHODDDUom_Dr,WHO定义的原始DDD值的单位,WHO原始DDD值单位指针→ods_his_ct_uom.ctuom_rowid,N
+药品与药房,ods_his_phc_drgmast,PHCD_PHMNF_DR,产地,生产厂商指针→ods_his_dhc_manf_addioninfo.MANF_Rowid,N
+药品与药房,ods_his_phc_formdoseequiv,eq_ctuom_dr,Des Ref CTUOM,计量单位指针→ods_his_ct_uom.ctuom_rowid,N
+药品与药房,ods_his_dhc_phloc,phl_ctloc_dr,PHL_CTLOC_DR,地点指针→ods_his_ct_loc.ctloc_rowid,N
+药品与药房,ods_his_ph_manufacturer,phmnf_hospital_dr,Hospital,医院 (Almost NULL)指针→ods_his_ct_hospital.hosp_rowid（全2）,N
+药品与药房,ods_his_dhc_phacollected,dhc_phaloc_dr,发药科室,发药科室指针,N
+药品与药房,ods_his_dhc_phacollected,dhc_phaward_dr,病区,病区指针,N
+药品与药房,ods_his_dhc_phacollected,dhc_phacollectstatus,发药状态（Print）,发药状态,N
+药品与药房,ods_his_dhc_phacollected,dhc_phacounts,Itm的个数,药品项个数 (Almost NULL),N
+药品与药房,ods_his_dhc_phacollected,dhc_phadatefrom,本次发药的起始日期,发药起始日期,N
+药品与药房,ods_his_dhc_phacollected,dhc_phadateto,截止日期,发药截止日期,N
+药品与药房,ods_his_dhc_phacollected,dhc_phaordtype,药品类型（发药类别）,药品发药类别,N
+药品与药房,ods_his_dhc_phacollected,dhc_phacollectuser,护士,发药护士,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_phac_parref,DHC_PHACollected Parent Reference,发药父引用,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_adm_dr,Patient Adm,就诊指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_prescno,Prescription Number,处方号,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_oedis_dr,PHACI_OEDIS_DR,发药明细指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_bed,Patient Bed,床号,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_admloc_dr,PHACI_AdmLoc_DR,就诊地点指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_dodis_dr,"PHACI_DODIS_DR\nProperty PHACIDODISDR As User.DHCOEDispensing [ SqlColumnNumber = 15,\n        SqlFieldName = PHACI_DODIS_DR ];",发药打包指针,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_qty,PHACIL_Qty,数量,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_rp,PHACIL_Rp,进价,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_rpamt,PHACIL_RpAmt,进价金额,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_sp,PHACIL_Sp,售价,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_spamt,PHACIL_SpAmt,售价金额,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_resqty,本次冲减数,冲减数量,N
+药品与药房,ods_his_dhc_phareturn,phar_date,PHAR_Date,退药日期,N
+药品与药房,ods_his_dhc_phareturn,phar_time,PHAR_Time,退药时间,N
+药品与药房,ods_his_dhc_phareturn,phar_retrq_dr,PHAR_RETRQ_DR,退药申请指针,N
+药品与药房,ods_his_dhc_phareturn,phar_recloc_dr,PHAR_RecLoc_DR,接收地点指针,N
+药品与药房,ods_his_dhc_phareturn,phar_deptloc_dr,PHAR_DeptLoc_DR,科室地点指针,N
+药品与药房,ods_his_dhc_phareturn,phar_retno,PHAR_RetNo,退药单号,N
+药品与药房,ods_his_dhc_phareturn,phar_ackstatus,PHAR_AckStatus,确认状态（全Y）,N
+药品与药房,ods_his_dhc_phareturn,phar_ackdate,PHAR_AckDate,确认日期,N
+药品与药房,ods_his_dhc_phareturn,phar_acktime,PHAR_AckTime,确认时间,N
+药品与药房,ods_his_dhc_phareturn,phar_ackuser,PHAR_AckUser,确认人,N
+药品与药房,ods_his_dhc_phareturnitm,phari_phar_parref,DHC_PhaReturn Parent Reference,退药父引用,N
+药品与药房,ods_his_dhc_phareturnitm,phari_oedis_dr,PHARI_OEDIS_DR,发药明细指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_price,PHARI_Price,单价,N
+药品与药房,ods_his_dhc_phareturnitm,phari_qty,PHARI_Qty,数量,N
+药品与药房,ods_his_dhc_phareturnitm,phari_reason_dr,PHARI_REASON_DR,退药原因指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_reservedqty,PHARI_ReservedQty,预留数量,N
+药品与药房,ods_his_dhc_phareturnitm,phari_amount,PHARI_Amount,金额,N
+药品与药房,ods_his_dhc_phareturnitm,phari_paadm_dr,PHARI_PAADM_DR,就诊指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_admloc_dr,PHARI_AdmLoc_DR,就诊地点指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_datedosing,PHARI_DateDosing,分发日期,N
+药品与药房,ods_his_dhc_phareturnitm,phari_dodis_dr,PHARI_DoDis_Dr,发药打包指针,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_qty,PHARIL_Qty,数量,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_rp,PHARIL_Rp,进价,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_rpamt,PHARIL_RpAmt,进价金额,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_sp,PHARIL_Sp,售价,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_spamt,PHARIL_SpAmt,售价金额,N
+药品与药房,ods_his_dhc_phcpivacat,PHCPivaCat_Code,代码,配液分类代码,N
+药品与药房,ods_his_dhc_phcpivacat,PHCPivaCat_Desc,描述,配液分类描述,N
+药品与药房,ods_his_dhc_phdisitem,phdi_phd_parref,DHC_PHDISPEN Parent Reference,发药父引用,N
+药品与药房,ods_his_dhc_phdisitem,phdi_oeori_dr,PHDI_OEORI_DR,医嘱明细指针,N
+药品与药房,ods_his_dhc_phdisitem,phdi_cfno,PHDI_CFNO,处方号（全0）,N
+药品与药房,ods_his_dhc_phdisitem,phdi_fyflag,PHDI_FYFLAG,发药标志（全1）,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_basqty,PHDIC_BASQTY,基础数量,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_basretqty,PHDIC_BASRETQTY,基础退药数量 (Almost NULL),N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_rp,PHDIC_Rp,进价,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_rpamt,PHDIC_RpAmt,进价金额,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_sp,PHDIC_Sp,售价,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_spamt,PHDIC_SpAmt,售价金额,N
+药品与药房,ods_his_dhc_phdispen,phd_prt_dr,药房科室,药房科室指针,N
+药品与药房,ods_his_dhc_phloc,phl_pyflag,PHL_PYFLAG,配药标志,N
+药品与药房,ods_his_dhc_phloc,phl_fyflag,PHL_FYFLAG,发药标志（全0）,N
+药品与药房,ods_his_dhc_phloc,phl_arithmet,PHL_ARITHMET,运算方式,N
+药品与药房,ods_his_dhc_phloc,phl_tjflag,PHL_TJFLAG,统计标志,N
+药品与药房,ods_his_dhc_phloc,phl_mixflag,PHL_MIXFLAG,混合标志,N
+药品与药房,ods_his_dhc_phloc,phl_auditflag,PHL_AuditFlag,审核标志,N
+药品与药房,ods_his_dhc_phloc,phl_othlocretflag,PHL_OthLocRetflag,其他地点退药标志（全N）,N
+药品与药房,ods_his_dhc_phretitm,phrti_phret_parref,DHC_PHRETURN Parent Reference,退药父引用,N
+药品与药房,ods_his_dhc_phretitm,phrti_oeori_dr,PHRTI_OEORI_DR,医嘱明细指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_retqty,PHRTI_RETQTY,退药数量,N
+药品与药房,ods_his_dhc_phretitm,phrti_unit_dr,PHRTI_UNIT_DR,单位指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_amount,PHRTI_AMOUNT,金额,N
+药品与药房,ods_his_dhc_phretitm,phrti_price,PHRTI_PRICE,单价,N
+药品与药房,ods_his_dhc_phretitm,phrti_rp,PHRTI_Rp,进价,N
+药品与药房,ods_his_dhc_phretitm,phrti_rpamt,PHRTI_RpAmt,进价金额,N
+药品与药房,ods_his_dhc_phreturn,phret_date,PHRET_DATE,退药日期,N
+药品与药房,ods_his_dhc_phreturn,phret_time,PHRET_TIME,退药时间,N
+药品与药房,ods_his_dhc_phreturn,phret_phl_dr,PHRET_PHL_DR,药房指针,N
+药品与药房,ods_his_dhc_phreturn,phret_prt_dr,PHRET_PRT_DR,药房科室指针,N
+药品与药房,ods_his_dhc_phreturn,phret_inv,PHRET_INV,发票号 (Almost NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_phd_dr,PHRET_PHD_DR,发药指针,N
+药品与药房,ods_his_dhc_phreturn,phret_php_dr,PHRET_PHP_DR,药师指针,N
+药品与药房,ods_his_dhc_phreturn,phret_rfr_dr,PHRET_RFR_DR,退药原因指针,N
+药品与药房,ods_his_dhc_phreturn,phret_newprt_dr,PHRET_NEWPRT_DR,新药房科室指针,N
+药品与药房,ods_his_dhc_phreturn,phret_req_dr,PHRET_REQ_DR,申请指针,N
+药品与药房,ods_his_ph_manufacturer,phmnf_name,Manufacturer Name,厂商名称,N
+药品与药房,ods_his_ph_manufacturer,phmnf_address,Address,厂商地址 (Almost NULL),N
+药品与药房,ods_his_ph_manufacturer,phmnf_tel,Contact Number,联系电话（全17338662235） (Almost NULL),N
+药品与药房,ods_his_ph_manufacturer,phmnf_code,Manufacturer Code,厂商代码,N
+药品与药房,ods_his_ph_manufacturer,phmnf_shortname,简称,厂商简称,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCF_DR,剂型,剂型指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCFR_DR,Des Ref to PHCFR (Frequency),频次指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCIN_DR,Des Ref to PHCIN (Instruction),用法指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCDU_DR,Des Ref to PHCDU  (Duartion),疗程 (Almost NULL)指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_DeductPartially,Deduct Partially,部分扣减标志,N
+药品与药房,ods_his_phc_drgform,PHCDF_UpdateDate,Update date,更新日期,N
+药品与药房,ods_his_phc_drgform,PHCDF_UpdateTime,Update time,更新时间,N
+药品与药房,ods_his_phc_drgform,PHCDF_OfficialCode,Official cole,官方编码（全||）,N
+药品与药房,ods_his_phc_drgform,PHCDF_DateFrom,Date from,生效开始日期,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCD_ParRef,药学项主表RowID,药学项主表引用,N
+药品与药房,ods_his_phc_drgform,PHCDF_ChildSub,New Key,子序号（全1.0000）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_CalcuDose,按总剂量计算整包装（门诊）（门诊一天量）,按总剂量计算整包装（门诊一天量）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_DDD,成人常用剂量，作为参考用,成人常用剂量（参考）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_CHPhSpecInstr,草药默认备注,草药默认备注 (Almost NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_CriticalFlag,危重药标志,危重药标志（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_ProvinceComm,省属常用药物,省属常用药物（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_PHCC_Dr,新药学分类,新药学分类指针,N
+药品与药房,ods_his_phc_drgformext,PHCDF_SingleUseFlag,单味使用标志,单味使用标志（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_Tumble,易跌倒,易跌倒标志（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_Dope,兴奋剂（运动员禁用）,兴奋剂（运动员禁用）（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_AllergyFlag,过敏,过敏标志（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_DietTaboo,饮食禁忌,饮食禁忌（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_FirstAid,急救药品,急救药品（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_Drugbase2,省基本药物,省基本药物（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_PDrugbase1,市基本药物,市基本药物（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_PDrugbase2,区(县)基本药物,区县基本药物（全N）,N
+药品与药房,ods_his_phc_drgformext,PHCDF_MenstruumFlag,溶媒标志,溶媒标志（全7iu:16mg） (Almost NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_ParenNutriFlag,肠外营养药品,肠外营养药品（全N） (Almost NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_NACode,毒麻药品编号,毒麻药品编号 (Almost NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_OMFlag,附加说明默认自备,附加说明默认自备（全N）,N
+药品与药房,ods_his_phc_drgformprop,phcdfp_code,代码,属性代码,N
+药品与药房,ods_his_phc_drgformprop,phcdfp_val,值,属性值,N
+药品与药房,ods_his_phc_drgmast,PHCD_Code,代码,药品代码,N
+药品与药房,ods_his_phc_drgmast,PHCD_Name,描述,药品名称及规格,N
+药品与药房,ods_his_phc_drgmast,PHCD_PHCSC_DR,药理学子分类,药理学子分类 (Almost NULL)指针（全7iu:16mg*1]临）,N
+药品与药房,ods_his_phc_drgmast,PHCD_PHCPO_DR,管制分类,管制分类指针,N
+药品与药房,ods_his_phc_drgmast,PHCD_NotUseFlag,Not use Flag,停用标志（全N）,N
+药品与药房,ods_his_phc_drgmast,PHCD_LabelName1,标号(本地语言),中文标号 (Almost NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_LabelName2,标号(外语),外文标号（全||）,N
+药品与药房,ods_his_phc_drgmast,PHCD_UpdateUser,更新人,更新人（全12048） (Almost NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_Generic_DR,通用名,通用名指针,N
+药品与药房,ods_his_phc_form,phcf_code,代码,剂型代码,N
+药品与药房,ods_his_phc_form,phcf_desc,描述,剂型描述,N
+药品与药房,ods_his_phc_formdoseequiv,eq_qty,Quantity,数量,N
+药品与药房,ods_his_phc_formdoseequiv,eq_defaultdose,Default Dose,默认剂量,N
+药品与药房,ods_his_phc_formdoseequiv,eq_defaultflag,"默认等效单位,开医嘱用",默认等效标志,N
+药品与药房,ods_his_phc_generic,phcge_code,代码,通用名代码,N
+药品与药房,ods_his_phc_generic,phcge_name,描述,通用名名称,N
+药品与药房,ods_his_phc_instruc,phcin_code,代码,用法代码,N
+药品与药房,ods_his_phc_instruc,phcin_desc1,描述,中文描述,N
+药品与药房,ods_his_phc_instruc,phcin_desc2,Foreign Instruction,外文描述,N
+药品与药房,ods_his_phc_poison,PHCPO_Code,代码,毒麻代码,N
+药品与药房,ods_his_phc_poison,PHCPO_Desc,描述,毒麻描述,N
+药品与药房,ods_his_phc_poison,PHCPO_OTCFlag,超出计数,非处方标志（全N）,N
+药品与药房,ods_his_phc_poison,PHCPO_SaleRpt,销售记录,销售记录上报标志（全N）,N
+药品与药房,ods_his_phc_poison,PHCPO_MHRpt,Minstry报告,卫健委上报标志（全N）,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_inci_dr,PHACI_INCI_DR,库存项目 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_qty,PHACI_Qty,数量 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_childsub,PHACI_ChildSub,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_price,Medicine Unit Price,药品单价 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_ordstatus,PHACI_OrdStatus,医嘱状态 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_resqty,PHACI_ResQty,预留数量 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_pno,PHACI_PNo,项目号 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_spamt,SalePriceAmount,售价金额 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_rp,进价,进价 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_rpamt,进价金额,进价金额 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_batno,批号,批号 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_realqty,实发数量,实发数量 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_real_dodis_dr,实发打包表rowid串,实发打包 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_chkflag,复核标志,复核标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_chkuser_dr,复核人,复核人 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phacollectitm,phaci_chkdate,复核日期,复核日期 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitm,phaci_chktime,复核时间,复核时间 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_phaci_parref,DHC_PHACollectItm Parent Reference,发药明细父引用,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_childsub,PHACIL_ChildSub,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_inclb_dr,PHACIL_INCLB_Dr,库存批次指针,N
+药品与药房,ods_his_dhc_phacollectitmlb,phacil_dspb_dr,打包子表,打包指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_childsub,PHARI_ChildSub,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phareturnitm,phari_bed_dr,PHARI_Bed_DR,床号指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_retrqi_dr,PHARI_RETRQI_DR,退药申请指针,N
+药品与药房,ods_his_dhc_phareturnitm,phari_deptloc_dr,PHARI_DeptLoc_DR,科室地点 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_phari_parref,DHC_PhaReturnItm Parent Reference,退药明细父引用,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_childsub,PHARIL_ChildSub,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_inclb_dr,PHARIL_INCLB_DR,库存批次指针,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_dspb_dr,打包子表,打包指针,N
+药品与药房,ods_his_dhc_phareturnitmlb,pharil_phdic_dr,发药孙表,发药孙表指针,N
+药品与药房,ods_his_dhc_phcpivacat,PHCPivaCat_Attention,输注条件,输注注意事项 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_childsub,PHDI_CHILDSUB,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_papmi_dr,PHDI_PAPMI_DR,患者档案 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phdisitem,phdi_inclb_dr,PHDI_INCLB_DR,库存批次 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phdisitem,phdi_qty,PHDI_QTY,数量 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_payamount,PHDI_PAYAMOUNT,支付金额 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_retqty,phdi_rtqty,退药数量 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_ctloc_dr,PHDI_CTLOC_DR,地点 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phdisitem,phdi_unit_dr,PHDI_UNIT_DR,单位 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phdisitem,phdi_price,PHDI_PRICE,单价 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_poisonmabianno,毒麻编号,毒麻编号 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitem,phdi_pyflag,配药完成标记,配药完成标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_phdi_parref,DHC_PHDISITEM Parent Reference,发药明细父引用,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_childsub,PHDIC_CHILDSUB,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_inclb_dr,PHDIC_INCLB_DR,库存批次指针,N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_status,PHDIC_STATUS,状态 (ALL NULL),N
+药品与药房,ods_his_dhc_phdisitmclb,phdic_dspb_dr,打包批次,打包批次指针,N
+药品与药房,ods_his_dhc_phloc,phl_autoauditflag,PHL_AutoAuditFlag,自动审核标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phloc,phl_reportflag,报到机标志,报到机标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phloc,phl_sendmsgflag,是否给第三方发信息标记,第三方发信息标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phretitm,phrti_childsub,PHRTI_CHILDSUB,子序号 (ALL NULL),N
+药品与药房,ods_his_dhc_phretitm,phrti_frf_dr,PHRTI_FRF_DR,退药原因 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_phdi_dr,PHRTI_PHDI_DR,发药明细指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_phdic_dr,门诊发药孙表,发药孙表指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_dspb_dr,退药打包子表（对应R的那条）,退药打包指针,N
+药品与药房,ods_his_dhc_phretitm,phrti_inclb_dr,科室库存批次,科室库存批次指针,N
+药品与药房,ods_his_dhc_phreturn,phret_code,PHRET_CODE,退药单号 (ALL NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_month,PHRET_MONTH,月份 (ALL NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_total,PHRET_TOTAL,合计 (ALL NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_tyclflag,PHRET_TYCLFLAG,退药处理标志 (ALL NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_paadm_dr,PHRET_PAADM_DR,就诊 (ALL NULL)指针,N
+药品与药房,ods_his_dhc_phreturn,phret_type,PHRET_TYPE,退药类型 (ALL NULL),N
+药品与药房,ods_his_dhc_phreturn,phret_ctlocdoctor,phret_ctlocdoctor,药房医师 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCPA_DR,Des Ref to PHCPA (Packing),包装 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCDO_DR,Des Ref to PHCDO (Dosage),剂量 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_PHCS_DR,Des Ref to PHCS (Strength),含量强度 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgform,PHCDF_ATCBin,ATC Bin,ATC分类 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Price1,Price 1 - MIMS (info),价格1（MIMS） (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Price2,Price 2,价格2 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_MIMSno,MIMS number,MIMS编号 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_UpdateUser,Update user,更新人 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_MaxNumberRepeats,Max Number of Repeats,最大重复次数 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_DateTo,Date to,生效结束日期 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Formulary,Formulary,处方集标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Preferred,Preferred,首选标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_AdvReaction,Adverse Reaction (info),不良反应信息 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_ContraInd,Contra Indication (info),禁忌证信息 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Indication,Indication (info),适应证信息 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Interaction,Interaction,相互作用 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Precaution,Special Precautions (info),特殊注意事项 (ALL NULL),N
+药品与药房,ods_his_phc_drgform,PHCDF_Warning,warning,警告 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_AgeLimit,年龄限制,年龄限制 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_InsuDoseZero,医保剂量上传为0,医保剂量上传为0 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_ivgttSpeed,滴速,滴速 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_GranulesFact,颗粒剂与饮片的转换系数,颗粒剂与饮片转换系数 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_ATCCode,ATC代码,ATC代码 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_InsuCode,医保代码,医保代码 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_SCDI_Dr,主辅用药,主辅用药 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgformext,PHCDF_HighRisk,高危标志,高危标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_DefaultUomDr,默认等效单位,默认等效单位 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgformext,PHCDF_OtherName,药品别名,药品别名 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_PivaCatDr,药品配液分类,药品配液分类 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgformext,PHCDF_CYAddWaterQTY,草药煎药加水系数,草药煎药加水系数 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_OTC,非处方标志,非处方标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_ChronicMedFlag,慢病用药,慢病用药 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_AdjuvDrg_Dr,辅助用药类型,辅助用药类型 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgformext,PHCDF_ChphGrade,草药等级,草药等级 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_PreExamFlag,院前检查用药,院前检查用药 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_NoBreakFlag,不可拆分标志,不可拆分标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_OnlyShort,仅可开临时医嘱,仅可开临时医嘱 (ALL NULL),N
+药品与药房,ods_his_phc_drgformext,PHCDF_RareDrug,稀缺药标志,稀缺药标志 (ALL NULL),N
+药品与药房,ods_his_phc_drgformprop,phcdfp_desc,名称,属性名称 (ALL NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_ProductName,Full name of the product,产品全称 (ALL NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_MinSubCat_DR,药理学小子分类,药理学小子分类 (ALL NULL)指针,N
+药品与药房,ods_his_phc_drgmast,PHCD_MIMSNo,MIMS No,MIMS编号 (ALL NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_Stat,Stat - MIMS,状态 (ALL NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_Logo,Logo - MIMS info,药品标识图标 (ALL NULL),N
+药品与药房,ods_his_phc_drgmast,PHCD_OfficialCode,Official Code,官方编码 (ALL NULL),N
+药品与药房,ods_his_phc_form,phcf_timsno,TIMS No（管理科学学会 no）,TIMS编号 (ALL NULL),N
+药品与药房,ods_his_phc_formdoseequiv,eq_parref,PHC_DrgForm Parent Reference,剂型父引用,N

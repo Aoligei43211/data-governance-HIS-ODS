@@ -290,7 +290,7 @@ ALTER TABLE ods_his_ct_locationlist
 -- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 4 条
 ALTER TABLE ods_his_ct_loclinklocation
   MODIFY COLUMN link_rowid varchar(2286) NOT NULL COMMENT '主键',
-  MODIFY COLUMN link_ctloc_dr int(11) NULL COMMENT '关联地点指针→ods_his_ct_loc.ctloc_rowid',
+  MODIFY COLUMN link_ctloc_dr int(11) NULL COMMENT '地点指针→ods_his_ct_loc.ctloc_rowid',
   MODIFY COLUMN link_parref int(11) NULL COMMENT '地点父引用',
   MODIFY COLUMN link_childsub decimal(10, 0) NULL COMMENT '子序号';
 
@@ -392,7 +392,7 @@ ALTER TABLE ods_his_dhcst_ctloc
 ALTER TABLE ods_his_dhcst_locrelation
   MODIFY COLUMN DHCLocRel_RowID bigint(20) NOT NULL COMMENT '主键',
   MODIFY COLUMN DHCLocRel_Ploc_dr int(11) NULL COMMENT '父地点指针',
-  MODIFY COLUMN DHCLocRel_Rloc_dr int(11) NULL COMMENT '关联地点指针',
+  MODIFY COLUMN DHCLocRel_Rloc_dr int(11) NULL COMMENT '地点指针',
   MODIFY COLUMN DHCLocRel_Type varchar(150) NULL COMMENT '关系类型（全R）',
   MODIFY COLUMN DHCLocRel_AutoRecFlag varchar(9) NULL COMMENT '自动接收标志 (ALL NULL)',
   MODIFY COLUMN DHCLocRel_AutoClearFlag varchar(9) NULL COMMENT '自动清除标志 (ALL NULL)',
@@ -704,7 +704,7 @@ ALTER TABLE ods_his_ct_careprov
   MODIFY COLUMN ctpcp_hosp_dr int(11) NULL COMMENT '咨询医院',
   MODIFY COLUMN ctpcp_id varchar(48) NULL COMMENT 'ID',
   MODIFY COLUMN ctpcp_level varchar(9) NULL COMMENT '楼层数',
-  MODIFY COLUMN ctpcp_linkdoctor_dr varchar(765) NULL COMMENT '关联医生外键指针',
+  MODIFY COLUMN ctpcp_linkdoctor_dr varchar(765) NULL COMMENT '医生外键指针',
   MODIFY COLUMN ctpcp_maillist varchar(765) NULL COMMENT 'Mail List',
   MODIFY COLUMN ctpcp_mantouxtest varchar(9) NULL COMMENT '结核菌素试验标志',
   MODIFY COLUMN ctpcp_mentalflag varchar(9) NULL COMMENT '精神科执业标志',
@@ -902,3 +902,17 @@ ALTER TABLE ods_his_ct_sex
   MODIFY COLUMN ctsex_code varchar(45) NULL COMMENT '性别代码',
   MODIFY COLUMN ctsex_desc varchar(660) NULL COMMENT '性别名称',
   MODIFY COLUMN ctsex_groupercode varchar(30) NULL COMMENT '分组代码(ALL NULL)';
+
+-- ============================================================
+-- 2026-12-04 缺口字段注释补充 · 公共码表与机构（2 条）
+-- 来源：ods_his缺口字段注释底稿_20261204.xlsx（绿/黄档；红档未落）
+-- 说明：仅新增缺口列，未覆盖已有语句；执行权在 DBA
+-- ============================================================
+
+-- ---------- ods_his_ct_loc（1 条） ----------
+ALTER TABLE ods_his_ct_loc
+  MODIFY COLUMN ctloc_otc_dr int(11) NULL COMMENT '科室非处方指针';
+
+-- ---------- ods_his_ss_user（1 条） ----------
+ALTER TABLE ods_his_ss_user
+  MODIFY COLUMN SSUSR_CareProv_DR varchar(765) NULL COMMENT '医护人员指针';

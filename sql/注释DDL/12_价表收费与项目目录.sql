@@ -561,7 +561,7 @@ ALTER TABLE ods_his_arc_itmrecloc
 ALTER TABLE ods_his_arc_sktinfo
   MODIFY COLUMN SKT_ROWID bigint(20) NOT NULL COMMENT '主键',
   MODIFY COLUMN SKT_ARCIM_DR varchar(762) NULL COMMENT '项目指针',
-  MODIFY COLUMN SKT_REARCIM_DR varchar(762) NULL COMMENT '关联项目指针';
+  MODIFY COLUMN SKT_REARCIM_DR varchar(762) NULL COMMENT '项目指针';
 
 -- ---------- ods_his_dhc_arcitemaut ----------
 -- 来源：data/sheets 分类 CSV（2026-12-02 人工审定回填）；本段语句 17 条
@@ -751,3 +751,63 @@ ALTER TABLE ods_his_arc_itmmast
   MODIFY COLUMN arcim_sensitive varchar(9) NULL COMMENT '紧急处理标志',
   MODIFY COLUMN arcim_sensitiveorder varchar(9) NULL COMMENT '贵重药标志',
   MODIFY COLUMN arcim_maxqty decimal(18, 4) NULL COMMENT '医嘱最大量，一次开医嘱过程中剂量*频次*疗程算出的基本数量，';
+
+-- ============================================================
+-- 2026-12-04 缺口字段注释补充 · 价表收费与项目目录（51 条）
+-- 来源：ods_his缺口字段注释底稿_20261204.xlsx（绿/黄档；红档未落）
+-- 说明：仅新增缺口列，未覆盖已有语句；执行权在 DBA
+-- ============================================================
+
+-- ---------- ods_his_arc_itmmast（51 条） ----------
+ALTER TABLE ods_his_arc_itmmast
+  MODIFY COLUMN arcim_dosetype varchar(30) NULL COMMENT '剂型',
+  MODIFY COLUMN arcim_chgcost decimal(18, 4) NULL COMMENT '单位成本',
+  MODIFY COLUMN arcim_minamt decimal(18, 4) NULL COMMENT '最小金额',
+  MODIFY COLUMN arcim_maxamt decimal(18, 4) NULL COMMENT '最大金额',
+  MODIFY COLUMN arcim_timedepflg varchar(9) NULL COMMENT '时间依赖标志',
+  MODIFY COLUMN arcim_stdamt decimal(18, 4) NULL COMMENT '标准金额',
+  MODIFY COLUMN arcim_days decimal(18, 4) NULL COMMENT '天数',
+  MODIFY COLUMN arcim_billdescription varchar(96) NULL COMMENT '账单描述',
+  MODIFY COLUMN arcim_servcat_dr int(11) NULL COMMENT '服务种类',
+  MODIFY COLUMN arcim_servtax_dr int(11) NULL COMMENT '服务税',
+  MODIFY COLUMN arcim_typeaamt decimal(18, 4) NULL COMMENT 'A类金额',
+  MODIFY COLUMN arcim_typebamt decimal(18, 4) NULL COMMENT 'B类金额',
+  MODIFY COLUMN arcim_p1chgfact decimal(18, 4) NULL COMMENT '第1期收费系数',
+  MODIFY COLUMN arcim_p1stdaddamt decimal(18, 4) NULL COMMENT '第1期标准附加金额',
+  MODIFY COLUMN arcim_p1typaaddamt decimal(18, 4) NULL COMMENT '第1期A类附加金额',
+  MODIFY COLUMN arcim_p1typbaddamt decimal(18, 4) NULL COMMENT '第1期B类附加金额',
+  MODIFY COLUMN arcim_p2chgfact decimal(18, 4) NULL COMMENT '第2期收费系数',
+  MODIFY COLUMN arcim_p2stdaddamt decimal(18, 4) NULL COMMENT '第2期标准附加金额',
+  MODIFY COLUMN arcim_p2typaaddamt decimal(18, 4) NULL COMMENT '第2期A类附加金额',
+  MODIFY COLUMN arcim_p2typbaddamt decimal(18, 4) NULL COMMENT '第2期B类附加金额',
+  MODIFY COLUMN arcim_p3chgfact decimal(18, 4) NULL COMMENT '第3期收费系数',
+  MODIFY COLUMN arcim_p3stdaddamt decimal(18, 4) NULL COMMENT '第3期标准附加金额',
+  MODIFY COLUMN arcim_p3typaaddamt decimal(18, 4) NULL COMMENT '第3期A类附加金额',
+  MODIFY COLUMN arcim_p3typbaddamt decimal(18, 4) NULL COMMENT '第3期B类附加金额',
+  MODIFY COLUMN arcim_p4chgfact decimal(18, 4) NULL COMMENT '第4期收费标志',
+  MODIFY COLUMN arcim_p4stdaddamt decimal(18, 4) NULL COMMENT '第4期标准附加金额',
+  MODIFY COLUMN arcim_p4typaaddamt decimal(18, 4) NULL COMMENT '第4期A类附加金额',
+  MODIFY COLUMN arcim_p4typbaddamt decimal(18, 4) NULL COMMENT '第4期B类附加金额',
+  MODIFY COLUMN arcim_chgminamt decimal(18, 4) NULL COMMENT '最小金额',
+  MODIFY COLUMN arcim_chgmaxamt decimal(18, 4) NULL COMMENT '最大金额',
+  MODIFY COLUMN arcim_inscodesc varchar(360) NULL COMMENT '保险公司描述',
+  MODIFY COLUMN arcim_billbodyp_dr int(11) NULL COMMENT '身体部位',
+  MODIFY COLUMN arcim_incsource_dr int(11) NULL COMMENT '收入来源',
+  MODIFY COLUMN arcim_ricetype_dr int(11) NULL COMMENT '饮食浓度',
+  MODIFY COLUMN arcim_mealtype_dr int(11) NULL COMMENT '饮食进餐时间',
+  MODIFY COLUMN arcim_minutes varchar(765) NULL COMMENT '分钟',
+  MODIFY COLUMN arcim_wordtemplate varchar(765) NULL COMMENT 'Word模板',
+  MODIFY COLUMN arcim_derfeerules_dr int(11) NULL COMMENT '收费规定',
+  MODIFY COLUMN arcim_rangefrom varchar(765) NULL COMMENT '范围从',
+  MODIFY COLUMN arcim_rangeto varchar(765) NULL COMMENT '范围到',
+  MODIFY COLUMN arcim_dosecalcformula varchar(57) NULL COMMENT '剂量计算公式',
+  MODIFY COLUMN arcim_observationgroup_dr int(11) NULL COMMENT '观察组',
+  MODIFY COLUMN arcim_hl7resulttype varchar(48) NULL COMMENT 'HL7结果类型',
+  MODIFY COLUMN arcim_pricecostonordering varchar(99) NULL COMMENT '定价和花费',
+  MODIFY COLUMN arcim_payoricdgroup_dr int(11) NULL COMMENT '付费方ICD组',
+  MODIFY COLUMN arcim_authorisingclinician varchar(765) NULL COMMENT '授权医师',
+  MODIFY COLUMN arcim_uom_dr int(11) NULL COMMENT '单位',
+  MODIFY COLUMN arcim_text2 varchar(150) NULL COMMENT '项目文本',
+  MODIFY COLUMN arcim_text3 varchar(150) NULL COMMENT '项目文本',
+  MODIFY COLUMN arcim_text4 varchar(150) NULL COMMENT '项目文本',
+  MODIFY COLUMN arcim_text5 varchar(150) NULL COMMENT '项目文本';

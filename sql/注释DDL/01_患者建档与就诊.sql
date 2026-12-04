@@ -962,3 +962,44 @@ ALTER TABLE ods_his_pa_person
   MODIFY COLUMN PAPER_HouseStreet varchar(150) NULL COMMENT '户籍地址街道',
   MODIFY COLUMN PAPER_CurrentStreet varchar(150) NULL COMMENT '现住址街道',
   MODIFY COLUMN PAPER_AgeYr int(11) NULL COMMENT '年龄（岁）';
+
+-- ============================================================
+-- 2026-12-04 缺口字段注释补充 · 患者建档与就诊（32 条）
+-- 来源：ods_his缺口字段注释底稿_20261204.xlsx（绿/黄档；红档未落）
+-- 说明：仅新增缺口列，未覆盖已有语句；执行权在 DBA
+-- ============================================================
+
+-- ---------- ods_his_pa_person（32 条） ----------
+ALTER TABLE ods_his_pa_person
+  MODIFY COLUMN PAPER_FamilyDoctor_DR int(11) NULL COMMENT '家庭医生',
+  MODIFY COLUMN PAPER_Guardian1_DR int(11) NULL COMMENT '病人监护人指针',
+  MODIFY COLUMN PAPER_Guardian2_DR int(11) NULL COMMENT '病人监护人指针',
+  MODIFY COLUMN PAPER_Title_DR int(11) NULL COMMENT '病人职称指针',
+  MODIFY COLUMN PAPER_BloodType_DR int(11) NULL COMMENT '病人血液类型指针',
+  MODIFY COLUMN PAPER_Religion_DR int(11) NULL COMMENT '宗教',
+  MODIFY COLUMN PAPER_CT_Region_DR int(11) NULL COMMENT '病人CT区域指针',
+  MODIFY COLUMN PAPER_Father_DR int(11) NULL COMMENT '父亲',
+  MODIFY COLUMN PAPER_RegionBirth_DR int(11) NULL COMMENT '病人区域出生指针',
+  MODIFY COLUMN PAPER_InsType_DR int(11) NULL COMMENT '病人保险类型指针',
+  MODIFY COLUMN PAPER_PrefLanguage_DR int(11) NULL COMMENT '病人首选语言指针',
+  MODIFY COLUMN PAPER_PatType_DR int(11) NULL COMMENT '病人类型指针',
+  MODIFY COLUMN PAPER_Hospital_DR int(11) NULL COMMENT '病人医院指针',
+  MODIFY COLUMN PAPER_StateCode_DR int(11) NULL COMMENT '病人状态编码指针',
+  MODIFY COLUMN PAPER_LangPrim_DR int(11) NULL COMMENT '病人语言主要指针',
+  MODIFY COLUMN PAPER_FamilyGroup_DR int(11) NULL COMMENT '家族',
+  MODIFY COLUMN PAPER_EmplType_DR int(11) NULL COMMENT '病人用工类型指针',
+  MODIFY COLUMN PAPER_DiscType_DR int(11) NULL COMMENT '病人出院类型指针',
+  MODIFY COLUMN PAPER_Debtor_DR int(11) NULL COMMENT '病人欠费方指针',
+  MODIFY COLUMN PAPER_FamilyDoctorClinic_DR varchar(762) NULL COMMENT '病人家庭医生门诊指针',
+  MODIFY COLUMN PAPER_LastUpdateHospital_DR int(11) NULL COMMENT '病人最后更新医院指针',
+  MODIFY COLUMN PAPER_EmploymentStat_DR int(11) NULL COMMENT '病人就业状态指针',
+  MODIFY COLUMN PAPER_SourceOfIncome_DR int(11) NULL COMMENT '病人来源收入指针',
+  MODIFY COLUMN PAPER_LivingArrangement_DR int(11) NULL COMMENT '病人居住安排指针',
+  MODIFY COLUMN PAPER_ResidenceStatus_DR int(11) NULL COMMENT '病人居住状态指针',
+  MODIFY COLUMN PAPER_IDDocType_DR int(11) NULL COMMENT '病人标识医生类型指针',
+  MODIFY COLUMN PAPER_NokCity_DR int(11) NULL COMMENT '病人近亲市指针',
+  MODIFY COLUMN PAPER_AuxInsType_DR int(11) NULL COMMENT '病人辅助保险类型指针',
+  MODIFY COLUMN PAPER_TransportUsed_DR int(11) NULL COMMENT '病人交通已用指针',
+  MODIFY COLUMN PAPER_NokCTRLT_DR int(11) NULL COMMENT '与监护人关系',
+  MODIFY COLUMN PAPER_NokZip_DR int(11) NULL COMMENT '病人近亲邮编指针',
+  MODIFY COLUMN PAPER_AccomSetting_DR int(11) NULL COMMENT '病人陪护设置指针';
